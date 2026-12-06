@@ -17,8 +17,10 @@ def load(path: Path) -> dict:
 
 
 def save(path: Path, db: dict) -> None:
+    """本文（excerpt）は公式サイトの文章なので、リポジトリには残さない。"""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(db, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    out = dict(db, items={k: {kk: vv for kk, vv in d.items() if kk != "excerpt"} for k, d in db["items"].items()})
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
 
 def tag_artists(item: Item, src: dict, artists: list[dict]) -> list[str]:
@@ -44,6 +46,9 @@ def merge(db: dict, new_items: list[Item], first_run: bool = False) -> int:
         old = db["items"].get(it.id)
         if old:
             d["first_seen"] = old.get("first_seen") or now
+            # 本文が取れなかった回でも、前に読めた締切は残す
+            for k in ("ticket_open", "ticket_close"):
+                d[k] = d.get(k) or old.get(k)
         else:
             # 初回は全部が「新着」にならないよう、公開日時（予定は前日）を初見とみなす
             d["first_seen"] = (d.get("published") or (now_jst() - timedelta(days=1)).isoformat(timespec="minutes"))                 if first_run else now

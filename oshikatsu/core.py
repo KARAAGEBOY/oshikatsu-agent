@@ -65,8 +65,10 @@ class Item:
     end: str | None = None
     all_day: bool = False
     category: str = "other"
-    excerpt: str = ""              # 分類とAIまとめ用。画面には出さない
+    excerpt: str = ""              # 本文の冒頭。分類・締切・AIまとめ用で、保存も公開もしない
     first_seen: str | None = None
+    ticket_open: str | None = None   # チケットの受付開始（本文から読み取れたとき）
+    ticket_close: str | None = None  # チケットの受付締切
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -117,3 +119,51 @@ def match_artists(text: str, artists: list[dict]) -> list[str]:
                 found.append(a["name"])
                 break
     return found
+
+
+# ---------- チケットの受付期間 ----------
+_DATE = re.compile(
+    r"(?:(\d{4})[年/])?(\d{1,2})[月/](\d{1,2})日?\s*[(（][^)）]{1,3}[)）]\s*(\d{1,2})?[:：時]?(\d{2})?")
+_OPEN_WORDS = ("より", "から", "開始", "スタート")
+_CLOSE_WORDS = ("まで", "締切", "締め切り", "〆", "迄", "終了")
+_RANGE = ("〜", "～", "~", "-", "－", "ー")
+
+
+def _to_dt(m: re.Match, ref: datetime, default_hm: tuple[int, int]) -> datetime | None:
+    y, mo, d, hh, mm = m.groups()
+    try:
+        year = int(y) if y else ref.year
+        h = int(hh) if hh else default_hm[0]
+        mi = int(mm) if mm else (default_hm[1] if not hh else 0)
+        dt = datetime(year, int(mo), int(d), min(h, 23), mi, tzinfo=JST)
+    except ValueError:
+        return None
+    if not y and dt < ref - timedelta(days=60):  # 年が書かれていない日付は、近い未来の方とみなす
+        dt = dt.replace(year=year + 1)
+    return dt
+
+
+def extract_ticket_window(text: str, ref: datetime) -> tuple[str | None, str | None]:
+    """「11月27日(金)15:00より」「12月3日(木)23:59まで」「A〜B」から受付期間を読む。
+
+    公演日程（「2027年1月16日(土) OPEN 17:00」など）は前後に手がかりの語が無いので拾わない。
+    """
+    opens, closes = [], []
+    ms = list(_DATE.finditer(text))
+    for i, m in enumerate(ms):
+        after = text[m.end():m.end() + 8].lstrip()
+        if after.startswith(_RANGE) and i + 1 < len(ms) and ms[i + 1].start() - m.end() <= 6:
+            a, b = _to_dt(m, ref, (0, 0)), _to_dt(ms[i + 1], ref, (23, 59))
+            if a and b and b >= a:
+                opens.append(a); closes.append(b)
+            continue
+        if after.startswith(_OPEN_WORDS):
+            dt = _to_dt(m, ref, (0, 0))
+            if dt: opens.append(dt)
+        elif after.startswith(_CLOSE_WORDS):
+            dt = _to_dt(m, ref, (23, 59))
+            if dt: closes.append(dt)
+    iso = lambda dt: dt.isoformat(timespec="minutes") if dt else None
+    o = min(opens) if opens else None
+    c = max(closes) if closes else None
+    return iso(o), iso(c)

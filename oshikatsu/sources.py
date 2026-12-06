@@ -14,6 +14,10 @@ from .core import (CALENDAR_CATEGORY_MAP, Item, classify, fetch, now_jst,
                    strip_html, to_jst_iso)
 
 
+# 本文は分類・締切の読み取り・AIまとめにだけ使う（保存も公開もしない）
+BODY_LIMIT = 1500
+
+
 # ---------- RSS（WordPress の公式サイトなど） ----------
 def rss(src: dict, cfg: dict) -> list[Item]:
     root = ET.fromstring(fetch(src["url"]))
@@ -21,7 +25,8 @@ def rss(src: dict, cfg: dict) -> list[Item]:
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
         link = (it.findtext("link") or "").strip()
-        desc = strip_html(it.findtext("description"))
+        body = it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or it.findtext("description")
+        desc = strip_html(body, BODY_LIMIT)
         guid = (it.findtext("guid") or link).strip()
         items.append(Item(
             id=f"{src['id']}:{guid}", kind="news", title=title, url=link, source=src["id"],
@@ -33,11 +38,11 @@ def rss(src: dict, cfg: dict) -> list[Item]:
 
 # ---------- WordPress REST API（RSS が空のサイト用） ----------
 def wp_rest(src: dict, cfg: dict) -> list[Item]:
-    url = src["url"] + ("&" if "?" in src["url"] else "?") + "per_page=20&_fields=id,date,link,title,excerpt"
+    url = src["url"] + ("&" if "?" in src["url"] else "?") + "per_page=20&_fields=id,date,link,title,content"
     items = []
     for p in json.loads(fetch(url)):
         title = strip_html(p["title"]["rendered"], 200)
-        desc = strip_html(p.get("excerpt", {}).get("rendered"))
+        desc = strip_html(p.get("content", {}).get("rendered"), BODY_LIMIT)
         # URL の /news/<カテゴリ>/<id>/ をヒントにする（live / media / goods など）
         path_cat = urlparse(p["link"]).path.strip("/").split("/")
         hint = {"live": "live", "goods": "goods", "release": "release", "ticket": "ticket"}.get(

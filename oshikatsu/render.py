@@ -49,16 +49,53 @@ def _md_to_html(md: str) -> str:
     return "\n".join(out)
 
 
-def _row(d: dict, colors: dict, now: datetime, new_hours: int = 24) -> str:
-    when = _fmt(d.get("start"), d.get("all_day")) if d["kind"] == "event" else _fmt(d.get("published"))
+def _deadline_badge(d: dict, now: datetime) -> tuple[str, int]:
+    """チケットの受付状況のバッジと、並べ替え用の順位（小さいほど急ぎ）。"""
+    o = datetime.fromisoformat(d["ticket_open"]) if d.get("ticket_open") else None
+    c = datetime.fromisoformat(d["ticket_close"]) if d.get("ticket_close") else None
+    if c and c >= now:
+        left = (c.date() - now.date()).days
+        when = "今日" if left == 0 else "明日" if left == 1 else f"あと{left}日"
+        urgent = " urgent" if left <= 2 else ""
+        return f'<span class="dl{urgent}">締切 {_fmt(c.isoformat())}（{when}）</span>', 0
+    if o and o > now:
+        return f'<span class="dl soon">受付開始 {_fmt(o.isoformat())}</span>', 1
+    if c and c < now:
+        return '<span class="dl over">受付終了</span>', 3
+    return "", 2
+
+
+def _row(d: dict, colors: dict, now: datetime, new_hours: int = 24, time_only: bool = False) -> str:
+    if d["kind"] == "event":
+        if time_only:
+            when = "終日" if d.get("all_day") else datetime.fromisoformat(d["start"]).strftime("%H:%M")
+        else:
+            when = _fmt(d.get("start"), d.get("all_day"))
+    else:
+        when = _fmt(d.get("published"))
     artists = d.get("artists") or []
     chips = "".join(f'<span class="who" style="--c:{colors.get(a, "#888")}">{html.escape(a)}</span>' for a in artists)
     cat = CATEGORY_LABELS.get(d.get("category"), "その他")
     is_new = d.get("first_seen") and now - datetime.fromisoformat(d["first_seen"]) < timedelta(hours=new_hours)
     new = '<span class="new">NEW</span>' if is_new else ""
-    return (f'<li data-artists="{html.escape("|".join(artists))}">'
-            f'<div class="meta"><time>{when}</time><span class="cat c-{d.get("category")}">{cat}</span>{chips}{new}</div>'
+    badge = _deadline_badge(d, now)[0] if d.get("category") == "ticket" else ""
+    return (f'<li data-artists="{html.escape("|".join(artists))}" class="k-{d.get("category")}">'
+            f'<div class="meta"><time>{when}</time><span class="cat c-{d.get("category")}">{cat}</span>{chips}{new}{badge}</div>'
             f'<a href="{html.escape(d["url"])}" target="_blank" rel="noopener">{html.escape(d["title"])}</a></li>')
+
+
+def _by_day(events: list[dict], colors: dict, now: datetime) -> list[str]:
+    rows, cur = [], None
+    for d in events:
+        day = datetime.fromisoformat(d["start"]).date()
+        if day != cur:
+            cur = day
+            label = "今日" if day == now.date() else "明日" if day == now.date() + timedelta(days=1) else ""
+            wd = WEEK[day.weekday()]
+            cls = " sat" if wd == "土" else " sun" if wd == "日" else ""
+            rows.append(f'<li class="day{cls}">{day.month}/{day.day}({wd}){" " + label if label else ""}</li>')
+        rows.append(_row(d, colors, now, time_only=True))
+    return rows
 
 
 def _section(title: str, rows: list[str], empty: str, sid: str) -> str:
@@ -86,9 +123,12 @@ def build_html(db: dict, cfg: dict) -> str:
     soon = [d for d in events if t(d, "start") and t(d, "start") <= tomorrow_end
             and (t(d, "end") or t(d, "start") + timedelta(hours=2)) >= now]
     later = [d for d in events if t(d, "start") and tomorrow_end < t(d, "start") <= horizon]
-    tickets = sorted((d for d in items if d.get("category") == "ticket" and d["kind"] == "news"
-                      and t(d, "published") and t(d, "published") >= now - timedelta(days=30)),
-                     key=lambda d: d["published"], reverse=True)
+    tickets = [d for d in items if d.get("category") == "ticket" and d["kind"] == "news"
+               and ((t(d, "published") and t(d, "published") >= now - timedelta(days=30))
+                    or (t(d, "ticket_close") and t(d, "ticket_close") >= now))]
+    tickets.sort(key=lambda d: (_deadline_badge(d, now)[1], d.get("ticket_close") or "",
+                                "" if d.get("ticket_close") else d.get("published", "")))
+    birthdays = [d for d in soon if d.get("category") == "birthday" and t(d, "start").date() == now.date()]
     news = sorted((d for d in items if d["kind"] == "news" and d.get("category") != "ticket"
                    and t(d, "published") and t(d, "published") >= new_from),
                   key=lambda d: d["published"], reverse=True)
@@ -110,11 +150,25 @@ def build_html(db: dict, cfg: dict) -> str:
     failed = [k for k, v in status.items() if not v.get("ok")]
     warn = f'<p class="warn">取得に失敗した情報源: {html.escape(", ".join(failed))}</p>' if failed else ""
     r = lambda rows: [_row(d, colors, now) for d in rows]
+    bday = ""
+    if birthdays:
+        names = "、".join(f'{html.escape(d["title"].replace(" 誕生日", ""))}（{html.escape("・".join(d.get("artists") or []))}）'
+                         for d in birthdays)
+        bday = f'<p class="bday">今日は {names} の誕生日です</p>'
 
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(site["title"])}</title>
+<meta name="description" content="{html.escape(site.get("description", ""))}">
+<meta name="theme-color" content="#1d1d1f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="推し活">
+<meta property="og:title" content="{html.escape(site["title"])}">
+<meta property="og:description" content="{html.escape(site.get("description", ""))}">
 <style>
 :root{{--bg:#fafaf7;--fg:#1d1d1f;--sub:#6e6e73;--line:#e5e5e0;--card:#fff}}
 @media (prefers-color-scheme:dark){{:root{{--bg:#111;--fg:#eee;--sub:#999;--line:#2a2a2a;--card:#1a1a1a}}}}
@@ -134,19 +188,27 @@ h2{{font-size:16px;margin:0 0 6px}}h3{{font-size:14px;margin:10px 0 4px}}
 .new{{color:#cf222e;font-weight:700}}.empty{{color:var(--sub)}}
 .digest ul{{padding-left:18px;margin:4px 0}}.note,.warn{{font-size:12px;color:var(--sub)}}.warn{{color:#cf222e}}
 footer{{font-size:12px;color:var(--sub);margin:20px 0}}footer a{{color:var(--sub)}}
-.hide{{display:none}}
+.day{{font-weight:700;font-size:13px;padding:10px 0 2px!important;border-top:0!important;color:var(--fg)}}
+.day.sat{{color:#1f6feb}}.day.sun{{color:#cf222e}}
+.dl{{border-radius:4px;padding:0 6px;background:#fff1f0;color:#cf222e;font-weight:600}}
+.dl.urgent{{background:#cf222e;color:#fff}}.dl.soon{{background:#eef6ff;color:#1f6feb}}.dl.over{{background:transparent;color:var(--sub);font-weight:400}}
+.k-birthday a{{font-weight:600}}
+.bday{{background:linear-gradient(90deg,#fde2ef,#fff4d6);color:#7a2850;border-radius:12px;padding:10px 14px;margin:12px 0;font-weight:600}}
+.hide{{display:none!important}}
 </style></head><body><main>
 <header><h1>{html.escape(site["title"])}</h1><p>{html.escape(site.get("description", ""))}<br>最終更新 {_fmt(now.isoformat())}</p></header>
 <div class="filters">{filters}</div>
 {warn}
+{bday}
 {digest_html}
-{_section("今日・明日", r(soon), "予定はありません", "soon")}
-{_section("チケット・受付（直近30日）", r(tickets), "ありません", "tickets")}
-{_section(f"これからの予定（{site.get('upcoming_days', 14)}日先まで）", r(later), "予定はありません", "later")}
+{_section("今日・明日", _by_day(soon, colors, now), "予定はありません", "soon")}
+{_section("チケット・受付", r(tickets), "ありません", "tickets")}
+{_section(f"これからの予定（{site.get('upcoming_days', 14)}日先まで）", _by_day(later, colors, now), "予定はありません", "later")}
 {_section(f"新着ニュース（{site.get('new_days', 7)}日分）", r(news), "ありません", "news")}
 {_section(f"新着動画（{site.get('new_days', 7)}日分）", r(videos), "ありません", "videos")}
 <footer>
-<p>予定をスマホのカレンダーに入れる（URLをコピーして「購読カレンダー」に追加）: {cal_links}</p>
+<p>スマホではブラウザの「ホーム画面に追加」で、アプリのように開けます。</p>
+<p>予定とチケットの締切をスマホのカレンダーに入れる（URLをコピーして「購読カレンダー」に追加）: {cal_links}</p>
 <p>情報は各公式サイト・BMSG公式カレンダー・公式YouTubeから自動で集めています。タイトルとリンクのみ掲載し、内容は必ずリンク先の公式情報で確認してください。非公式のファンツールです。</p>
 </footer>
 </main>
@@ -156,6 +218,11 @@ document.querySelectorAll('.f').forEach(b=>b.onclick=()=>{{
   const f=b.dataset.f;
   document.querySelectorAll('.list li[data-artists]').forEach(li=>{{
     li.classList.toggle('hide', !!f && !li.dataset.artists.split('|').includes(f));
+  }});
+  document.querySelectorAll('.list .day').forEach(h=>{{
+    let n=h.nextElementSibling, any=false;
+    while(n && !n.classList.contains('day')){{ if(n.dataset.artists!==undefined && !n.classList.contains('hide')) any=true; n=n.nextElementSibling; }}
+    h.classList.toggle('hide', !any);
   }});
   document.querySelectorAll('.list').forEach(ul=>{{
     const rows=ul.querySelectorAll('li[data-artists]');
@@ -217,10 +284,33 @@ def build_ics(events: list[dict], name: str) -> str:
     return "\r\n".join(_fold(l) for l in lines) + "\r\n"
 
 
+def _deadline_events(items: list[dict]) -> list[dict]:
+    """チケットの締切を、カレンダー用の30分の予定にする。"""
+    out = []
+    for d in items:
+        if d.get("category") == "ticket" and d.get("ticket_close"):
+            c = datetime.fromisoformat(d["ticket_close"])
+            out.append(dict(d, id=d["id"] + ":close", title=f'締切: {d["title"]}', kind="event",
+                            start=(c - timedelta(minutes=30)).isoformat(timespec="minutes"),
+                            end=c.isoformat(timespec="minutes"), all_day=False))
+    return out
+
+
+ASSETS = Path(__file__).parent / "assets"
+
+
 def write_all(db: dict, cfg: dict, out: Path) -> None:
     (out / "calendar").mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(build_html(db, cfg), encoding="utf-8")
-    events = sorted((d for d in db["items"].values() if d["kind"] == "event"), key=lambda d: d.get("start") or "")
+    for f in ASSETS.glob("*"):  # アイコンとホーム画面用の設定
+        (out / f.name).write_bytes(f.read_bytes())
+    manifest = {"name": cfg["site"]["title"], "short_name": "推し活", "start_url": ".", "display": "standalone",
+                "background_color": "#fafaf7", "theme_color": "#1d1d1f",
+                "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+                          {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
+    (out / "manifest.webmanifest").write_text(json.dumps(manifest, ensure_ascii=False), encoding="utf-8")
+    events = sorted([d for d in db["items"].values() if d["kind"] == "event"] + _deadline_events(list(db["items"].values())),
+                    key=lambda d: d.get("start") or "")
     title = cfg["site"]["title"]
     (out / "calendar" / "all.ics").write_text(build_ics(events, title), encoding="utf-8", newline="")
     for a in cfg["artists"]:

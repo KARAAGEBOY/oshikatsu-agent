@@ -9,12 +9,13 @@ from __future__ import annotations
 import argparse
 import sys
 import traceback
+from datetime import datetime
 from pathlib import Path
 
 import yaml
 
 from oshikatsu import digest, render, store
-from oshikatsu.core import now_jst
+from oshikatsu.core import extract_ticket_window, now_jst
 from oshikatsu.sources import ADAPTERS
 
 ROOT = Path(__file__).parent
@@ -51,9 +52,14 @@ def main() -> int:
         kept = []
         for it in items:
             it.artists = store.tag_artists(it, src, cfg["artists"])
+            if it.category == "ticket":
+                ref = datetime.fromisoformat(it.published) if it.published else now_jst()
+                it.ticket_open, it.ticket_close = extract_ticket_window(f"{it.title} {it.excerpt}", ref)
             if it.artists:  # 追いかけているアーティストの話だけ残す
                 kept.append(it)
-        added = store.merge(db, kept, first_run)
+        # 初回、または情報源を足した直後は、過去の分が全部「新着」にならないようにする
+        is_new_source = src["id"] not in db.get("source_status", {})
+        added = store.merge(db, kept, first_run or is_new_source)
         total_new += added
         db.setdefault("source_status", {})[src["id"]] = {"ok": True, "at": now, "fetched": len(items), "kept": len(kept)}
         print(f"[{src['id']}] 取得 {len(items)} 件 / 対象 {len(kept)} 件 / 新規 {added} 件")

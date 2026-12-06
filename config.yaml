@@ -49,6 +49,10 @@ sources:
     type: rss
     url: "https://mazzel.tokyo/feed/"
     artist: "MAZZEL"
+  - id: hana_news
+    type: rss
+    url: "https://hana.b-rave.tokyo/feed/"
+    artist: "HANA"
   - id: bmsg_news
     type: rss
     url: "https://bmsg.tokyo/feed/"
@@ -68,6 +72,10 @@ sources:
     type: youtube
     channel_id: "UCMF_5h2OejEhVorTB02UUSg"
     artist: "MAZZEL"
+  - id: hana_youtube
+    type: youtube
+    channel_id: "UCJqWKSEmDP9ph3iVYCKyl3Q"
+    artist: "HANA"
 
 # AIまとめ（任意）。ANTHROPIC_API_KEY が無いときは自動でスキップされる
 llm:
