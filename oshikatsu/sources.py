@@ -79,6 +79,7 @@ def youtube(src: dict, cfg: dict) -> list[Item]:
 
 # ---------- BMSG 公式カレンダー（出演予定） ----------
 def _month_starts(n_ahead: int) -> list[date]:
+    """取りに行く月の1日の一覧。公式カレンダーは今月より前の月を出さないので、今月から。"""
     d = now_jst().date().replace(day=1)
     out = [d]
     for _ in range(n_ahead):

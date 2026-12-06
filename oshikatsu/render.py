@@ -125,6 +125,12 @@ def build_html(db: dict, cfg: dict) -> str:
     soon = [d for d in events if t(d, "start") and t(d, "start") <= tomorrow_end
             and (t(d, "end") or t(d, "start") + timedelta(hours=2)) >= now]
     later = [d for d in events if t(d, "start") and tomorrow_end < t(d, "start") <= horizon]
+    # 最近の活動: もう終わった予定を、新しい日から順に
+    past_from = (now - timedelta(days=int(site.get("past_days", 14)))).replace(hour=0, minute=0)
+    past = [d for d in events if t(d, "start") and past_from <= t(d, "start")
+            and (t(d, "end") or t(d, "start") + timedelta(hours=2)) < now
+            and d.get("category") != "birthday"]
+    past.sort(key=lambda d: (-t(d, "start").toordinal(), d["start"]))
     tickets = [d for d in items if d.get("category") == "ticket" and d["kind"] == "news"
                and ((t(d, "published") and t(d, "published") >= now - timedelta(days=30))
                     or (t(d, "ticket_close") and t(d, "ticket_close") >= now))]
@@ -213,7 +219,7 @@ h2 .n{{font-weight:400;color:var(--sub);font-size:13px}}
 </style></head><body data-base="{html.escape(site.get("url") or "")}"><main>
 <header><h1>{html.escape(site["title"])}</h1><p>{html.escape(site.get("description", ""))}<br>最終更新 <time id="upd" datetime="{now.isoformat(timespec="minutes")}">{_fmt(now.isoformat())}</time></p></header>
 <div class="filters">{filters}</div>
-<nav class="jump"><a href="#soon">今日・明日</a><a href="#tickets">チケット</a><a href="#later">これから</a><a href="#news">ニュース</a><a href="#videos">動画</a><a href="#subscribe">カレンダー登録</a></nav>
+<nav class="jump"><a href="#soon">今日・明日</a><a href="#tickets">チケット</a><a href="#later">これから</a><a href="#past">最近の活動</a><a href="#news">ニュース</a><a href="#videos">動画</a><a href="#subscribe">カレンダー登録</a></nav>
 <div class="tools"><input id="q" type="search" placeholder="キーワードで絞り込む（例: ラジオ、MV、メンバー名）"></div>
 <p class="stale hide" id="stale">しばらく更新されていません。GitHub の Actions が止まっていないか確かめてください。</p>
 {warn}
@@ -222,6 +228,7 @@ h2 .n{{font-weight:400;color:var(--sub);font-size:13px}}
 {_section("今日・明日", _by_day(soon, colors, now), "予定はありません", "soon")}
 {_section("チケット・受付", r(tickets), "ありません", "tickets")}
 {_section(f"これからの予定（{site.get('upcoming_days', 14)}日先まで）", _by_day(later, colors, now), "予定はありません", "later")}
+{_section(f"最近の活動（{site.get('past_days', 14)}日前まで）", _by_day(past, colors, now), "ありません", "past")}
 {_section(f"新着ニュース（{site.get('new_days', 7)}日分）", r(news), "ありません", "news")}
 {_section(f"新着動画（{site.get('new_days', 7)}日分）", r(videos), "ありません", "videos")}
 <section id="subscribe"><h2>カレンダーに登録</h2>

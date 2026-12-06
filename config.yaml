@@ -9,9 +9,12 @@ site:
   timezone: "Asia/Tokyo"
   # 公開ページのURL（お知らせやフィードのリンクに使う）。GitHub Actions で動かすなら空でも自動で入る
   url: "https://karaageboy.github.io/oshikatsu-agent/"
-  # 「新着」とみなす日数、「今後の予定」を出す日数
-  new_days: 7
+  # ニュース・動画を出す日数、「今後の予定」を出す日数
+  new_days: 14
   upcoming_days: 14
+  # 「最近の活動」でさかのぼる日数（終わった出演・ライブなど）
+  # 公式カレンダーは今月より前を出さないので、月初めは手元に貯まった分だけになる
+  past_days: 14
 
 # 追いかけるアーティスト。focus: true は画面で上に出る「最推し」
 # aliases は、ニュースのタイトルから誰の話かを見分けるための別名

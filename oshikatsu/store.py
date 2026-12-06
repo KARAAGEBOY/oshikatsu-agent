@@ -49,6 +49,9 @@ def merge(db: dict, new_items: list[Item], first_run: bool = False) -> list[str]
             # 本文が取れなかった回でも、前に読めた締切は残す
             for k in ("ticket_open", "ticket_close"):
                 d[k] = d.get(k) or old.get(k)
+        elif d["kind"] == "event" and d.get("start") and d["start"] < now:
+            # さかのぼって取った、もう始まっている予定は「新着」にもお知らせにもしない
+            d["first_seen"] = d["start"]
         else:
             # 初回は全部が「新着」にならないよう、公開日時（予定は前日）を初見とみなす
             d["first_seen"] = ((d.get("published") or (now_jst() - timedelta(days=1)).isoformat(timespec="minutes"))
