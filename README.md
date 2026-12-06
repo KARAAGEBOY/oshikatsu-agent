@@ -60,8 +60,8 @@ flowchart LR
 
 ## 自分用に作る（5分）
 
-1. このリポジトリを **Fork**（または「Use this template」）する
-2. `config.yaml` の `artists` と `sources` を自分の推しに書き換える（下の「別の推しに使う」）
+1. このリポジトリの「**Use this template**」→「Create a new repository」で自分用にコピーする（Public を選ぶ）
+2. `config.yaml` の `artists` と `sources` を自分の推しに書き換える（下の「別の推しに使う」）。GitHub の画面でファイルを開き、鉛筆マークで編集できる。外したアーティスト・情報源の古い項目は次の実行で自動で消える
 3. リポジトリの **Settings → Pages** で、Source を「Deploy from a branch」、Branch を `main` / `/docs` にする
 4. **Actions** タブで workflow を有効にし、`update` を「Run workflow」で1回動かす
 5. 数分後、`https://<あなたのユーザー名>.github.io/<リポジトリ名>/` を開く
@@ -98,6 +98,8 @@ python tools/find_sources.py https://公式サイトのURL/ --artist "グルー�
 ```
 
 RSS・WordPress の REST API・YouTube のチャンネルIDを調べて、`config.yaml` に貼る形で出します。
+パソコンに Python を入れていなくても、GitHub の **Actions → find-sources → Run workflow** で URL とグループ名を入れれば、
+実行結果の Summary に同じものが出ます。
 手で調べるときは下の表のとおりです。
 
 | 探すもの | 調べ方 | type |

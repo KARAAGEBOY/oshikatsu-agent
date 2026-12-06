@@ -66,6 +66,12 @@ def _too_old(d: dict, now: datetime) -> bool:
     return age > timedelta(days=KEEP_DAYS.get(d["kind"], 180))
 
 
-def prune(db: dict) -> None:
+def prune(db: dict, source_ids: set[str] | None = None, followed: set[str] | None = None) -> None:
+    """古い項目と、config.yaml から外した情報源・アーティストの項目を消す。"""
     now = now_jst()
-    db["items"] = {k: d for k, d in db["items"].items() if not _too_old(d, now)}
+    db["items"] = {k: d for k, d in db["items"].items()
+                   if not _too_old(d, now)
+                   and (source_ids is None or d["source"] in source_ids)
+                   and (followed is None or set(d.get("artists") or []) & followed)}
+    if source_ids is not None:
+        db["source_status"] = {k: v for k, v in db.get("source_status", {}).items() if k in source_ids}

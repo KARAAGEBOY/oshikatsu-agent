@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:46+09:00",
+ "generated_at": "2026-12-06T20:48+09:00",
  "items": [
   {
    "id": "bmsg_calendar:1dcc47e0-0603-4c5d-b084-ed7a40cb73e3",
@@ -1104,24 +1104,6 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_news:1645",
-   "kind": "news",
-   "title": "文化放送『トンボ鉛筆 presents レコメン！受験生応援スペシャル』KANON・GOICHI 出演",
-   "url": "https://starglow.tokyo/news/media/1645/",
-   "source": "starglow_news",
-   "artists": [
-    "STARGLOW"
-   ],
-   "published": "2026-12-04T19:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "category": "radio",
-   "first_seen": "2026-12-04T19:30+09:00",
-   "ticket_open": null,
-   "ticket_close": null
-  },
-  {
    "id": "hana_youtube:u_FcGGNGV8c",
    "kind": "video",
    "title": "Slidin' KOHARU with ILLIT YUNAH #ILLIT #YUNAH #HANA #Slidin",
@@ -1135,6 +1117,24 @@
    "end": null,
    "all_day": false,
    "category": "video",
+   "first_seen": "2026-12-04T19:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_news:1645",
+   "kind": "news",
+   "title": "文化放送『トンボ鉛筆 presents レコメン！受験生応援スペシャル』KANON・GOICHI 出演",
+   "url": "https://starglow.tokyo/news/media/1645/",
+   "source": "starglow_news",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-04T19:30+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "radio",
    "first_seen": "2026-12-04T19:30+09:00",
    "ticket_open": null,
    "ticket_close": null
@@ -2453,13 +2453,13 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:BebAh3kjNms",
+   "id": "hana_youtube:VFIxQK1TjOE",
    "kind": "video",
-   "title": "#ファッショニスタ #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=BebAh3kjNms",
-   "source": "starglow_youtube",
+   "title": "HANA / Slidin - Performance Video-",
+   "url": "https://www.youtube.com/watch?v=VFIxQK1TjOE",
+   "source": "hana_youtube",
    "artists": [
-    "STARGLOW"
+    "HANA"
    ],
    "published": "2026-11-20T22:00+09:00",
    "start": null,
@@ -2471,13 +2471,13 @@
    "ticket_close": null
   },
   {
-   "id": "hana_youtube:VFIxQK1TjOE",
+   "id": "starglow_youtube:BebAh3kjNms",
    "kind": "video",
-   "title": "HANA / Slidin - Performance Video-",
-   "url": "https://www.youtube.com/watch?v=VFIxQK1TjOE",
-   "source": "hana_youtube",
+   "title": "#ファッショニスタ #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=BebAh3kjNms",
+   "source": "starglow_youtube",
    "artists": [
-    "HANA"
+    "STARGLOW"
    ],
    "published": "2026-11-20T22:00+09:00",
    "start": null,

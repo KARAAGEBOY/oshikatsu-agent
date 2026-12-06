@@ -1,0 +1,33 @@
+name: find-sources
+
+# Actions 画面の「Run workflow」で公式サイトのURLを入れると、
+# config.yaml に貼る設定を、実行結果の Summary に出す（パソコンに何も入れなくてよい）
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "公式サイトのURL（例: https://befirst.tokyo/）"
+        required: true
+      artist:
+        description: "config.yaml の artists に書いた名前"
+        required: true
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 情報源を探す
+        env:
+          URL: ${{ inputs.url }}
+          ARTIST: ${{ inputs.artist }}
+        run: |
+          {
+            echo '## config.yaml の sources: の下に貼り付けてください'
+            echo '```yaml'
+            python tools/find_sources.py "$URL" --artist "$ARTIST"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

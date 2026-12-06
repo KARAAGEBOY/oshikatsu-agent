@@ -64,7 +64,7 @@ def main() -> int:
         db.setdefault("source_status", {})[src["id"]] = {"ok": True, "at": now, "fetched": len(items), "kept": len(kept)}
         print(f"[{src['id']}] 取得 {len(items)} 件 / 対象 {len(kept)} 件 / 新規 {added} 件")
 
-    store.prune(db)
+    store.prune(db, {s["id"] for s in cfg["sources"]}, {a["name"] for a in cfg["artists"]})
     if not args.no_llm:
         d = digest.build(db, cfg)
         if d:
