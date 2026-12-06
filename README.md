@@ -149,6 +149,25 @@ RSS・WordPress の REST API・YouTube のチャンネルIDを調べて、`confi
 | RSSが空のサイト | WordPress 製なら `/wp-json/wp/v2/types` を開き、`rest_base` にニュース用の名前（`news` など）があるか見る | `wp_rest` |
 | YouTube | チャンネルページのソースで `"externalId":"UC` を検索。`UC` から始まる文字列がチャンネルID | `youtube` |
 | BMSG の出演予定 | `https://calendar-bmsg.tokyo/`（BMSG所属なら共通） | `bmsg_calendar` |
+| 公式カレンダーに載らないレギュラー番組 | 番組の公式ページで曜日と時刻を調べて、自分で書く（下の例） | `weekly` |
+
+毎週のレギュラー番組（ラジオなど）は、公式カレンダーに載らないことがあります。そのときは `weekly` で書きます。
+
+```yaml
+  - id: millionbillion
+    type: weekly
+    title: "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）"
+    artist: "BE:FIRST"
+    weekday: "土"
+    time: "24:00"        # ラジオ欄どおりに書ける（土曜の 24:00 = 日曜 0:00）
+    minutes: 60
+    category: radio
+    url: "https://www.j-wave.co.jp/original/millionbillion/"
+    # until: "2027-03-31"      最終回の日
+    # skip: ["2026-12-26"]     休みの回
+```
+
+公式カレンダーに同じ回（同じアーティスト・同じ種類・30分以内）が載ったら、設定から作った方は自動で消えます。
 
 新しい種類の情報源を足すときは、`oshikatsu/sources.py` に「設定を受け取って `Item` のリストを返す関数」を書き、`ADAPTERS` に登録します。
 

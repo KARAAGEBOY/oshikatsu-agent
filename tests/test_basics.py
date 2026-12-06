@@ -118,3 +118,23 @@ class Output(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Weekly(unittest.TestCase):
+    def test_late_night_and_dedupe(self):
+        from oshikatsu import sources, store
+        src = {"id": "mb", "type": "weekly", "title": "番組", "artist": "BE:FIRST", "weekday": "土", "time": 1440,
+               "minutes": 60, "url": "https://example.com/", "skip": []}
+        cfg = {"site": {"past_days": 14, "upcoming_days": 14}}
+        items = sources.weekly(src, cfg)
+        self.assertTrue(items)
+        for it in items:
+            self.assertEqual(datetime.fromisoformat(it.start).weekday(), 6)  # 土曜24:00 = 日曜0:00
+            self.assertTrue(it.start.endswith("T00:00+09:00"))
+        db = {"items": {it.id: dict(it.to_dict(), first_seen=it.start) for it in items}}
+        first = items[0]
+        db["items"]["cal:1"] = {"id": "cal:1", "kind": "event", "source": "cal", "artists": ["BE:FIRST"],
+                                "category": "radio", "start": first.start, "title": "公式の回", "url": "u"}
+        store.drop_weekly_duplicates(db, {"mb"})
+        self.assertNotIn(first.id, db["items"])
+        self.assertEqual(len(db["items"]), len(items))  # 1件消えて、公式の回が残る

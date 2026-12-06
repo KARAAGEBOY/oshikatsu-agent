@@ -61,6 +61,21 @@ def merge(db: dict, new_items: list[Item], first_run: bool = False) -> list[str]
     return added
 
 
+def drop_weekly_duplicates(db: dict, weekly_ids: set[str]) -> None:
+    """毎週の番組が、公式カレンダーにも同じ回として載っていたら、設定から作った方を消す。"""
+    if not weekly_ids:
+        return
+    others = [d for d in db["items"].values() if d["kind"] == "event" and d["source"] not in weekly_ids and d.get("start")]
+    for k, d in list(db["items"].items()):
+        if d["source"] not in weekly_ids or not d.get("start"):
+            continue
+        s = datetime.fromisoformat(d["start"])
+        for o in others:
+            if set(o.get("artists") or []) & set(d.get("artists") or [])                     and abs(datetime.fromisoformat(o["start"]) - s) <= timedelta(minutes=30)                     and o.get("category") == d.get("category"):
+                del db["items"][k]
+                break
+
+
 def _too_old(d: dict, now: datetime) -> bool:
     ref = d.get("end") or d.get("start") or d.get("published") or d.get("first_seen")
     try:

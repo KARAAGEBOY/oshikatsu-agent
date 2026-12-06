@@ -4,7 +4,7 @@
 # ============================================================
 
 site:
-  title: "BMSG 推し活ダッシュボード"
+  title: "BMSG 推し活ダッシュボード（非公式）"
   description: "SNSを見なくても、公式の最新情報と予定がここにまとまる"
   timezone: "Asia/Tokyo"
   # 公開ページのURL（お知らせやフィードのリンクに使う）。GitHub Actions で動かすなら空でも自動で入る
@@ -39,6 +39,7 @@ artists:
 #   wp_rest       : WordPress の REST API（RSSが空のサイト用）
 #   youtube       : YouTube チャンネルの公式RSS
 #   bmsg_calendar : BMSG公式カレンダー（出演予定）
+#   weekly        : 公式カレンダーに載らない毎週のレギュラー番組（自分で書く。取りに行かない）
 # artist を書くと、その情報源の項目はすべてそのアーティスト扱いになる。
 # 書かないと、タイトルの aliases から見分ける。
 sources:
@@ -65,6 +66,18 @@ sources:
     type: bmsg_calendar
     url: "https://calendar-bmsg.tokyo/"
     months_ahead: 1
+  # 毎週のレギュラー番組。公式カレンダーに同じ回が載ったら、自動でそちらだけにする
+  #   weekday: 月〜日 / time: ラジオ欄どおり（土曜の 24:00 = 日曜 0:00）/ minutes: 放送の長さ
+  #   until: "2027-03-31"（最終回の日）/ skip: ["2026-12-26"]（休みの回）も書ける
+  - id: millionbillion
+    type: weekly
+    title: "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）"
+    artist: "BE:FIRST"
+    weekday: "土"
+    time: "24:00"
+    minutes: 60
+    category: radio
+    url: "https://www.j-wave.co.jp/original/millionbillion/"
   - id: befirst_youtube
     type: youtube
     channel_id: "UChNkqst-cjAoIbXb-ukn_tQ"

@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BMSG 推し活ダッシュボード</title>
+<title>BMSG 推し活ダッシュボード（非公式）</title>
 <meta name="description" content="SNSを見なくても、公式の最新情報と予定がここにまとまる">
 <meta name="theme-color" content="#1d1d1f">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="alternate" type="application/atom+xml" title="BMSG 推し活ダッシュボード" href="feed/all.xml">
+<link rel="alternate" type="application/atom+xml" title="BMSG 推し活ダッシュボード（非公式）" href="feed/all.xml">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="推し活">
-<meta property="og:title" content="BMSG 推し活ダッシュボード">
+<meta property="og:title" content="BMSG 推し活ダッシュボード（非公式）">
 <meta property="og:description" content="SNSを見なくても、公式の最新情報と予定がここにまとまる">
 <style>
 :root{--bg:#fafaf7;--fg:#1d1d1f;--sub:#6e6e73;--line:#e5e5e0;--card:#fff}
 @media (prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--sub:#999;--line:#2a2a2a;--card:#1a1a1a}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
 main{max-width:760px;margin:0 auto;padding:16px}
-header h1{font-size:20px;margin:8px 0 2px}header p{margin:0;color:var(--sub);font-size:13px}
+header h1{font-size:20px;margin:8px 0 2px}.unoff{font-size:12px}header p{margin:0;color:var(--sub);font-size:13px}
 .filters{position:sticky;top:0;background:var(--bg);padding:10px 0;display:flex;gap:6px;flex-wrap:wrap;z-index:1}
 .f{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer}
 .f.on{background:var(--c,var(--fg));border-color:var(--c,var(--fg));color:#fff}
@@ -46,7 +46,7 @@ h2 .n{font-weight:400;color:var(--sub);font-size:13px}
 .cals{list-style:none;padding:0;margin:6px 0}.cal{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:4px 0}.cal b{flex-basis:100%;font-size:14px}
 .btn{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;padding:2px 8px;font-size:12px;cursor:pointer;text-decoration:none}
 </style></head><body data-base="https://karaageboy.github.io/oshikatsu-agent/"><main>
-<header><h1>BMSG 推し活ダッシュボード</h1><p>SNSを見なくても、公式の最新情報と予定がここにまとまる<br>最終更新 <time id="upd" datetime="2026-12-06T22:55+09:00">12/6(日) 22:55</time></p></header>
+<header><h1>BMSG 推し活ダッシュボード（非公式）</h1><p>SNSを見なくても、公式の最新情報と予定がここにまとまる<br><span class="unoff">非公式のファンツールです。各アーティスト・事務所とは関係ありません。</span><br>最終更新 <time id="upd" datetime="2026-12-06T23:37+09:00">12/6(日) 23:37</time></p></header>
 <div class="filters"><button class="f on" data-f="">すべて</button><button class="f" data-f="BE:FIRST" style="--c:#1f6feb">BE:FIRST</button><button class="f" data-f="STARGLOW" style="--c:#d29922">STARGLOW</button><button class="f" data-f="MAZZEL" style="--c:#8957e5">MAZZEL</button><button class="f" data-f="HANA" style="--c:#db61a2">HANA</button></div>
 <nav class="jump"><a href="#soon">今日・明日</a><a href="#tickets">チケット</a><a href="#later">これから</a><a href="#past">最近の活動</a><a href="#news">ニュース</a><a href="#videos">動画</a><a href="#subscribe">カレンダー登録</a></nav>
 <div class="tools"><input id="q" type="search" placeholder="キーワードで絞り込む（例: ラジオ、MV、メンバー名）"></div>
@@ -69,6 +69,8 @@ h2 .n{font-weight:400;color:var(--sub);font-size:13px}
 <li class="day sat">12/12(土)</li>
 <li data-artists="STARGLOW" class="k-live"><div class="meta"><time>終日</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">SKY-HI Birthday Bash 2026 -X- “SKY-HI X FRIENDS” OPEN 17:30 / START 18:30</a></li>
 <li data-artists="MAZZEL" class="k-radio"><div class="meta"><time>22:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.tbsradio.jp/talk/" target="_blank" rel="noopener">TALK ABOUT（TBSラジオ）</a></li>
+<li class="day sun">12/13(日)</li>
+<li data-artists="BE:FIRST" class="k-radio"><div class="meta"><time>00:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.j-wave.co.jp/original/millionbillion/" target="_blank" rel="noopener">MILLION BILLION（J-WAVE・毎週土曜 24:00〜）</a></li>
 <li class="day">12/14(月)</li>
 <li data-artists="STARGLOW" class="k-birthday"><div class="meta"><time>終日</time><span class="cat c-birthday">誕生日</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">GOICHI 誕生日</a></li>
 <li data-artists="HANA" class="k-tv"><div class="meta"><time>18:30</time><span class="cat c-tv">テレビ・出演</span><span class="who" style="--c:#db61a2">HANA</span></div><a href="https://www.tbs.co.jp/cdtv_livelive/" target="_blank" rel="noopener">CDTVライブ！ライブ！クリスマス LOVE SONG Fes.（TBS）</a></li>
@@ -85,8 +87,11 @@ h2 .n{font-weight:400;color:var(--sub);font-size:13px}
 <li data-artists="BE:FIRST" class="k-radio"><div class="meta"><time>07:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://funky802.com/site/pickup_detail/8422" target="_blank" rel="noopener">SATURDAY AMUSIC ISLANDS -MORNING EDITION-（FM802）</a></li>
 <li data-artists="MAZZEL" class="k-radio"><div class="meta"><time>22:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.tbsradio.jp/talk/" target="_blank" rel="noopener">TALK ABOUT（TBSラジオ）</a></li>
 <li class="day sun">12/20(日)</li>
+<li data-artists="BE:FIRST" class="k-radio"><div class="meta"><time>00:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.j-wave.co.jp/original/millionbillion/" target="_blank" rel="noopener">MILLION BILLION（J-WAVE・毎週土曜 24:00〜）</a></li>
 <li data-artists="BE:FIRST" class="k-radio"><div class="meta"><time>21:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://funky802.com/site/pickup_detail/8422" target="_blank" rel="noopener">802 BINTANG GARDEN BE:FIRST 5th Anniversary Radio - 5 MISSION TO DOME（FM802）</a></li></ul></section>
-<section id="past"><h2>最近の活動（14日前まで） <span class="n"></span></h2><ul class="list"><li class="day sat">12/5(土)</li>
+<section id="past"><h2>最近の活動（14日前まで） <span class="n"></span></h2><ul class="list"><li class="day sun">12/6(日) 今日</li>
+<li data-artists="BE:FIRST" class="k-radio"><div class="meta"><time>00:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.j-wave.co.jp/original/millionbillion/" target="_blank" rel="noopener">MILLION BILLION（J-WAVE・毎週土曜 24:00〜）</a></li>
+<li class="day sat">12/5(土)</li>
 <li data-artists="HANA" class="k-radio"><div class="meta"><time>00:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#db61a2">HANA</span></div><a href="https://www.allnightnippon.com/hana/" target="_blank" rel="noopener">HANAのオールナイトニッポンX（ニッポン放送）</a></li>
 <li data-artists="MAZZEL" class="k-radio"><div class="meta"><time>22:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.tbsradio.jp/talk/" target="_blank" rel="noopener">TALK ABOUT（TBSラジオ）</a></li>
 <li data-artists="BE:FIRST" class="k-tv"><div class="meta"><time>23:00</time><span class="cat c-tv">テレビ・出演</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.nhk.jp/g/ts/WX1N9WR8GY/blog/bl/p7x4Gzaqg7/bp/pP5x3MM8VW/" target="_blank" rel="noopener">Venue101 Presents BE:FIRST まだ見ぬ世界へ（NHK総合）</a></li>
@@ -109,7 +114,9 @@ h2 .n{font-weight:400;color:var(--sub);font-size:13px}
 <li data-artists="HANA" class="k-tv"><div class="meta"><time>18:30</time><span class="cat c-tv">テレビ・出演</span><span class="who" style="--c:#db61a2">HANA</span></div><a href="https://www.fujitv.co.jp/FNS/" target="_blank" rel="noopener">2026 FNS歌謡祭（フジテレビ系）</a></li>
 <li data-artists="STARGLOW" class="k-radio"><div class="meta"><time>19:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://www.fmnorth.co.jp/radiogroove/" target="_blank" rel="noopener">RADIO GROOVE（FM NORTH WAVE）</a></li>
 <li class="day">12/1(火)</li>
-<li data-artists="MAZZEL" class="k-live"><div class="meta"><time>18:00</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（埼玉） OPEN 17:00 / START 18:00</a></li></ul></section>
+<li data-artists="MAZZEL" class="k-live"><div class="meta"><time>18:00</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（埼玉） OPEN 17:00 / START 18:00</a></li>
+<li class="day sun">11/29(日)</li>
+<li data-artists="BE:FIRST" class="k-radio"><div class="meta"><time>00:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.j-wave.co.jp/original/millionbillion/" target="_blank" rel="noopener">MILLION BILLION（J-WAVE・毎週土曜 24:00〜）</a></li></ul></section>
 <section id="news"><h2>新着ニュース（14日分） <span class="n"></span></h2><ul class="list"><li data-artists="BE:FIRST|STARGLOW" class="k-live"><div class="meta"><time>12/6(日) 20:11</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#1f6feb">BE:FIRST</span><span class="who" style="--c:#d29922">STARGLOW</span><span class="new">NEW</span></div><a href="https://bmsg.tokyo/release/teamc-yolo/" target="_blank" rel="noopener">12月7日(月) Team C「YOLO -You Only Live Once-」配信リリース</a></li>
 <li data-artists="MAZZEL" class="k-live"><div class="meta"><time>12/5(土) 18:00</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://mazzel.tokyo/news/5794/" target="_blank" rel="noopener">2027/1/13(水)発売「MAZZEL 1st Arena Tour 2026 “Shall we hit the Banquet?”」購入特典の絵柄が決定！</a></li>
 <li data-artists="STARGLOW" class="k-radio"><div class="meta"><time>12/4(金) 19:30</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://starglow.tokyo/news/media/1645/" target="_blank" rel="noopener">文化放送『トンボ鉛筆 presents レコメン！受験生応援スペシャル』KANON・GOICHI 出演</a></li>
@@ -136,7 +143,7 @@ h2 .n{font-weight:400;color:var(--sub);font-size:13px}
 <section id="videos"><h2>新着動画（14日分） <span class="n"></span></h2><ul class="list"><li data-artists="MAZZEL" class="k-video"><div class="meta"><time>12/6(日) 20:26</time><span class="cat c-video">動画</span><span class="who" style="--c:#8957e5">MAZZEL</span><span class="new">NEW</span></div><a href="https://www.youtube.com/watch?v=oSQZnj-IiQs" target="_blank" rel="noopener">僕をあげるよ #Touch #MAZZEL_Touch #EIKI #MAZZEL</a></li>
 <li data-artists="STARGLOW" class="k-video"><div class="meta"><time>12/6(日) 18:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#d29922">STARGLOW</span><span class="new">NEW</span></div><a href="https://www.youtube.com/watch?v=vUsB55Xsz70" target="_blank" rel="noopener">STARGLOW ‘Aurora’ TBS系「CDTVライブ！ライブ！」 #CDTVライブライブ  #CDTV #STARGLOW #SG_Aurora</a></li>
 <li data-artists="BE:FIRST" class="k-video"><div class="meta"><time>12/6(日) 12:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span><span class="new">NEW</span></div><a href="https://www.youtube.com/watch?v=Qkfdl-udUxA" target="_blank" rel="noopener">BE:FIRST / Dance on Christmas -Music Video-</a></li>
-<li data-artists="BE:FIRST" class="k-video"><div class="meta"><time>12/5(土) 23:30</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span><span class="new">NEW</span></div><a href="https://www.youtube.com/watch?v=h2iX3etsPMY" target="_blank" rel="noopener">BE:FIRST 海外ドキュメンタリー &quot;J-POP DREAM&quot;  Teaser2</a></li>
+<li data-artists="BE:FIRST" class="k-video"><div class="meta"><time>12/5(土) 23:30</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.youtube.com/watch?v=h2iX3etsPMY" target="_blank" rel="noopener">BE:FIRST 海外ドキュメンタリー &quot;J-POP DREAM&quot;  Teaser2</a></li>
 <li data-artists="STARGLOW" class="k-video"><div class="meta"><time>12/5(土) 20:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://www.youtube.com/watch?v=VPiwDZD9AYQ" target="_blank" rel="noopener">HIROSHIMA CONTI-NeW FeS 2026 THANK YOU✨ #continewfes #コンフェス #STARGLOW</a></li>
 <li data-artists="MAZZEL" class="k-video"><div class="meta"><time>12/5(土) 19:06</time><span class="cat c-video">動画</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.youtube.com/watch?v=5MhYAPf7Eo0" target="_blank" rel="noopener">#MAZZEL_Touch w/ #武藤潤 さん #原因は自分にある。 ありがとうございました💍#EIKI #MAZZEL</a></li>
 <li data-artists="HANA" class="k-video"><div class="meta"><time>12/4(金) 19:30</time><span class="cat c-video">動画</span><span class="who" style="--c:#db61a2">HANA</span></div><a href="https://www.youtube.com/watch?v=u_FcGGNGV8c" target="_blank" rel="noopener">Slidin&#x27; KOHARU with ILLIT YUNAH #ILLIT #YUNAH #HANA #Slidin</a></li>
@@ -174,7 +181,7 @@ h2 .n{font-weight:400;color:var(--sub);font-size:13px}
 <footer>
 <p>スマホではブラウザの「ホーム画面に追加」で、アプリのように開けます。</p>
 <p>フィードリーダーで読む（Atom）: <a href="feed/all.xml">全員</a> <a href="feed/be-first.xml">BE:FIRST</a> <a href="feed/starglow.xml">STARGLOW</a> <a href="feed/mazzel.xml">MAZZEL</a> <a href="feed/hana.xml">HANA</a></p>
-<p>情報は各公式サイト・BMSG公式カレンダー・公式YouTubeから自動で集めています。タイトルとリンクのみ掲載し、内容は必ずリンク先の公式情報で確認してください。非公式のファンツールです。</p>
+<p>情報は各公式サイト・BMSG公式カレンダー・公式YouTubeから自動で集めています（毎週のレギュラー番組は設定から作っているので、休みの回などは番組の公式ページで確かめてください）。タイトルとリンクのみ掲載し、内容は必ずリンク先の公式情報で確認してください。非公式のファンツールで、各アーティスト・事務所とは関係ありません。</p>
 </footer>
 </main>
 <script>

@@ -135,4 +135,40 @@ def bmsg_calendar(src: dict, cfg: dict) -> list[Item]:
     return items
 
 
-ADAPTERS = {"rss": rss, "wp_rest": wp_rest, "youtube": youtube, "bmsg_calendar": bmsg_calendar}
+WEEKDAYS = "月火水木金土日"
+
+
+def weekly(src: dict, cfg: dict) -> list[Item]:
+    """公式カレンダーに載らない毎週のレギュラー番組を、設定から予定にする（どこにも取りに行かない）。
+
+    時刻はラジオ欄の書き方どおり 24:00〜29:59 も書ける（土曜 24:00 = 日曜 0:00）。
+    """
+    from datetime import datetime
+    from .core import JST
+    wd = WEEKDAYS.index(str(src["weekday"])[0])
+    t = src["time"]
+    hh, mm = divmod(t, 60) if isinstance(t, int) else (int(x) for x in str(t).split(":"))
+    minutes = int(src.get("minutes", 60))
+    site = cfg.get("site") or {}
+    today = now_jst().date()
+    first = today - timedelta(days=int(site.get("past_days", 14)))
+    last = today + timedelta(days=int(site.get("upcoming_days", 14)))
+    until = date.fromisoformat(str(src["until"])) if src.get("until") else None
+    skip = {str(d) for d in src.get("skip") or []}
+    items = []
+    day = first + timedelta(days=(wd - first.weekday()) % 7)
+    while day <= last:
+        if not (until and day > until) and day.isoformat() not in skip:
+            start = datetime(day.year, day.month, day.day, tzinfo=JST) + timedelta(hours=hh, minutes=mm)
+            items.append(Item(
+                id=f"{src['id']}:{day.isoformat()}", kind="event", title=src["title"],
+                url=src.get("url", ""), source=src["id"], artists=[src["artist"]] if src.get("artist") else [],
+                start=start.isoformat(timespec="minutes"),
+                end=(start + timedelta(minutes=minutes)).isoformat(timespec="minutes"),
+                category=src.get("category", "radio"), excerpt="毎週のレギュラー番組",
+            ))
+        day += timedelta(days=7)
+    return items
+
+
+ADAPTERS = {"rss": rss, "wp_rest": wp_rest, "youtube": youtube, "bmsg_calendar": bmsg_calendar, "weekly": weekly}

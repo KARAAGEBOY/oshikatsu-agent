@@ -79,6 +79,8 @@ def _row(d: dict, colors: dict, now: datetime, new_hours: int = 24, time_only: b
     chips = "".join(f'<span class="who" style="--c:{colors.get(a, "#888")}">{html.escape(a)}</span>' for a in artists)
     cat = CATEGORY_LABELS.get(d.get("category"), "その他")
     is_new = d.get("first_seen") and now - datetime.fromisoformat(d["first_seen"]) < timedelta(hours=new_hours)
+    if d["kind"] == "event" and d.get("start") and datetime.fromisoformat(d["start"]) < now:
+        is_new = False  # 終わった予定に NEW は付けない
     new = '<span class="new">NEW</span>' if is_new else ""
     badge = _deadline_badge(d, now)[0] if d.get("category") == "ticket" else ""
     return (f'<li data-artists="{html.escape("|".join(artists))}" class="k-{d.get("category")}">'
@@ -188,7 +190,7 @@ def build_html(db: dict, cfg: dict) -> str:
 @media (prefers-color-scheme:dark){{:root{{--bg:#111;--fg:#eee;--sub:#999;--line:#2a2a2a;--card:#1a1a1a}}}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}}
 main{{max-width:760px;margin:0 auto;padding:16px}}
-header h1{{font-size:20px;margin:8px 0 2px}}header p{{margin:0;color:var(--sub);font-size:13px}}
+header h1{{font-size:20px;margin:8px 0 2px}}.unoff{{font-size:12px}}header p{{margin:0;color:var(--sub);font-size:13px}}
 .filters{{position:sticky;top:0;background:var(--bg);padding:10px 0;display:flex;gap:6px;flex-wrap:wrap;z-index:1}}
 .f{{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer}}
 .f.on{{background:var(--c,var(--fg));border-color:var(--c,var(--fg));color:#fff}}
@@ -217,7 +219,7 @@ h2 .n{{font-weight:400;color:var(--sub);font-size:13px}}
 .cals{{list-style:none;padding:0;margin:6px 0}}.cal{{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:4px 0}}.cal b{{flex-basis:100%;font-size:14px}}
 .btn{{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;padding:2px 8px;font-size:12px;cursor:pointer;text-decoration:none}}
 </style></head><body data-base="{html.escape(site.get("url") or "")}"><main>
-<header><h1>{html.escape(site["title"])}</h1><p>{html.escape(site.get("description", ""))}<br>最終更新 <time id="upd" datetime="{now.isoformat(timespec="minutes")}">{_fmt(now.isoformat())}</time></p></header>
+<header><h1>{html.escape(site["title"])}</h1><p>{html.escape(site.get("description", ""))}<br><span class="unoff">非公式のファンツールです。各アーティスト・事務所とは関係ありません。</span><br>最終更新 <time id="upd" datetime="{now.isoformat(timespec="minutes")}">{_fmt(now.isoformat())}</time></p></header>
 <div class="filters">{filters}</div>
 <nav class="jump"><a href="#soon">今日・明日</a><a href="#tickets">チケット</a><a href="#later">これから</a><a href="#past">最近の活動</a><a href="#news">ニュース</a><a href="#videos">動画</a><a href="#subscribe">カレンダー登録</a></nav>
 <div class="tools"><input id="q" type="search" placeholder="キーワードで絞り込む（例: ラジオ、MV、メンバー名）"></div>
@@ -237,7 +239,7 @@ h2 .n{{font-weight:400;color:var(--sub);font-size:13px}}
 <footer>
 <p>スマホではブラウザの「ホーム画面に追加」で、アプリのように開けます。</p>
 <p>フィードリーダーで読む（Atom）: {feed_links}</p>
-<p>情報は各公式サイト・BMSG公式カレンダー・公式YouTubeから自動で集めています。タイトルとリンクのみ掲載し、内容は必ずリンク先の公式情報で確認してください。非公式のファンツールです。</p>
+<p>情報は各公式サイト・BMSG公式カレンダー・公式YouTubeから自動で集めています（毎週のレギュラー番組は設定から作っているので、休みの回などは番組の公式ページで確かめてください）。タイトルとリンクのみ掲載し、内容は必ずリンク先の公式情報で確認してください。非公式のファンツールで、各アーティスト・事務所とは関係ありません。</p>
 </footer>
 </main>
 <script>

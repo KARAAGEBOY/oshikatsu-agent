@@ -10,7 +10,7 @@ from pathlib import Path
 
 import yaml
 
-KNOWN_TYPES = {"rss", "wp_rest", "youtube", "bmsg_calendar"}
+KNOWN_TYPES = {"rss", "wp_rest", "youtube", "bmsg_calendar", "weekly"}
 KNOWN_CATEGORIES = {"ticket", "live", "tv", "radio", "release", "goods", "magazine", "video", "birthday", "other"}
 
 
@@ -82,6 +82,16 @@ def validate(cfg) -> list[str]:
             if not re.fullmatch(r"UC[\w\-]{22}", str(s.get("channel_id", ""))):
                 errs.append(f"情報源「{sid}」の channel_id: は UC から始まる24文字です。"
                             "find-sources で調べられます")
+        elif t == "weekly":
+            if not s.get("title"):
+                errs.append(f"情報源「{sid}」に title:（番組名）がありません")
+            if str(s.get("weekday", ""))[:1] not in "月火水木金土日" or not s.get("weekday"):
+                errs.append(f"情報源「{sid}」の weekday: は 月〜日 のどれかにしてください（例: 土）")
+            # YAML は 24:00 を " で囲まないと分単位の数（1440）にするので、それも受け付ける
+            if not (isinstance(s.get("time"), int) or re.fullmatch(r"\d{1,2}:\d{2}", str(s.get("time", "")))):
+                errs.append(f"情報源「{sid}」の time: は \"24:00\" のように書いてください（\" で囲む）")
+            if not s.get("artist"):
+                errs.append(f"情報源「{sid}」に artist: がありません")
         elif t in KNOWN_TYPES and not str(s.get("url", "")).startswith(("http://", "https://")):
             errs.append(f"情報源「{sid}」の url: は https:// から書いてください")
         if s.get("artist") and s["artist"] not in names:
