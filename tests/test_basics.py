@@ -138,3 +138,23 @@ class Weekly(unittest.TestCase):
         store.drop_weekly_duplicates(db, {"mb"})
         self.assertNotIn(first.id, db["items"])
         self.assertEqual(len(db["items"]), len(items))  # 1件消えて、公式の回が残る
+
+
+class Monthly(unittest.TestCase):
+    def test_second_friday_and_name_match(self):
+        from oshikatsu import sources, store
+        src = {"id": "ann", "type": "weekly", "title": "番組X（局）", "artist": "STARGLOW", "weekday": "金",
+               "nth": 2, "time": "24:00", "minutes": 60, "url": "https://example.com/", "match": "番組X"}
+        items = sources.weekly(src, {"site": {"past_days": 40, "upcoming_days": 40}})
+        for it in items:
+            listing = datetime.fromisoformat(it.start) - timedelta(days=1)  # 金曜24:00 = 土曜0:00
+            self.assertEqual(listing.weekday(), 4)
+            self.assertEqual((listing.day - 1) // 7 + 1, 2)
+        # 公式カレンダーが1日ずれた日付で載せていても、番組名が同じなら設定から作った方を消す
+        it = items[0]
+        db = {"items": {it.id: dict(it.to_dict(), first_seen=it.start),
+                        "cal:x": {"id": "cal:x", "kind": "event", "source": "cal", "artists": ["STARGLOW"],
+                                  "category": "radio", "title": "番組X（局）",
+                                  "start": (datetime.fromisoformat(it.start) - timedelta(days=1)).isoformat()}}}
+        store.drop_weekly_duplicates(db, {"ann"}, {"ann": "番組X"})
+        self.assertEqual(list(db["items"]), ["cal:x"])

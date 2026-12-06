@@ -79,7 +79,9 @@ def main() -> int:
         print(f"[{src['id']}] 取得 {len(items)} 件 / 対象 {len(kept)} 件 / 新規 {len(added)} 件")
 
     store.prune(db, {s["id"] for s in cfg["sources"]}, {a["name"] for a in cfg["artists"]})
-    store.drop_weekly_duplicates(db, {s["id"] for s in cfg["sources"] if s["type"] == "weekly"})
+    weekly_srcs = [s for s in cfg["sources"] if s["type"] == "weekly"]
+    store.drop_weekly_duplicates(db, {s["id"] for s in weekly_srcs},
+                                 {s["id"]: s["match"] for s in weekly_srcs if s.get("match")})
     if not args.no_llm:
         d = digest.build(db, cfg)
         if d:

@@ -61,17 +61,31 @@ def merge(db: dict, new_items: list[Item], first_run: bool = False) -> list[str]
     return added
 
 
-def drop_weekly_duplicates(db: dict, weekly_ids: set[str]) -> None:
-    """毎週の番組が、公式カレンダーにも同じ回として載っていたら、設定から作った方を消す。"""
+def _program_key(d: dict, match: dict) -> str:
+    """番組名の照合に使う文字列（設定の match、なければ題名の「（」より前）。"""
+    m = match.get(d["source"]) or d["title"].split("（")[0]
+    return m.replace(" ", "").replace("　", "").lower()
+
+
+def drop_weekly_duplicates(db: dict, weekly_ids: set[str], match: dict | None = None) -> None:
+    """毎週の番組が、公式カレンダーにも同じ回として載っていたら、設定から作った方を消す。
+
+    同じ回とみなすのは、同じアーティスト・同じ種類で、
+      - 開始が30分以内、または
+      - 題名に番組名が入っていて、開始が36時間以内（深夜番組は日付の書き方が局とカレンダーでずれるため）
+    """
     if not weekly_ids:
         return
+    match = match or {}
     others = [d for d in db["items"].values() if d["kind"] == "event" and d["source"] not in weekly_ids and d.get("start")]
     for k, d in list(db["items"].items()):
         if d["source"] not in weekly_ids or not d.get("start"):
             continue
         s = datetime.fromisoformat(d["start"])
         for o in others:
-            if set(o.get("artists") or []) & set(d.get("artists") or [])                     and abs(datetime.fromisoformat(o["start"]) - s) <= timedelta(minutes=30)                     and o.get("category") == d.get("category"):
+            gap = abs(datetime.fromisoformat(o["start"]) - s)
+            same_name = _program_key(d, match) in o["title"].replace(" ", "").replace("　", "").lower()
+            if set(o.get("artists") or []) & set(d.get("artists") or [])                     and o.get("category") == d.get("category")                     and (gap <= timedelta(minutes=30) or (same_name and gap <= timedelta(hours=36))):
                 del db["items"][k]
                 break
 

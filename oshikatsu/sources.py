@@ -155,10 +155,11 @@ def weekly(src: dict, cfg: dict) -> list[Item]:
     last = today + timedelta(days=int(site.get("upcoming_days", 14)))
     until = date.fromisoformat(str(src["until"])) if src.get("until") else None
     skip = {str(d) for d in src.get("skip") or []}
+    nth = int(src["nth"]) if src.get("nth") else None  # 2 なら「毎月第2○曜」だけ
     items = []
     day = first + timedelta(days=(wd - first.weekday()) % 7)
     while day <= last:
-        if not (until and day > until) and day.isoformat() not in skip:
+        if not (until and day > until) and day.isoformat() not in skip                 and not (nth and (day.day - 1) // 7 + 1 != nth):
             start = datetime(day.year, day.month, day.day, tzinfo=JST) + timedelta(hours=hh, minutes=mm)
             items.append(Item(
                 id=f"{src['id']}:{day.isoformat()}", kind="event", title=src["title"],

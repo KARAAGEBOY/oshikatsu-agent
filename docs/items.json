@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:37+09:00",
+ "generated_at": "2026-12-06T23:48+09:00",
  "items": [
   {
    "id": "bmsg_calendar:1dcc47e0-0603-4c5d-b084-ed7a40cb73e3",
@@ -599,6 +599,24 @@
    "ticket_close": null
   },
   {
+   "id": "starglow_stamen:2026-12-17",
+   "kind": "event",
+   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
+   "url": "https://www.joqr.co.jp/qr/program/stamen/",
+   "source": "starglow_stamen",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-18T01:00+09:00",
+   "end": "2026-12-18T01:30+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-05T23:48+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:464c695a-93cb-42cd-b065-266bd3370726",
    "kind": "event",
    "title": "「CDジャーナル」2027冬号",
@@ -631,6 +649,24 @@
    "all_day": true,
    "category": "magazine",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_thebase:2026-12-17",
+   "kind": "event",
+   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
+   "url": "https://www.tbsradio.jp/sg/",
+   "source": "starglow_thebase",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-17T22:00+09:00",
+   "end": "2026-12-17T22:55+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-05T23:48+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -779,6 +815,24 @@
    "ticket_close": null
   },
   {
+   "id": "starglow_annx:2026-12-11",
+   "kind": "event",
+   "title": "STARGLOWのオールナイトニッポンX（ニッポン放送・毎月第2金曜 24:00〜）",
+   "url": "https://www.allnightnippon.com/starglow/",
+   "source": "starglow_annx",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-12T00:00+09:00",
+   "end": "2026-12-12T01:00+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-05T23:48+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:55a516af-c3e9-4143-9a73-a8476310337d",
    "kind": "event",
    "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（愛知） OPEN 17:00 / START 18:00",
@@ -793,6 +847,24 @@
    "all_day": false,
    "category": "live",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_stamen:2026-12-10",
+   "kind": "event",
+   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
+   "url": "https://www.joqr.co.jp/qr/program/stamen/",
+   "source": "starglow_stamen",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-11T01:00+09:00",
+   "end": "2026-12-11T01:30+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-05T23:48+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -2199,6 +2271,42 @@
    "all_day": false,
    "category": "live",
    "first_seen": "2026-11-27T12:15+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_stamen:2026-11-26",
+   "kind": "event",
+   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
+   "url": "https://www.joqr.co.jp/qr/program/stamen/",
+   "source": "starglow_stamen",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-11-27T01:00+09:00",
+   "end": "2026-11-27T01:30+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-11-27T01:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_thebase:2026-11-26",
+   "kind": "event",
+   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
+   "url": "https://www.tbsradio.jp/sg/",
+   "source": "starglow_thebase",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-11-26T22:00+09:00",
+   "end": "2026-11-26T22:55+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-11-26T22:00+09:00",
    "ticket_open": null,
    "ticket_close": null
   },

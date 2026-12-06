@@ -68,7 +68,8 @@ sources:
     months_ahead: 1
   # 毎週のレギュラー番組。公式カレンダーに同じ回が載ったら、自動でそちらだけにする
   #   weekday: 月〜日 / time: ラジオ欄どおり（土曜の 24:00 = 日曜 0:00）/ minutes: 放送の長さ
-  #   until: "2027-03-31"（最終回の日）/ skip: ["2026-12-26"]（休みの回）も書ける
+  #   until: "2027-03-31"（最終回の日）/ skip: ["2026-12-26"]（休みの回）/ nth: 2（毎月第2○曜だけ）も書ける
+  #   match: 公式カレンダーの題名と照らし合わせる番組名（書かなければ title の「（」より前）
   - id: millionbillion
     type: weekly
     title: "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）"
@@ -78,6 +79,36 @@ sources:
     minutes: 60
     category: radio
     url: "https://www.j-wave.co.jp/original/millionbillion/"
+  - id: starglow_thebase
+    type: weekly
+    title: "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）"
+    artist: "STARGLOW"
+    weekday: "木"
+    time: "22:00"
+    minutes: 55
+    category: radio
+    url: "https://www.tbsradio.jp/sg/"
+  - id: starglow_stamen
+    type: weekly
+    title: "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）"
+    match: "スタメン"
+    artist: "STARGLOW"
+    weekday: "木"
+    time: "25:00"
+    minutes: 30
+    category: radio
+    url: "https://www.joqr.co.jp/qr/program/stamen/"
+  - id: starglow_annx
+    type: weekly
+    title: "STARGLOWのオールナイトニッポンX（ニッポン放送・毎月第2金曜 24:00〜）"
+    match: "オールナイトニッポン"
+    artist: "STARGLOW"
+    weekday: "金"
+    nth: 2
+    time: "24:00"
+    minutes: 60
+    category: radio
+    url: "https://www.allnightnippon.com/starglow/"
   - id: befirst_youtube
     type: youtube
     channel_id: "UChNkqst-cjAoIbXb-ukn_tQ"

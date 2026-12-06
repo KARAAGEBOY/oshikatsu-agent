@@ -2744,6 +2744,24 @@
    "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
    "url": "https://www.j-wave.co.jp/original/millionbillion/"
   },
+  "starglow_annx:2026-12-11": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "radio",
+   "end": "2026-12-12T01:00+09:00",
+   "first_seen": "2026-12-05T23:48+09:00",
+   "id": "starglow_annx:2026-12-11",
+   "kind": "event",
+   "published": null,
+   "source": "starglow_annx",
+   "start": "2026-12-12T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOWのオールナイトニッポンX（ニッポン放送・毎月第2金曜 24:00〜）",
+   "url": "https://www.allnightnippon.com/starglow/"
+  },
   "starglow_news:1524": {
    "all_day": false,
    "artists": [
@@ -3104,6 +3122,96 @@
    "title": "文化放送『トンボ鉛筆 presents レコメン！受験生応援スペシャル』KANON・GOICHI 出演",
    "url": "https://starglow.tokyo/news/media/1645/"
   },
+  "starglow_stamen:2026-11-26": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "radio",
+   "end": "2026-11-27T01:30+09:00",
+   "first_seen": "2026-11-27T01:00+09:00",
+   "id": "starglow_stamen:2026-11-26",
+   "kind": "event",
+   "published": null,
+   "source": "starglow_stamen",
+   "start": "2026-11-27T01:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
+   "url": "https://www.joqr.co.jp/qr/program/stamen/"
+  },
+  "starglow_stamen:2026-12-10": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "radio",
+   "end": "2026-12-11T01:30+09:00",
+   "first_seen": "2026-12-05T23:48+09:00",
+   "id": "starglow_stamen:2026-12-10",
+   "kind": "event",
+   "published": null,
+   "source": "starglow_stamen",
+   "start": "2026-12-11T01:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
+   "url": "https://www.joqr.co.jp/qr/program/stamen/"
+  },
+  "starglow_stamen:2026-12-17": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "radio",
+   "end": "2026-12-18T01:30+09:00",
+   "first_seen": "2026-12-05T23:48+09:00",
+   "id": "starglow_stamen:2026-12-17",
+   "kind": "event",
+   "published": null,
+   "source": "starglow_stamen",
+   "start": "2026-12-18T01:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
+   "url": "https://www.joqr.co.jp/qr/program/stamen/"
+  },
+  "starglow_thebase:2026-11-26": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "radio",
+   "end": "2026-11-26T22:55+09:00",
+   "first_seen": "2026-11-26T22:00+09:00",
+   "id": "starglow_thebase:2026-11-26",
+   "kind": "event",
+   "published": null,
+   "source": "starglow_thebase",
+   "start": "2026-11-26T22:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
+   "url": "https://www.tbsradio.jp/sg/"
+  },
+  "starglow_thebase:2026-12-17": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "radio",
+   "end": "2026-12-17T22:55+09:00",
+   "first_seen": "2026-12-05T23:48+09:00",
+   "id": "starglow_thebase:2026-12-17",
+   "kind": "event",
+   "published": null,
+   "source": "starglow_thebase",
+   "start": "2026-12-17T22:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
+   "url": "https://www.tbsradio.jp/sg/"
+  },
   "starglow_youtube:8rS8wjdvr8U": {
    "all_day": false,
    "artists": [
@@ -3375,73 +3483,91 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-06T23:37+09:00",
+ "last_run": "2026-12-06T23:48+09:00",
  "notified": {
   "morning:2026-12-06": "2026-12-06T22:11+09:00"
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 101,
    "kept": 70,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
+  "starglow_annx": {
+   "at": "2026-12-06T23:48+09:00",
+   "fetched": 1,
+   "kept": 1,
+   "ok": true
+  },
   "starglow_news": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
+  "starglow_stamen": {
+   "at": "2026-12-06T23:48+09:00",
+   "fetched": 4,
+   "kept": 4,
+   "ok": true
+  },
+  "starglow_thebase": {
+   "at": "2026-12-06T23:48+09:00",
+   "fetched": 4,
+   "kept": 4,
+   "ok": true
+  },
   "starglow_youtube": {
-   "at": "2026-12-06T23:37+09:00",
+   "at": "2026-12-06T23:48+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
