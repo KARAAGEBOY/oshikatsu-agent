@@ -35,10 +35,10 @@ def tag_artists(item: Item, src: dict, artists: list[dict]) -> list[str]:
     return [n for n in names if n in followed]
 
 
-def merge(db: dict, new_items: list[Item], first_run: bool = False) -> int:
-    """取得した項目を足す。既にある項目は内容だけ更新し、first_seen は残す。戻り値は新規件数。"""
+def merge(db: dict, new_items: list[Item], first_run: bool = False) -> list[str]:
+    """取得した項目を足す。既にある項目は内容だけ更新し、first_seen は残す。戻り値は新しく足した項目のID。"""
     now = now_jst().isoformat(timespec="minutes")
-    added = 0
+    added: list[str] = []
     for it in new_items:
         d = it.to_dict()
         if _too_old(d, now_jst()):
@@ -51,8 +51,9 @@ def merge(db: dict, new_items: list[Item], first_run: bool = False) -> int:
                 d[k] = d.get(k) or old.get(k)
         else:
             # 初回は全部が「新着」にならないよう、公開日時（予定は前日）を初見とみなす
-            d["first_seen"] = (d.get("published") or (now_jst() - timedelta(days=1)).isoformat(timespec="minutes"))                 if first_run else now
-            added += 1
+            d["first_seen"] = ((d.get("published") or (now_jst() - timedelta(days=1)).isoformat(timespec="minutes"))
+                               if first_run else now)
+            added.append(it.id)
         db["items"][it.id] = d
     return added
 

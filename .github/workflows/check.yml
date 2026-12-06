@@ -1,0 +1,25 @@
+name: check
+
+# config.yaml やコードを変えたら、書き間違いが無いか確かめる（ネットにはつながない）
+on:
+  push:
+    paths-ignore: ["data/**", "docs/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: config.yaml の書き方を確かめる
+        run: python run.py --check
+      - name: テスト
+        run: python -m unittest discover -s tests -v

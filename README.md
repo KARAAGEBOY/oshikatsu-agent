@@ -11,6 +11,11 @@ BE:FIRST・STARGLOW・MAZZEL・HANA など BMSG 所属アーティスト向け�
 - 予定とチケットの締切は、スマホのカレンダーに「購読」で入る（.ics）
 - チケットの告知から受付開始・締切を読み取り、「締切 12/7 23:59（明日）」のように出す
 - スマホの「ホーム画面に追加」でアプリのように開ける
+- **スマホにお知らせ（任意）**: 新しいチケット・ライブ・リリースの告知、締切の24時間前、毎朝の「今日の予定」を ntfy アプリか Discord に送る
+- キーワード検索と、推しの絞り込みの記憶（次に開いたときも同じ推しで出る。`#a=STARGLOW` 付きのURLで共有も）
+- カレンダーは「iPhone に追加」「Google に追加」のボタン1つで購読できる
+- フィードリーダー用の Atom フィード（全員／アーティストごと）
+- `config.yaml` の書き間違いを、保存した時点で日本語で教える（どの行・何を直すか）
 - 公式サイトのURLを渡すと、使える情報源を探して設定を書き出す道具付き
 - AIまとめ（任意）: 新着と直近の予定から「今日のハイライト」「要アクション（チケットの受付など）」を書く
 
@@ -24,6 +29,9 @@ BE:FIRST・STARGLOW・MAZZEL・HANA など BMSG 所属アーティスト向け�
 | チケット・受付 | 受付・抽選・リセールのお知らせ。締切が近い順 |
 | これからの予定 | 14日先までの出演予定（日付ごと） |
 | 新着ニュース／新着動画 | 7日分。24時間以内に初めて見たものに NEW |
+| カレンダーに登録 | 全員／アーティストごとの予定表。iPhone・Google へボタンで追加 |
+
+9時間以上更新が止まると、ページの上に「しばらく更新されていません」と出ます。
 
 上部のボタンでアーティストごとに絞り込めます。
 
@@ -40,12 +48,14 @@ flowchart LR
   subgraph agent["推し活エージェント（GitHub Actions・3時間ごと）"]
     S[sources.py<br>情報源ごとに取得] --> T[store.py<br>誰の話か・分類・重複除去<br>初めて見た日時を記録]
     T --> L[digest.py<br>AIまとめ（任意）]
-    T --> R[render.py<br>ページ・カレンダー・JSON]
+    T --> N[notify.py<br>お知らせ（任意）]
+    T --> R[render.py<br>ページ・カレンダー・フィード]
     L --> R
   end
   A & B & C & D --> S
   T <--> DB[(data/items.json)]
-  R --> P[docs/index.html<br>docs/calendar/*.ics<br>docs/items.json]
+  R --> P[docs/index.html<br>docs/calendar/*.ics<br>docs/feed/*.xml]
+  N --> M[ntfy アプリ／Discord]
   P --> GP[GitHub Pages]
   GP --> U[スマホのブラウザ／カレンダー]
 ```
@@ -70,8 +80,38 @@ AIまとめを使うときだけ:
 
 6. [Claude Console](https://console.anthropic.com/) で API キーを作り、**Settings → Secrets and variables → Actions** に `ANTHROPIC_API_KEY` として登録する
 
-カレンダーに入れるには、ページ下の `.ics` のリンクをコピーして、
-iPhone は「設定 → カレンダー → アカウント → 照会するカレンダーを追加」、Google カレンダーは「他のカレンダー → URLで追加」に貼り付けます。
+お知らせを使うときだけ:
+
+7. 下の「スマホにお知らせを届ける」
+
+カレンダーに入れるには、ページ下の「カレンダーに登録」で「iPhone に追加」か「Google に追加」を押します。
+うまくいかないときは「URLをコピー」して、iPhone は「設定 → カレンダー → アカウント → 照会するカレンダーを追加」、Google カレンダーは「他のカレンダー → URLで追加」に貼り付けます。
+
+`config.yaml` を GitHub の画面で保存すると、**check** というワークフローが書き間違いを調べます。
+赤い×が付いたら、Actions の実行結果を開くと「どこを・どう直すか」が日本語で出ています。
+
+## スマホにお知らせを届ける（任意）
+
+いちばん簡単なのは [ntfy](https://ntfy.sh/)（無料・アカウント不要）です。
+
+1. スマホに ntfy アプリを入れる（iPhone / Android）
+2. アプリで「+」→ トピック名を決めて購読する。**名前を知っている人は誰でも読めるので、`oshi-` のあとに長い英数字を付けるなど、推測されにくい名前にする**
+3. GitHub の **Settings → Secrets and variables → Actions** に `NTFY_TOPIC` として同じ名前を登録する
+
+Discord に送るなら、チャンネルの「連携サービス → ウェブフック」で URL を作り、`DISCORD_WEBHOOK_URL` として登録します（両方でも可）。
+
+何を送るかは `config.yaml` の `notify` で決めます。
+
+```yaml
+notify:
+  categories: [ticket, live, release]   # 新着で知らせる種類
+  artists: ["BE:FIRST", "STARGLOW"]     # 書かなければ全員
+  deadline_hours: 24                    # チケット締切の何時間前に知らせるか
+  morning_hour: 7                       # この時刻以降の最初の実行で「今日の予定」（送らないなら null）
+  max_per_run: 5                        # 1回に送る上限（超えた分は1通にまとめる）
+```
+
+同じお知らせは2回送りません。最初の実行と、情報源を足した直後は、過去の分をまとめて送らないようにしています。
 
 ## 別の推しに使う
 
@@ -122,6 +162,7 @@ RSS・WordPress の REST API・YouTube のチャンネルIDを調べて、`confi
 ## 費用
 
 - GitHub Actions・Pages: 公開リポジトリなら無料
+- お知らせ: ntfy・Discord とも無料
 - AIまとめ: 新着があったときだけ1回呼ぶ。1回あたり入力5,000〜8,000トークン程度。`claude-opus-5-5`（effort: low）で月数百〜千円程度、`claude-haiku-5-5` にすれば月数十円程度の見込み（新着の量で変わる）
 
 ## 手元で動かす
@@ -131,6 +172,9 @@ pip install -r requirements.txt
 python run.py --no-llm             # AIまとめ無し
 python run.py                      # ANTHROPIC_API_KEY があればAIまとめも
 python run.py --only bmsg_calendar # 情報源を1つだけ試す
+python run.py --check              # config.yaml の書き間違いだけ調べる
+python run.py --no-llm --dry-notify  # お知らせを送らず、送る内容を表示する
+python -m unittest discover -s tests # テスト（ネット不要）
 ```
 
 `docs/index.html` をブラウザで開くと確認できます。
@@ -144,10 +188,15 @@ oshikatsu/core.py        取得・時刻・分類のルール
 oshikatsu/sources.py     情報源ごとの取り方（rss / wp_rest / youtube / bmsg_calendar）
 oshikatsu/store.py       貯める・重複を除く・古いものを消す
 oshikatsu/digest.py      AIまとめ（任意）
-oshikatsu/render.py      ページ・カレンダー・JSON を作る
+oshikatsu/notify.py      スマホへのお知らせ（任意・ntfy / Discord）
+oshikatsu/config.py      config.yaml の読み込みと書き間違いの検査
+oshikatsu/render.py      ページ・カレンダー・フィード・JSON を作る
 oshikatsu/assets/        ホーム画面用アイコン（tools/make_icons.py で作り直せる）
 tools/find_sources.py    公式サイトから情報源を探す
 data/items.json          集めた項目（自動更新）
 docs/                    公開されるページ（自動更新）
+tests/                   ネットにつながずに動く確認
 .github/workflows/update.yml   3時間ごとの自動実行
+.github/workflows/check.yml    設定の検査とテスト（保存のたび）
+.github/workflows/find-sources.yml  公式サイトから情報源を探す（手動）
 ```

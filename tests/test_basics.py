@@ -1,0 +1,120 @@
+"""ネットにつながずに動く確認。 python -m unittest で実行する。"""
+from __future__ import annotations
+
+import sys
+import unittest
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from oshikatsu import config, notify, render  # noqa: E402
+from oshikatsu.core import JST, classify, extract_ticket_window, match_artists  # noqa: E402
+
+ARTISTS = [{"name": "BE:FIRST", "aliases": ["BE:FIRST", "SOTA"]}, {"name": "HANA", "aliases": ["HANA"]}]
+NOW = datetime(2026, 12, 6, 9, 30, tzinfo=JST)
+
+
+class Classify(unittest.TestCase):
+    def test_order(self):
+        self.assertEqual(classify("「BE:FIRST LIVE」チケット先行受付のお知らせ"), "ticket")
+        self.assertEqual(classify("文化放送「レコメン！」出演決定"), "radio")
+        self.assertEqual(classify("「ViVi」2月号 掲載"), "magazine")
+        self.assertEqual(classify("New Single 先行配信スタート"), "release")
+        self.assertEqual(classify("お知らせ", "全国ツアーの開催が決定"), "live")
+
+    def test_artists(self):
+        self.assertEqual(match_artists("SOTA がラジオに出演", ARTISTS), ["BE:FIRST"])
+        self.assertEqual(match_artists("HANABI 大会", ARTISTS), [])
+        self.assertEqual(match_artists("HANA 新曲", ARTISTS), ["HANA"])
+
+
+class Ticket(unittest.TestCase):
+    def test_window(self):
+        o, c = extract_ticket_window("受付期間：12月1日(月)12:00〜12月8日(月)23:59", NOW)
+        self.assertEqual((o, c), ("2026-12-01T12:00+09:00", "2026-12-08T23:59+09:00"))
+
+    def test_words(self):
+        o, c = extract_ticket_window("12月10日(木)15:00より受付開始、12月14日(月)23:59まで", NOW)
+        self.assertEqual(o, "2026-12-10T15:00+09:00")
+        self.assertEqual(c, "2026-12-14T23:59+09:00")
+
+    def test_show_dates_ignored(self):
+        self.assertEqual(extract_ticket_window("2027年1月16日(土) OPEN 17:00 / START 18:00", NOW), (None, None))
+
+    def test_next_year(self):
+        _, c = extract_ticket_window("1月5日(火)23:59まで", NOW)
+        self.assertTrue(c.startswith("2027-01-05"))
+
+
+def good_cfg():
+    return {"artists": [{"name": "BE:FIRST", "color": "#1f6feb"}],
+            "sources": [{"id": "a", "type": "rss", "url": "https://example.com/feed/", "artist": "BE:FIRST"},
+                        {"id": "b", "type": "youtube", "channel_id": "UChNkqst-cjAoIbXb-ukn_tQ"}]}
+
+
+class Config(unittest.TestCase):
+    def test_ok(self):
+        self.assertEqual(config.validate(good_cfg()), [])
+
+    def test_mistakes(self):
+        c = good_cfg()
+        c["sources"][0]["artist"] = "BEFIRST"
+        c["sources"][1]["channel_id"] = "@befirst"
+        c["sources"].append({"id": "a", "type": "rsss", "url": "x"})
+        c["artists"][0]["color"] = "blue"
+        errs = "\n".join(config.validate(c))
+        for word in ("BEFIRST", "channel_id", "2回", "type", "色コード"):
+            self.assertIn(word, errs)
+
+    def test_real_config(self):
+        cfg = config.load(ROOT / "config.yaml")
+        self.assertTrue(cfg["site"]["title"])
+
+
+def item(i, **kw):
+    d = {"id": i, "kind": "news", "title": f"title {i}", "url": f"https://example.com/{i}", "source": "s",
+         "artists": ["BE:FIRST"], "published": NOW.isoformat(), "category": "ticket"}
+    d.update(kw)
+    return d
+
+
+class Notify(unittest.TestCase):
+    def test_new_deadline_morning_and_dedupe(self):
+        db = {"items": {
+            "t1": item("t1", ticket_close=(NOW + timedelta(hours=10)).isoformat()),
+            "n1": item("n1", category="other"),
+            "e1": item("e1", kind="event", category="tv", start=NOW.replace(hour=20).isoformat()),
+            "h1": item("h1", artists=["HANA"]),
+        }}
+        cfg = {"notify": {"artists": ["BE:FIRST"]}, "site": {"url": "https://example.com/"}}
+        msgs = notify.collect(db, cfg, ["t1", "n1", "h1"], NOW)
+        titles = [m["title"] for m in msgs]
+        self.assertEqual(len(msgs), 3, titles)          # 新着チケット・締切・今日の予定（その他とHANAは送らない）
+        self.assertTrue(any("締切" in t for t in titles))
+        self.assertTrue(any("今日の予定" in t for t in titles))
+        self.assertEqual(notify.collect(db, cfg, ["t1"], NOW), [])  # 2回目は送らない
+
+    def test_cap(self):
+        db = {"items": {f"t{i}": item(f"t{i}") for i in range(9)}}
+        msgs = notify.collect(db, {"notify": {"morning_hour": None}}, list(db["items"]), NOW)
+        self.assertEqual(len(msgs), 5)
+        self.assertIn("ほかに 5 件", msgs[-1]["title"])
+
+
+class Output(unittest.TestCase):
+    def test_atom_is_xml(self):
+        xml = render.build_atom([item("a&b", title="<A & B>", first_seen=NOW.isoformat())], "T & T", "https://e.com/")
+        root = ET.fromstring(xml.encode("utf-8"))
+        self.assertEqual(len(root.findall("{http://www.w3.org/2005/Atom}entry")), 1)
+
+    def test_ics_lines_are_short(self):
+        ev = item("e", kind="event", start=NOW.isoformat(), title="と" * 80, category="tv")
+        for line in render.build_ics([ev], "cal").split("\r\n"):
+            self.assertLessEqual(len(line.encode("utf-8")), 75)
+
+
+if __name__ == "__main__":
+    unittest.main()

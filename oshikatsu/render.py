@@ -3,6 +3,7 @@
 - docs/index.html        スマホで見るダッシュボード
 - docs/calendar/*.ics    スマホのカレンダーに「購読」で追加できる予定表
 - docs/items.json        ほかのツールから使える一覧データ
+- docs/feed/*.xml        フィードリーダー用（Atom）
 """
 from __future__ import annotations
 
@@ -11,6 +12,7 @@ import json
 import re
 from datetime import datetime, timedelta
 from pathlib import Path
+from urllib.parse import quote
 
 from .core import CATEGORY_LABELS, now_jst
 
@@ -100,7 +102,7 @@ def _by_day(events: list[dict], colors: dict, now: datetime) -> list[str]:
 
 def _section(title: str, rows: list[str], empty: str, sid: str) -> str:
     body = "\n".join(rows) if rows else f'<li class="empty">{empty}</li>'
-    return f'<section id="{sid}"><h2>{title}</h2><ul class="list">{body}</ul></section>'
+    return f'<section id="{sid}"><h2>{title} <span class="n"></span></h2><ul class="list">{body}</ul></section>'
 
 
 def build_html(db: dict, cfg: dict) -> str:
@@ -144,8 +146,13 @@ def build_html(db: dict, cfg: dict) -> str:
     filters = '<button class="f on" data-f="">すべて</button>' + "".join(
         f'<button class="f" data-f="{html.escape(a["name"])}" style="--c:{a.get("color", "#888")}">{html.escape(a["name"])}</button>'
         for a in artists)
-    cal_links = '<a href="calendar/all.ics">全員</a>' + "".join(
-        f' <a href="calendar/{slug(a["name"])}.ics">{html.escape(a["name"])}</a>' for a in artists)
+    cal_rows = [("全員", "all")] + [(a["name"], slug(a["name"])) for a in artists]
+    cal_links = "".join(
+        f'<li class="cal" data-ics="calendar/{s}.ics"><b>{html.escape(n)}</b>'
+        f'<a class="btn ios">iPhone に追加</a><a class="btn g" target="_blank" rel="noopener">Google に追加</a>'
+        f'<button class="btn copy">URLをコピー</button></li>' for n, s in cal_rows)
+    feed_links = '<a href="feed/all.xml">全員</a>' + "".join(
+        f' <a href="feed/{slug(a["name"])}.xml">{html.escape(a["name"])}</a>' for a in artists)
     status = db.get("source_status", {})
     failed = [k for k, v in status.items() if not v.get("ok")]
     warn = f'<p class="warn">取得に失敗した情報源: {html.escape(", ".join(failed))}</p>' if failed else ""
@@ -163,6 +170,7 @@ def build_html(db: dict, cfg: dict) -> str:
 <meta name="description" content="{html.escape(site.get("description", ""))}">
 <meta name="theme-color" content="#1d1d1f">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="{html.escape(site["title"])}" href="feed/all.xml">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -195,9 +203,19 @@ footer{{font-size:12px;color:var(--sub);margin:20px 0}}footer a{{color:var(--sub
 .k-birthday a{{font-weight:600}}
 .bday{{background:linear-gradient(90deg,#fde2ef,#fff4d6);color:#7a2850;border-radius:12px;padding:10px 14px;margin:12px 0;font-weight:600}}
 .hide{{display:none!important}}
-</style></head><body><main>
-<header><h1>{html.escape(site["title"])}</h1><p>{html.escape(site.get("description", ""))}<br>最終更新 {_fmt(now.isoformat())}</p></header>
+.tools{{display:flex;gap:8px;align-items:center;margin-top:8px}}
+#q{{flex:1;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:6px 10px;font-size:14px}}
+.jump{{display:flex;gap:10px;font-size:12px;overflow-x:auto;white-space:nowrap;padding-bottom:2px}}.jump a{{color:var(--sub)}}
+h2 .n{{font-weight:400;color:var(--sub);font-size:13px}}
+.stale{{background:#fff8c5;color:#7d4e00;border-radius:8px;padding:8px 12px;font-size:13px}}
+.cals{{list-style:none;padding:0;margin:6px 0}}.cal{{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:4px 0}}.cal b{{min-width:84px}}
+.btn{{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;padding:2px 8px;font-size:12px;cursor:pointer;text-decoration:none}}
+</style></head><body data-base="{html.escape(site.get("url") or "")}"><main>
+<header><h1>{html.escape(site["title"])}</h1><p>{html.escape(site.get("description", ""))}<br>最終更新 <time id="upd" datetime="{now.isoformat(timespec="minutes")}">{_fmt(now.isoformat())}</time></p></header>
 <div class="filters">{filters}</div>
+<nav class="jump"><a href="#soon">今日・明日</a><a href="#tickets">チケット</a><a href="#later">これから</a><a href="#news">ニュース</a><a href="#videos">動画</a><a href="#subscribe">カレンダー登録</a></nav>
+<div class="tools"><input id="q" type="search" placeholder="キーワードで絞り込む（例: ラジオ、MV、メンバー名）"></div>
+<p class="stale hide" id="stale">しばらく更新されていません。GitHub の Actions が止まっていないか確かめてください。</p>
 {warn}
 {bday}
 {digest_html}
@@ -206,31 +224,65 @@ footer{{font-size:12px;color:var(--sub);margin:20px 0}}footer a{{color:var(--sub
 {_section(f"これからの予定（{site.get('upcoming_days', 14)}日先まで）", _by_day(later, colors, now), "予定はありません", "later")}
 {_section(f"新着ニュース（{site.get('new_days', 7)}日分）", r(news), "ありません", "news")}
 {_section(f"新着動画（{site.get('new_days', 7)}日分）", r(videos), "ありません", "videos")}
+<section id="subscribe"><h2>カレンダーに登録</h2>
+<p class="note">予定とチケットの締切が、スマホのカレンダーに自動で入ります（購読なので、こちらの更新に合わせて増えます）。</p>
+<ul class="cals">{cal_links}</ul></section>
 <footer>
 <p>スマホではブラウザの「ホーム画面に追加」で、アプリのように開けます。</p>
-<p>予定とチケットの締切をスマホのカレンダーに入れる（URLをコピーして「購読カレンダー」に追加）: {cal_links}</p>
+<p>フィードリーダーで読む（Atom）: {feed_links}</p>
 <p>情報は各公式サイト・BMSG公式カレンダー・公式YouTubeから自動で集めています。タイトルとリンクのみ掲載し、内容は必ずリンク先の公式情報で確認してください。非公式のファンツールです。</p>
 </footer>
 </main>
 <script>
-document.querySelectorAll('.f').forEach(b=>b.onclick=()=>{{
-  document.querySelectorAll('.f').forEach(x=>x.classList.toggle('on',x===b));
-  const f=b.dataset.f;
-  document.querySelectorAll('.list li[data-artists]').forEach(li=>{{
-    li.classList.toggle('hide', !!f && !li.dataset.artists.split('|').includes(f));
+const $=(q,el=document)=>[...el.querySelectorAll(q)];
+let artist='', word='';
+function apply(){{
+  const w=word.trim().toLowerCase();
+  $('.list li[data-artists]').forEach(li=>{{
+    const okA=!artist || li.dataset.artists.split('|').includes(artist);
+    const okW=!w || li.textContent.toLowerCase().includes(w);
+    li.classList.toggle('hide', !(okA&&okW));
   }});
-  document.querySelectorAll('.list .day').forEach(h=>{{
+  $('.list .day').forEach(h=>{{
     let n=h.nextElementSibling, any=false;
     while(n && !n.classList.contains('day')){{ if(n.dataset.artists!==undefined && !n.classList.contains('hide')) any=true; n=n.nextElementSibling; }}
     h.classList.toggle('hide', !any);
   }});
-  document.querySelectorAll('.list').forEach(ul=>{{
-    const rows=ul.querySelectorAll('li[data-artists]');
+  $('.list').forEach(ul=>{{
+    const rows=$('li[data-artists]',ul), vis=rows.filter(li=>!li.classList.contains('hide')).length;
+    const n=ul.parentElement.querySelector('h2 .n'); if(n) n.textContent=rows.length?`${{vis}}件`:'';
     if(!rows.length) return;
     let e=ul.querySelector('.none');
     if(!e){{e=document.createElement('li');e.className='empty none';e.textContent='該当なし';ul.appendChild(e);}}
-    e.classList.toggle('hide',[...rows].some(li=>!li.classList.contains('hide')));
+    e.classList.toggle('hide', vis>0);
   }});
+  $('.f').forEach(x=>x.classList.toggle('on', x.dataset.f===artist));
+}}
+function setArtist(a){{
+  artist=a; try{{localStorage.setItem('oshi',a)}}catch(e){{}}
+  history.replaceState(null,'',a?'#a='+encodeURIComponent(a):location.pathname);
+  apply();
+}}
+$('.f').forEach(b=>b.onclick=()=>setArtist(b.dataset.f));
+document.getElementById('q').oninput=e=>{{word=e.target.value;apply();}};
+const fromHash=decodeURIComponent((location.hash.match(/^#a=(.+)/)||[])[1]||'');
+let saved=''; try{{saved=localStorage.getItem('oshi')||''}}catch(e){{}}
+const start=fromHash||saved;
+artist=$('.f').some(b=>b.dataset.f===start)?start:''; apply();
+// 最終更新からの時間
+const upd=new Date(document.getElementById('upd').getAttribute('datetime')), hrs=(Date.now()-upd)/36e5;
+document.getElementById('upd').textContent+=hrs<1?'（1時間以内）':`（${{Math.floor(hrs)}}時間前）`;
+document.getElementById('stale').classList.toggle('hide', hrs<9);
+// カレンダー登録のボタン
+const base=document.body.dataset.base||location.href.replace(/[#?].*$/,'').replace(/[^/]*$/,'');
+$('.cal').forEach(li=>{{
+  const url=base+li.dataset.ics, webcal=url.replace(/^https?:/,'webcal:');
+  li.querySelector('.ios').href=webcal;
+  li.querySelector('.g').href='https://calendar.google.com/calendar/render?cid='+encodeURIComponent(webcal);
+  li.querySelector('.copy').onclick=async e=>{{
+    try{{await navigator.clipboard.writeText(url); e.target.textContent='コピーしました';}}
+    catch(_){{prompt('このURLをコピーしてください',url);}}
+  }};
 }});
 </script></body></html>"""
 
@@ -296,6 +348,28 @@ def _deadline_events(items: list[dict]) -> list[dict]:
     return out
 
 
+# ---------- Atom フィード ----------
+def build_atom(items: list[dict], title: str, page_url: str | None) -> str:
+    esc = html.escape
+    upd = now_jst().isoformat(timespec="seconds")
+    base = page_url or ""
+    entries = []
+    for d in items:
+        when = d.get("first_seen") or d.get("published") or upd
+        when = datetime.fromisoformat(when).isoformat(timespec="seconds")
+        who = "・".join(d.get("artists") or [])
+        cat = CATEGORY_LABELS.get(d.get("category"), "")
+        extra = f"（{_fmt(d['start'], d.get('all_day'))}）" if d["kind"] == "event" and d.get("start") else ""
+        entries.append(
+            f"<entry><id>tag:oshikatsu-agent,2026:{quote(d['id'], safe='')}</id><title>{esc(f'[{who}] ' if who else '')}{esc(d['title'])}{esc(extra)}</title>"
+            f"<link href=\"{esc(d['url'])}\"/><updated>{when}</updated><category term=\"{esc(cat)}\"/>"
+            f"<summary>{esc(cat)} / {esc(who)}</summary></entry>")
+    self_link = f'<link href="{esc(base)}"/>' if base else ""
+    return ('<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">'
+            f"<title>{esc(title)}</title><id>tag:oshikatsu-agent,2026:feed:{quote(title, safe='')}</id>{self_link}<updated>{upd}</updated>"
+            "<author><name>oshikatsu-agent</name></author>" + "".join(entries) + "</feed>\n")
+
+
 ASSETS = Path(__file__).parent / "assets"
 
 
@@ -317,6 +391,15 @@ def write_all(db: dict, cfg: dict, out: Path) -> None:
         mine = [d for d in events if a["name"] in (d.get("artists") or [])]
         (out / "calendar" / f"{slug(a['name'])}.ics").write_text(build_ics(mine, f"{a['name']}（{title}）"),
                                                                 encoding="utf-8", newline="")
+    # フィード: 初めて見た順に新しいもの60件（予定は見つけた時点で1件）
+    (out / "feed").mkdir(exist_ok=True)
+    allitems = sorted(db["items"].values(), key=lambda d: d.get("first_seen") or "", reverse=True)
+    page = cfg["site"].get("url")
+    (out / "feed" / "all.xml").write_text(build_atom(allitems[:60], title, page), encoding="utf-8")
+    for a in cfg["artists"]:
+        mine = [d for d in allitems if a["name"] in (d.get("artists") or [])][:60]
+        (out / "feed" / f"{slug(a['name'])}.xml").write_text(build_atom(mine, f"{a['name']}（{title}）", page),
+                                                             encoding="utf-8")
     public = [{k: v for k, v in d.items() if k != "excerpt"} for d in db["items"].values()]
     public.sort(key=lambda d: d.get("start") or d.get("published") or "", reverse=True)
     (out / "items.json").write_text(json.dumps({"generated_at": now_jst().isoformat(timespec="minutes"),

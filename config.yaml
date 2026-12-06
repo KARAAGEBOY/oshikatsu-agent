@@ -7,6 +7,8 @@ site:
   title: "BMSG 推し活ダッシュボード"
   description: "SNSを見なくても、公式の最新情報と予定がここにまとまる"
   timezone: "Asia/Tokyo"
+  # 公開ページのURL（お知らせやフィードのリンクに使う）。GitHub Actions で動かすなら空でも自動で入る
+  url: "https://karaageboy.github.io/oshikatsu-agent/"
   # 「新着」とみなす日数、「今後の予定」を出す日数
   new_days: 7
   upcoming_days: 14
@@ -76,6 +78,18 @@ sources:
     type: youtube
     channel_id: "UCJqWKSEmDP9ph3iVYCKyl3Q"
     artist: "HANA"
+
+# スマホへのお知らせ（任意）。GitHub の Secrets に NTFY_TOPIC か DISCORD_WEBHOOK_URL を入れると動く
+#   categories     : 新着で知らせる種類（ticket, live, tv, radio, release, goods, magazine, video, birthday, other）
+#   artists        : 知らせるアーティスト。書かなければ全員
+#   deadline_hours : チケット締切の何時間前に知らせるか
+#   morning_hour   : この時刻以降の最初の実行で「今日の予定」を送る（送らないなら null）
+notify:
+  categories: [ticket, live, release]
+  artists: ["BE:FIRST", "STARGLOW"]
+  deadline_hours: 24
+  morning_hour: 7
+  max_per_run: 5
 
 # AIまとめ（任意）。ANTHROPIC_API_KEY が無いときは自動でスキップされる
 llm:

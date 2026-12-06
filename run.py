@@ -3,18 +3,19 @@
     python run.py              # 集める → まとめる → ページを作る
     python run.py --no-llm     # AIまとめを使わない
     python run.py --only bmsg_calendar   # 情報源を1つだけ試す
+    python run.py --check      # config.yaml の書き間違いだけ調べる
+    python run.py --dry-notify # お知らせを送らず、送る内容を表示する
 """
 from __future__ import annotations
 
 import argparse
+import os
 import sys
 import traceback
 from datetime import datetime
 from pathlib import Path
 
-import yaml
-
-from oshikatsu import digest, render, store
+from oshikatsu import config as config_mod, digest, notify, render, store
 from oshikatsu.core import extract_ticket_window, now_jst
 from oshikatsu.sources import ADAPTERS
 
@@ -26,15 +27,25 @@ def main() -> int:
     ap.add_argument("--config", default=str(ROOT / "config.yaml"))
     ap.add_argument("--no-llm", action="store_true")
     ap.add_argument("--only")
+    ap.add_argument("--check", action="store_true")
+    ap.add_argument("--dry-notify", action="store_true")
     args = ap.parse_args()
 
-    cfg = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
+    try:
+        cfg = config_mod.load(args.config)
+    except config_mod.ConfigError as e:
+        print(f"::error::{e}" if "GITHUB_ACTIONS" in os.environ else str(e))
+        return 1
+    if args.check:
+        print(f"config.yaml は大丈夫です（アーティスト {len(cfg['artists'])} 組 / 情報源 {len(cfg['sources'])} 個）")
+        return 0
     db_path = ROOT / "data" / "items.json"
     db = store.load(db_path)
     now = now_jst().isoformat(timespec="minutes")
 
     first_run = not db["items"]
     total_new = 0
+    new_ids: list[str] = []
     for src in cfg["sources"]:
         if args.only and src["id"] != args.only:
             continue
@@ -59,16 +70,23 @@ def main() -> int:
                 kept.append(it)
         # 初回、または情報源を足した直後は、過去の分が全部「新着」にならないようにする
         is_new_source = src["id"] not in db.get("source_status", {})
-        added = store.merge(db, kept, first_run or is_new_source)
-        total_new += added
+        quiet = first_run or is_new_source
+        added = store.merge(db, kept, quiet)
+        total_new += len(added)
+        if not quiet:
+            new_ids += added
         db.setdefault("source_status", {})[src["id"]] = {"ok": True, "at": now, "fetched": len(items), "kept": len(kept)}
-        print(f"[{src['id']}] 取得 {len(items)} 件 / 対象 {len(kept)} 件 / 新規 {added} 件")
+        print(f"[{src['id']}] 取得 {len(items)} 件 / 対象 {len(kept)} 件 / 新規 {len(added)} 件")
 
     store.prune(db, {s["id"] for s in cfg["sources"]}, {a["name"] for a in cfg["artists"]})
     if not args.no_llm:
         d = digest.build(db, cfg)
         if d:
             db["digest"] = d
+    if not args.only:
+        sent = notify.send(notify.collect(db, cfg, new_ids), dry_run=args.dry_notify)
+        if sent:
+            print(f"お知らせ {sent} 件を送りました")
     db["last_run"] = now
     store.save(db_path, db)
     render.write_all(db, cfg, ROOT / "docs")

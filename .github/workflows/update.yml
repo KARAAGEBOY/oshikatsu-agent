@@ -23,7 +23,9 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 集める・まとめる・ページを作る
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 無ければAIまとめだけスキップ
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}       # 無ければAIまとめだけスキップ
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}                     # 無ければお知らせは送らない
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python run.py
       - name: 変わったところを保存
         run: |
