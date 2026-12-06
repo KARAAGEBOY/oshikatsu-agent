@@ -1,0 +1,136 @@
+# 推し活エージェント（oshikatsu-agent）
+
+**SNSを見なくても、推しの公式情報と予定が1ページにまとまる**仕組みです。
+BE:FIRST・STARGLOW・MAZZEL・HANA など BMSG 所属アーティスト向けの設定で動いていますが、
+`config.yaml` を書き換えれば、ほかのアーティストにもそのまま使えます。
+
+- サーバー不要・無料（GitHub Actions が3時間ごとに動き、GitHub Pages で公開）
+- 公式の情報だけを集める（公式サイト・公式カレンダー・公式YouTube）
+- 予定はスマホのカレンダーに「購読」で入る（.ics）
+- AIまとめ（任意）: 新着と直近の予定から「今日のハイライト」「要アクション（チケットの受付など）」を書く
+
+## できあがるもの
+
+| 画面の欄 | 中身 |
+|---|---|
+| AIまとめ | 今日のハイライト／要アクション／今後の予定（APIキーがあるときだけ） |
+| 今日・明日 | まだ終わっていない出演・ライブ・発売日・誕生日 |
+| チケット・受付 | 直近30日の受付・抽選・リセールのお知らせ |
+| これからの予定 | 14日先までの出演予定 |
+| 新着ニュース／新着動画 | 7日分。24時間以内に初めて見たものに NEW |
+
+上部のボタンでアーティストごとに絞り込めます。
+
+## 仕組み
+
+```mermaid
+flowchart LR
+  subgraph 情報源["情報源（公式のみ）"]
+    A[公式サイトのRSS]
+    B[WordPress REST API]
+    C[BMSG公式カレンダー]
+    D[公式YouTubeのRSS]
+  end
+  subgraph agent["推し活エージェント（GitHub Actions・3時間ごと）"]
+    S[sources.py<br>情報源ごとに取得] --> T[store.py<br>誰の話か・分類・重複除去<br>初めて見た日時を記録]
+    T --> L[digest.py<br>AIまとめ（任意）]
+    T --> R[render.py<br>ページ・カレンダー・JSON]
+    L --> R
+  end
+  A & B & C & D --> S
+  T <--> DB[(data/items.json)]
+  R --> P[docs/index.html<br>docs/calendar/*.ics<br>docs/items.json]
+  P --> GP[GitHub Pages]
+  GP --> U[スマホのブラウザ／カレンダー]
+```
+
+設計で決めたこと:
+
+1. **取り方（アダプター）と、何を取るか（設定）を分けた。** 新しい推しを足すのに Python を触らなくていい。
+2. **データベースは JSON 1枚。** Git に入るので、いつ何が増えたかの履歴がそのまま残る。
+3. **「新着」は公開日時ではなく、初めて見た日時で決める。** 後から日付を遡って載る告知も取りこぼさない。
+4. **AIは最後の味付けだけ。** AIが止まっても、ページとカレンダーは必ず更新される。AIには集めた材料だけを渡し、書かれていないことは書かせない。
+5. **1つの情報源が壊れても、ほかは続ける。** 失敗した情報源はページ上部に表示される。
+
+## 自分用に作る（5分）
+
+1. このリポジトリを **Fork**（または「Use this template」）する
+2. `config.yaml` の `artists` と `sources` を自分の推しに書き換える（下の「別の推しに使う」）
+3. リポジトリの **Settings → Pages** で、Source を「Deploy from a branch」、Branch を `main` / `/docs` にする
+4. **Actions** タブで workflow を有効にし、`update` を「Run workflow」で1回動かす
+5. 数分後、`https://<あなたのユーザー名>.github.io/<リポジトリ名>/` を開く
+
+AIまとめを使うときだけ:
+
+6. [Claude Console](https://console.anthropic.com/) で API キーを作り、**Settings → Secrets and variables → Actions** に `ANTHROPIC_API_KEY` として登録する
+
+カレンダーに入れるには、ページ下の `.ics` のリンクをコピーして、
+iPhone は「設定 → カレンダー → アカウント → 照会するカレンダーを追加」、Google カレンダーは「他のカレンダー → URLで追加」に貼り付けます。
+
+## 別の推しに使う
+
+`config.yaml` の書き方:
+
+```yaml
+artists:
+  - name: "グループ名"
+    focus: true            # 最推しは上に出る
+    color: "#1f6feb"
+    aliases: ["グループ名", "カタカナ表記", "メンバー名"]   # 本文から誰の話か見分ける
+
+sources:
+  - id: group_news         # 好きな英数字
+    type: rss
+    url: "https://example.com/feed/"
+    artist: "グループ名"    # この情報源は全部このグループの話、という指定
+```
+
+情報源の見つけ方:
+
+| 探すもの | 調べ方 | type |
+|---|---|---|
+| 公式サイトのRSS | サイトのURLの後ろに `/feed/` を付けて開いてみる。ページのソースで `rss+xml` を検索 | `rss` |
+| RSSが空のサイト | WordPress 製なら `/wp-json/wp/v2/types` を開き、`rest_base` にニュース用の名前（`news` など）があるか見る | `wp_rest` |
+| YouTube | チャンネルページのソースで `"externalId":"UC` を検索。`UC` から始まる文字列がチャンネルID | `youtube` |
+| BMSG の出演予定 | `https://calendar-bmsg.tokyo/`（BMSG所属なら共通） | `bmsg_calendar` |
+
+新しい種類の情報源を足すときは、`oshikatsu/sources.py` に「設定を受け取って `Item` のリストを返す関数」を書き、`ADAPTERS` に登録します。
+
+## ルール（公開するなら守ってほしいこと）
+
+- **公式の情報だけ。** まとめサイトや個人の投稿は集めない。
+- **タイトルとリンクだけ載せる。** 本文・画像は転載しない（本文はAIまとめと分類にだけ使い、ページには出さない）。
+- **取りに行く頻度は3時間ごと。** 1回の実行で1つの情報源に1〜2回だけアクセスし、間に1秒空ける。
+- **X（旧Twitter）・Instagram は対象外。** APIが有料、またはログインが必要で、規約上も自動取得に向かないため。公式サイトとカレンダーには、SNSで告知される内容の大半が載ります。
+- 非公式のファンツールであることをページに明記している。
+
+## 費用
+
+- GitHub Actions・Pages: 公開リポジトリなら無料
+- AIまとめ: 新着があったときだけ1回呼ぶ。1回あたり入力5,000〜8,000トークン程度。`claude-opus-5-5`（effort: low）で月数百〜千円程度、`claude-haiku-5-5` にすれば月数十円程度の見込み（新着の量で変わる）
+
+## 手元で動かす
+
+```bash
+pip install -r requirements.txt
+python run.py --no-llm             # AIまとめ無し
+python run.py                      # ANTHROPIC_API_KEY があればAIまとめも
+python run.py --only bmsg_calendar # 情報源を1つだけ試す
+```
+
+`docs/index.html` をブラウザで開くと確認できます。
+
+## ファイル構成
+
+```
+config.yaml              何を・どこから集めるか（ここだけ書き換えればよい）
+run.py                   入口
+oshikatsu/core.py        取得・時刻・分類のルール
+oshikatsu/sources.py     情報源ごとの取り方（rss / wp_rest / youtube / bmsg_calendar）
+oshikatsu/store.py       貯める・重複を除く・古いものを消す
+oshikatsu/digest.py      AIまとめ（任意）
+oshikatsu/render.py      ページ・カレンダー・JSON を作る
+data/items.json          集めた項目（自動更新）
+docs/                    公開されるページ（自動更新）
+.github/workflows/update.yml   3時間ごとの自動実行
+```

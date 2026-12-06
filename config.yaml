@@ -1,0 +1,76 @@
+# ============================================================
+#  推し活エージェント設定ファイル
+#  ここを書き換えるだけで、別のアーティストにも使えます。
+# ============================================================
+
+site:
+  title: "BMSG 推し活ダッシュボード"
+  description: "SNSを見なくても、公式の最新情報と予定がここにまとまる"
+  timezone: "Asia/Tokyo"
+  # 「新着」とみなす日数、「今後の予定」を出す日数
+  new_days: 7
+  upcoming_days: 14
+
+# 追いかけるアーティスト。focus: true は画面で上に出る「最推し」
+# aliases は、ニュースのタイトルから誰の話かを見分けるための別名
+artists:
+  - name: "BE:FIRST"
+    focus: true
+    color: "#1f6feb"
+    aliases: ["BE:FIRST", "ビーファースト", "SOTA", "SHUNTO", "MANATO", "RYUHEI", "JUNON", "LEO"]
+  - name: "STARGLOW"
+    focus: true
+    color: "#d29922"
+    aliases: ["STARGLOW", "スターグロウ"]
+  - name: "MAZZEL"
+    color: "#8957e5"
+    aliases: ["MAZZEL", "マーゼル"]
+  - name: "HANA"
+    color: "#db61a2"
+    aliases: ["HANA"]
+
+# 情報源。type ごとに取り方が決まっている（oshikatsu/sources.py）
+#   rss           : 公式サイトのRSS
+#   wp_rest       : WordPress の REST API（RSSが空のサイト用）
+#   youtube       : YouTube チャンネルの公式RSS
+#   bmsg_calendar : BMSG公式カレンダー（出演予定）
+# artist を書くと、その情報源の項目はすべてそのアーティスト扱いになる。
+# 書かないと、タイトルの aliases から見分ける。
+sources:
+  - id: befirst_news
+    type: rss
+    url: "https://befirst.tokyo/feed/"
+    artist: "BE:FIRST"
+  - id: starglow_news
+    type: wp_rest
+    url: "https://starglow.tokyo/wp-json/wp/v2/news"
+    artist: "STARGLOW"
+  - id: mazzel_news
+    type: rss
+    url: "https://mazzel.tokyo/feed/"
+    artist: "MAZZEL"
+  - id: bmsg_news
+    type: rss
+    url: "https://bmsg.tokyo/feed/"
+  - id: bmsg_calendar
+    type: bmsg_calendar
+    url: "https://calendar-bmsg.tokyo/"
+    months_ahead: 1
+  - id: befirst_youtube
+    type: youtube
+    channel_id: "UChNkqst-cjAoIbXb-ukn_tQ"
+    artist: "BE:FIRST"
+  - id: starglow_youtube
+    type: youtube
+    channel_id: "UC_Rub8Hzu0ZPRjCBgszCyMw"
+    artist: "STARGLOW"
+  - id: mazzel_youtube
+    type: youtube
+    channel_id: "UCMF_5h2OejEhVorTB02UUSg"
+    artist: "MAZZEL"
+
+# AIまとめ（任意）。ANTHROPIC_API_KEY が無いときは自動でスキップされる
+llm:
+  enabled: true
+  model: "claude-opus-5-5"   # 安く済ませたいなら "claude-haiku-5-5"
+  effort: "low"

@@ -1,0 +1,132 @@
+"""情報源ごとの取り方。新しい種類を足すときは、関数を書いて ADAPTERS に登録する。
+
+どの関数も (source設定, 全体設定) を受け取り、Item のリストを返す。
+"""
+from __future__ import annotations
+
+import json
+import re
+import xml.etree.ElementTree as ET
+from datetime import date, timedelta
+from urllib.parse import urlparse
+
+from .core import (CALENDAR_CATEGORY_MAP, Item, classify, fetch, now_jst,
+                   strip_html, to_jst_iso)
+
+
+# ---------- RSS（WordPress の公式サイトなど） ----------
+def rss(src: dict, cfg: dict) -> list[Item]:
+    root = ET.fromstring(fetch(src["url"]))
+    items = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        link = (it.findtext("link") or "").strip()
+        desc = strip_html(it.findtext("description"))
+        guid = (it.findtext("guid") or link).strip()
+        items.append(Item(
+            id=f"{src['id']}:{guid}", kind="news", title=title, url=link, source=src["id"],
+            published=to_jst_iso(it.findtext("pubDate")),
+            category=classify(title, desc), excerpt=desc,
+        ))
+    return items
+
+
+# ---------- WordPress REST API（RSS が空のサイト用） ----------
+def wp_rest(src: dict, cfg: dict) -> list[Item]:
+    url = src["url"] + ("&" if "?" in src["url"] else "?") + "per_page=20&_fields=id,date,link,title,excerpt"
+    items = []
+    for p in json.loads(fetch(url)):
+        title = strip_html(p["title"]["rendered"], 200)
+        desc = strip_html(p.get("excerpt", {}).get("rendered"))
+        # URL の /news/<カテゴリ>/<id>/ をヒントにする（live / media / goods など）
+        path_cat = urlparse(p["link"]).path.strip("/").split("/")
+        hint = {"live": "live", "goods": "goods", "release": "release", "ticket": "ticket"}.get(
+            path_cat[1] if len(path_cat) > 2 else "", None)
+        cat = classify(title, desc)
+        if cat == "other" and hint:
+            cat = hint
+        items.append(Item(
+            id=f"{src['id']}:{p['id']}", kind="news", title=title, url=p["link"], source=src["id"],
+            published=to_jst_iso(p["date"]), category=cat, excerpt=desc,
+        ))
+    return items
+
+
+# ---------- YouTube チャンネル（公式RSS、APIキー不要） ----------
+YT_NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+
+
+def youtube(src: dict, cfg: dict) -> list[Item]:
+    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={src['channel_id']}"
+    root = ET.fromstring(fetch(url))
+    items = []
+    for e in root.findall("a:entry", YT_NS):
+        vid = e.findtext("yt:videoId", namespaces=YT_NS)
+        title = e.findtext("a:title", namespaces=YT_NS) or ""
+        items.append(Item(
+            id=f"{src['id']}:{vid}", kind="video", title=title,
+            url=f"https://www.youtube.com/watch?v={vid}", source=src["id"],
+            published=to_jst_iso(e.findtext("a:published", namespaces=YT_NS)),
+            category="video",
+        ))
+    return items
+
+
+# ---------- BMSG 公式カレンダー（出演予定） ----------
+def _month_starts(n_ahead: int) -> list[date]:
+    d = now_jst().date().replace(day=1)
+    out = [d]
+    for _ in range(n_ahead):
+        d = (d.replace(day=28) + timedelta(days=4)).replace(day=1)
+        out.append(d)
+    return out
+
+
+def _extract_events(html: str) -> list[dict]:
+    """ページに埋め込まれた予定データ（JSON）を取り出す。"""
+    dec = json.JSONDecoder()
+    found = {}
+    for text in (html, html.replace('\\"', '"')):  # エスケープされている場合にも対応
+        for m in re.finditer(r'\{"__typename":"events_with_month"', text):
+            try:
+                obj, _ = dec.raw_decode(text, m.start())
+            except json.JSONDecodeError:
+                continue
+            found[obj["id"]] = obj
+        if found:
+            break
+    return list(found.values())
+
+
+def bmsg_calendar(src: dict, cfg: dict) -> list[Item]:
+    items = []
+    for month in _month_starts(int(src.get("months_ahead", 1))):
+        html = fetch(f"{src['url'].rstrip('/')}/?date={month.isoformat()}")
+        for ev in _extract_events(html):
+            if ev.get("status") != "published":
+                continue
+            names = [a["artist"]["name"] for a in ev.get("event_artists", []) if a.get("artist")]
+            start = to_jst_iso(ev.get("start_at"))
+            end = to_jst_iso(ev.get("end_at"))
+            # 0:00 開始で終了時刻が日付の終わりなら「終日」（雑誌の発売日など）
+            all_day = bool(start and start[11:16] == "00:00" and (not end or end[11:16] in ("23:59", "00:00")))
+            cat_name = (ev.get("event_category") or {}).get("title", "")
+            title = ev.get("title") or ""
+            if ev.get("sub_title"):
+                title = f"{title} {ev['sub_title']}"
+            if cat_name == "BIRTHDAY" and "誕生日" not in title:
+                title = f"{title} 誕生日"
+            excerpt = strip_html(ev.get("content"))
+            if ev.get("location"):
+                excerpt = f"会場: {ev['location']} / {excerpt}"
+            items.append(Item(
+                id=f"{src['id']}:{ev['id']}", kind="event", title=title,
+                url=ev.get("link_url") or src["url"], source=src["id"], artists=names,
+                start=start, end=end, all_day=all_day,
+                category=CALENDAR_CATEGORY_MAP.get(cat_name, classify(title, excerpt)),
+                excerpt=excerpt,
+            ))
+    return items
+
+
+ADAPTERS = {"rss": rss, "wp_rest": wp_rest, "youtube": youtube, "bmsg_calendar": bmsg_calendar}

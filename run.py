@@ -1,0 +1,74 @@
+"""推し活エージェントの入口。
+
+    python run.py              # 集める → まとめる → ページを作る
+    python run.py --no-llm     # AIまとめを使わない
+    python run.py --only bmsg_calendar   # 情報源を1つだけ試す
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+import traceback
+from pathlib import Path
+
+import yaml
+
+from oshikatsu import digest, render, store
+from oshikatsu.core import now_jst
+from oshikatsu.sources import ADAPTERS
+
+ROOT = Path(__file__).parent
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--config", default=str(ROOT / "config.yaml"))
+    ap.add_argument("--no-llm", action="store_true")
+    ap.add_argument("--only")
+    args = ap.parse_args()
+
+    cfg = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
+    db_path = ROOT / "data" / "items.json"
+    db = store.load(db_path)
+    now = now_jst().isoformat(timespec="minutes")
+
+    first_run = not db["items"]
+    total_new = 0
+    for src in cfg["sources"]:
+        if args.only and src["id"] != args.only:
+            continue
+        adapter = ADAPTERS.get(src["type"])
+        if not adapter:
+            print(f"[{src['id']}] 知らない type: {src['type']}")
+            continue
+        try:
+            items = adapter(src, cfg)
+        except Exception as e:  # 1つの情報源が壊れても、ほかは続ける
+            print(f"[{src['id']}] 取得失敗: {e}")
+            traceback.print_exc(limit=1)
+            db.setdefault("source_status", {})[src["id"]] = {"ok": False, "at": now, "error": str(e)[:200]}
+            continue
+        kept = []
+        for it in items:
+            it.artists = store.tag_artists(it, src, cfg["artists"])
+            if it.artists:  # 追いかけているアーティストの話だけ残す
+                kept.append(it)
+        added = store.merge(db, kept, first_run)
+        total_new += added
+        db.setdefault("source_status", {})[src["id"]] = {"ok": True, "at": now, "fetched": len(items), "kept": len(kept)}
+        print(f"[{src['id']}] 取得 {len(items)} 件 / 対象 {len(kept)} 件 / 新規 {added} 件")
+
+    store.prune(db)
+    if not args.no_llm:
+        d = digest.build(db, cfg)
+        if d:
+            db["digest"] = d
+    db["last_run"] = now
+    store.save(db_path, db)
+    render.write_all(db, cfg, ROOT / "docs")
+    print(f"完了: 新規 {total_new} 件 / 保存 {len(db['items'])} 件 → docs/index.html")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

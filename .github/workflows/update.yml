@@ -1,0 +1,34 @@
+name: update
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # 3時間ごと（公式サイトに負担をかけない頻度）
+  workflow_dispatch:         # Actions 画面から手動でも動かせる
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 集める・まとめる・ページを作る
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 無ければAIまとめだけスキップ
+        run: python run.py
+      - name: 変わったところを保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "update: $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
+          git push

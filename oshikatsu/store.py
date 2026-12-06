@@ -1,0 +1,66 @@
+"""集めた項目を data/items.json に貯める。初めて見た日時（first_seen）で「新着」を判断する。"""
+from __future__ import annotations
+
+import json
+from datetime import datetime, timedelta
+from pathlib import Path
+
+from .core import Item, match_artists, now_jst
+
+KEEP_DAYS = {"news": 180, "video": 180, "event": 60}
+
+
+def load(path: Path) -> dict:
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    return {"items": {}, "last_run": None, "source_status": {}}
+
+
+def save(path: Path, db: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(db, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+
+
+def tag_artists(item: Item, src: dict, artists: list[dict]) -> list[str]:
+    """誰の情報か。情報源が1組専用ならその組、そうでなければ本文の名前から見分ける。"""
+    followed = {a["name"] for a in artists}
+    if src.get("artist"):
+        names = [src["artist"]]
+    elif item.artists:  # カレンダーは出演者が付いている
+        names = item.artists
+    else:
+        names = match_artists(f"{item.title} {item.excerpt}", artists)
+    return [n for n in names if n in followed]
+
+
+def merge(db: dict, new_items: list[Item], first_run: bool = False) -> int:
+    """取得した項目を足す。既にある項目は内容だけ更新し、first_seen は残す。戻り値は新規件数。"""
+    now = now_jst().isoformat(timespec="minutes")
+    added = 0
+    for it in new_items:
+        d = it.to_dict()
+        if _too_old(d, now_jst()):
+            continue
+        old = db["items"].get(it.id)
+        if old:
+            d["first_seen"] = old.get("first_seen") or now
+        else:
+            # 初回は全部が「新着」にならないよう、公開日時（予定は前日）を初見とみなす
+            d["first_seen"] = (d.get("published") or (now_jst() - timedelta(days=1)).isoformat(timespec="minutes"))                 if first_run else now
+            added += 1
+        db["items"][it.id] = d
+    return added
+
+
+def _too_old(d: dict, now: datetime) -> bool:
+    ref = d.get("end") or d.get("start") or d.get("published") or d.get("first_seen")
+    try:
+        age = now - datetime.fromisoformat(ref)
+    except (TypeError, ValueError):
+        return False
+    return age > timedelta(days=KEEP_DAYS.get(d["kind"], 180))
+
+
+def prune(db: dict) -> None:
+    now = now_jst()
+    db["items"] = {k: d for k, d in db["items"].items() if not _too_old(d, now)}

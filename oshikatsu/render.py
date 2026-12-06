@@ -1,0 +1,233 @@
+"""貯めた項目から、見る用のページ（docs/）を作る。
+
+- docs/index.html        スマホで見るダッシュボード
+- docs/calendar/*.ics    スマホのカレンダーに「購読」で追加できる予定表
+- docs/items.json        ほかのツールから使える一覧データ
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+from datetime import datetime, timedelta
+from pathlib import Path
+
+from .core import CATEGORY_LABELS, now_jst
+
+WEEK = "月火水木金土日"
+
+
+def slug(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") or "artist"
+
+
+def _fmt(iso: str | None, all_day: bool = False) -> str:
+    if not iso:
+        return ""
+    dt = datetime.fromisoformat(iso)
+    s = f"{dt.month}/{dt.day}({WEEK[dt.weekday()]})"
+    return s if all_day else f"{s} {dt:%H:%M}"
+
+
+def _md_to_html(md: str) -> str:
+    out, in_list = [], False
+    for line in md.splitlines():
+        line = line.rstrip()
+        if line.startswith("- "):
+            if not in_list:
+                out.append("<ul>"); in_list = True
+            out.append(f"<li>{html.escape(line[2:])}</li>")
+            continue
+        if in_list:
+            out.append("</ul>"); in_list = False
+        if line.startswith("#"):
+            out.append(f"<h3>{html.escape(line.lstrip('#').strip())}</h3>")
+        elif line:
+            out.append(f"<p>{html.escape(line)}</p>")
+    if in_list:
+        out.append("</ul>")
+    return "\n".join(out)
+
+
+def _row(d: dict, colors: dict, now: datetime, new_hours: int = 24) -> str:
+    when = _fmt(d.get("start"), d.get("all_day")) if d["kind"] == "event" else _fmt(d.get("published"))
+    artists = d.get("artists") or []
+    chips = "".join(f'<span class="who" style="--c:{colors.get(a, "#888")}">{html.escape(a)}</span>' for a in artists)
+    cat = CATEGORY_LABELS.get(d.get("category"), "その他")
+    is_new = d.get("first_seen") and now - datetime.fromisoformat(d["first_seen"]) < timedelta(hours=new_hours)
+    new = '<span class="new">NEW</span>' if is_new else ""
+    return (f'<li data-artists="{html.escape("|".join(artists))}">'
+            f'<div class="meta"><time>{when}</time><span class="cat c-{d.get("category")}">{cat}</span>{chips}{new}</div>'
+            f'<a href="{html.escape(d["url"])}" target="_blank" rel="noopener">{html.escape(d["title"])}</a></li>')
+
+
+def _section(title: str, rows: list[str], empty: str, sid: str) -> str:
+    body = "\n".join(rows) if rows else f'<li class="empty">{empty}</li>'
+    return f'<section id="{sid}"><h2>{title}</h2><ul class="list">{body}</ul></section>'
+
+
+def build_html(db: dict, cfg: dict) -> str:
+    site = cfg["site"]
+    now = now_jst()
+    artists = sorted(cfg["artists"], key=lambda a: not a.get("focus"))
+    colors = {a["name"]: a.get("color", "#888") for a in artists}
+    items = list(db["items"].values())
+
+    today_end = now.replace(hour=23, minute=59)
+    tomorrow_end = today_end + timedelta(days=1)
+    horizon = now + timedelta(days=int(site.get("upcoming_days", 14)))
+    new_from = now - timedelta(days=int(site.get("new_days", 7)))
+
+    def t(d, key):
+        return datetime.fromisoformat(d[key]) if d.get(key) else None
+
+    events = sorted((d for d in items if d["kind"] == "event"), key=lambda d: d.get("start") or "")
+    # 今日・明日: まだ終わっていない予定（終日の予定は日付で判定）
+    soon = [d for d in events if t(d, "start") and t(d, "start") <= tomorrow_end
+            and (t(d, "end") or t(d, "start") + timedelta(hours=2)) >= now]
+    later = [d for d in events if t(d, "start") and tomorrow_end < t(d, "start") <= horizon]
+    tickets = sorted((d for d in items if d.get("category") == "ticket" and d["kind"] == "news"
+                      and t(d, "published") and t(d, "published") >= now - timedelta(days=30)),
+                     key=lambda d: d["published"], reverse=True)
+    news = sorted((d for d in items if d["kind"] == "news" and d.get("category") != "ticket"
+                   and t(d, "published") and t(d, "published") >= new_from),
+                  key=lambda d: d["published"], reverse=True)
+    videos = sorted((d for d in items if d["kind"] == "video" and t(d, "published") and t(d, "published") >= new_from),
+                    key=lambda d: d["published"], reverse=True)
+
+    digest = db.get("digest")
+    digest_html = ""
+    if digest and digest.get("text"):
+        digest_html = (f'<section id="digest" class="digest"><h2>AIまとめ</h2>{_md_to_html(digest["text"])}'
+                       f'<p class="note">{_fmt(digest["generated_at"])} 時点 / 公式情報のみから自動生成。必ずリンク先で確認してください。</p></section>')
+
+    filters = '<button class="f on" data-f="">すべて</button>' + "".join(
+        f'<button class="f" data-f="{html.escape(a["name"])}" style="--c:{a.get("color", "#888")}">{html.escape(a["name"])}</button>'
+        for a in artists)
+    cal_links = '<a href="calendar/all.ics">全員</a>' + "".join(
+        f' <a href="calendar/{slug(a["name"])}.ics">{html.escape(a["name"])}</a>' for a in artists)
+    status = db.get("source_status", {})
+    failed = [k for k, v in status.items() if not v.get("ok")]
+    warn = f'<p class="warn">取得に失敗した情報源: {html.escape(", ".join(failed))}</p>' if failed else ""
+    r = lambda rows: [_row(d, colors, now) for d in rows]
+
+    return f"""<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(site["title"])}</title>
+<style>
+:root{{--bg:#fafaf7;--fg:#1d1d1f;--sub:#6e6e73;--line:#e5e5e0;--card:#fff}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#111;--fg:#eee;--sub:#999;--line:#2a2a2a;--card:#1a1a1a}}}}
+*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}}
+main{{max-width:760px;margin:0 auto;padding:16px}}
+header h1{{font-size:20px;margin:8px 0 2px}}header p{{margin:0;color:var(--sub);font-size:13px}}
+.filters{{position:sticky;top:0;background:var(--bg);padding:10px 0;display:flex;gap:6px;flex-wrap:wrap;z-index:1}}
+.f{{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer}}
+.f.on{{background:var(--c,var(--fg));border-color:var(--c,var(--fg));color:#fff}}
+section{{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}}
+h2{{font-size:16px;margin:0 0 6px}}h3{{font-size:14px;margin:10px 0 4px}}
+.list{{list-style:none;margin:0;padding:0}}.list li{{padding:8px 0;border-top:1px solid var(--line)}}.list li:first-child{{border-top:0}}
+.list a{{color:var(--fg);text-decoration:none}}.list a:hover{{text-decoration:underline}}
+.meta{{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--sub);margin-bottom:2px}}
+.cat{{border:1px solid var(--line);border-radius:4px;padding:0 5px}}.c-ticket{{border-color:#cf222e;color:#cf222e;font-weight:600}}.c-birthday{{border-color:#db61a2;color:#db61a2}}
+.who{{background:var(--c);color:#fff;border-radius:4px;padding:0 6px}}
+.new{{color:#cf222e;font-weight:700}}.empty{{color:var(--sub)}}
+.digest ul{{padding-left:18px;margin:4px 0}}.note,.warn{{font-size:12px;color:var(--sub)}}.warn{{color:#cf222e}}
+footer{{font-size:12px;color:var(--sub);margin:20px 0}}footer a{{color:var(--sub)}}
+.hide{{display:none}}
+</style></head><body><main>
+<header><h1>{html.escape(site["title"])}</h1><p>{html.escape(site.get("description", ""))}<br>最終更新 {_fmt(now.isoformat())}</p></header>
+<div class="filters">{filters}</div>
+{warn}
+{digest_html}
+{_section("今日・明日", r(soon), "予定はありません", "soon")}
+{_section("チケット・受付（直近30日）", r(tickets), "ありません", "tickets")}
+{_section(f"これからの予定（{site.get('upcoming_days', 14)}日先まで）", r(later), "予定はありません", "later")}
+{_section(f"新着ニュース（{site.get('new_days', 7)}日分）", r(news), "ありません", "news")}
+{_section(f"新着動画（{site.get('new_days', 7)}日分）", r(videos), "ありません", "videos")}
+<footer>
+<p>予定をスマホのカレンダーに入れる（URLをコピーして「購読カレンダー」に追加）: {cal_links}</p>
+<p>情報は各公式サイト・BMSG公式カレンダー・公式YouTubeから自動で集めています。タイトルとリンクのみ掲載し、内容は必ずリンク先の公式情報で確認してください。非公式のファンツールです。</p>
+</footer>
+</main>
+<script>
+document.querySelectorAll('.f').forEach(b=>b.onclick=()=>{{
+  document.querySelectorAll('.f').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;
+  document.querySelectorAll('.list li[data-artists]').forEach(li=>{{
+    li.classList.toggle('hide', !!f && !li.dataset.artists.split('|').includes(f));
+  }});
+  document.querySelectorAll('.list').forEach(ul=>{{
+    const rows=ul.querySelectorAll('li[data-artists]');
+    if(!rows.length) return;
+    let e=ul.querySelector('.none');
+    if(!e){{e=document.createElement('li');e.className='empty none';e.textContent='該当なし';ul.appendChild(e);}}
+    e.classList.toggle('hide',[...rows].some(li=>!li.classList.contains('hide')));
+  }});
+}});
+</script></body></html>"""
+
+
+# ---------- iCalendar ----------
+def _ics_escape(s: str) -> str:
+    return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def _ics_dt(iso: str, all_day: bool) -> str:
+    dt = datetime.fromisoformat(iso)
+    return f";VALUE=DATE:{dt:%Y%m%d}" if all_day else f";TZID=Asia/Tokyo:{dt:%Y%m%dT%H%M%S}"
+
+
+def _fold(line: str) -> str:
+    """iCalendar は1行75バイトまで。長い行は折り返す。"""
+    out, cur = [], ""
+    for ch in line:
+        if len((cur + ch).encode("utf-8")) > 73:
+            out.append(cur); cur = " " + ch
+        else:
+            cur += ch
+    out.append(cur)
+    return "\r\n".join(out)
+
+
+def build_ics(events: list[dict], name: str) -> str:
+    stamp = now_jst().strftime("%Y%m%dT%H%M%S")
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//oshikatsu-agent//JA", "CALSCALE:GREGORIAN",
+             f"X-WR-CALNAME:{_ics_escape(name)}", "X-WR-TIMEZONE:Asia/Tokyo",
+             "BEGIN:VTIMEZONE", "TZID:Asia/Tokyo", "BEGIN:STANDARD", "DTSTART:19700101T000000",
+             "TZOFFSETFROM:+0900", "TZOFFSETTO:+0900", "TZNAME:JST", "END:STANDARD", "END:VTIMEZONE"]
+    for d in events:
+        if not d.get("start"):
+            continue
+        all_day = d.get("all_day")
+        start = datetime.fromisoformat(d["start"])
+        end = datetime.fromisoformat(d["end"]) if d.get("end") else start + timedelta(hours=1)
+        if all_day:
+            end = start + timedelta(days=1)
+        elif end <= start:
+            end = start + timedelta(hours=1)
+        who = "・".join(d.get("artists") or [])
+        lines += ["BEGIN:VEVENT", f"UID:{re.sub(r'[^A-Za-z0-9-]', '-', d['id'])}@oshikatsu-agent",
+                  f"DTSTAMP:{stamp}",
+                  f"DTSTART{_ics_dt(start.isoformat(), all_day)}", f"DTEND{_ics_dt(end.isoformat(), all_day)}",
+                  f"SUMMARY:{_ics_escape(f'[{who}] {d['title']}' if who else d['title'])}",
+                  f"DESCRIPTION:{_ics_escape(CATEGORY_LABELS.get(d.get('category'), '') + ' ' + d['url'])}",
+                  f"URL:{d['url']}", "END:VEVENT"]
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(_fold(l) for l in lines) + "\r\n"
+
+
+def write_all(db: dict, cfg: dict, out: Path) -> None:
+    (out / "calendar").mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(build_html(db, cfg), encoding="utf-8")
+    events = sorted((d for d in db["items"].values() if d["kind"] == "event"), key=lambda d: d.get("start") or "")
+    title = cfg["site"]["title"]
+    (out / "calendar" / "all.ics").write_text(build_ics(events, title), encoding="utf-8", newline="")
+    for a in cfg["artists"]:
+        mine = [d for d in events if a["name"] in (d.get("artists") or [])]
+        (out / "calendar" / f"{slug(a['name'])}.ics").write_text(build_ics(mine, f"{a['name']}（{title}）"),
+                                                                encoding="utf-8", newline="")
+    public = [{k: v for k, v in d.items() if k != "excerpt"} for d in db["items"].values()]
+    public.sort(key=lambda d: d.get("start") or d.get("published") or "", reverse=True)
+    (out / "items.json").write_text(json.dumps({"generated_at": now_jst().isoformat(timespec="minutes"),
+                                                "items": public}, ensure_ascii=False, indent=1), encoding="utf-8")

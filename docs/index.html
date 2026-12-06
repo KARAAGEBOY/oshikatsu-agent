@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMSG 推し活ダッシュボード</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1d1d1f;--sub:#6e6e73;--line:#e5e5e0;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--sub:#999;--line:#2a2a2a;--card:#1a1a1a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px}
+header h1{font-size:20px;margin:8px 0 2px}header p{margin:0;color:var(--sub);font-size:13px}
+.filters{position:sticky;top:0;background:var(--bg);padding:10px 0;display:flex;gap:6px;flex-wrap:wrap;z-index:1}
+.f{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer}
+.f.on{background:var(--c,var(--fg));border-color:var(--c,var(--fg));color:#fff}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+h2{font-size:16px;margin:0 0 6px}h3{font-size:14px;margin:10px 0 4px}
+.list{list-style:none;margin:0;padding:0}.list li{padding:8px 0;border-top:1px solid var(--line)}.list li:first-child{border-top:0}
+.list a{color:var(--fg);text-decoration:none}.list a:hover{text-decoration:underline}
+.meta{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--sub);margin-bottom:2px}
+.cat{border:1px solid var(--line);border-radius:4px;padding:0 5px}.c-ticket{border-color:#cf222e;color:#cf222e;font-weight:600}.c-birthday{border-color:#db61a2;color:#db61a2}
+.who{background:var(--c);color:#fff;border-radius:4px;padding:0 6px}
+.new{color:#cf222e;font-weight:700}.empty{color:var(--sub)}
+.digest ul{padding-left:18px;margin:4px 0}.note,.warn{font-size:12px;color:var(--sub)}.warn{color:#cf222e}
+footer{font-size:12px;color:var(--sub);margin:20px 0}footer a{color:var(--sub)}
+.hide{display:none}
+</style></head><body><main>
+<header><h1>BMSG 推し活ダッシュボード</h1><p>SNSを見なくても、公式の最新情報と予定がここにまとまる<br>最終更新 12/6(日) 19:53</p></header>
+<div class="filters"><button class="f on" data-f="">すべて</button><button class="f" data-f="BE:FIRST" style="--c:#1f6feb">BE:FIRST</button><button class="f" data-f="STARGLOW" style="--c:#d29922">STARGLOW</button><button class="f" data-f="MAZZEL" style="--c:#8957e5">MAZZEL</button><button class="f" data-f="HANA" style="--c:#db61a2">HANA</button></div>
+
+
+<section id="soon"><h2>今日・明日</h2><ul class="list"><li data-artists="MAZZEL"><div class="meta"><time>12/7(月) 15:00</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（福岡）① OPEN 14:00 / START 15:00</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/7(月) 19:00</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（福岡）② OPEN 18:00 / START 19:00</a></li></ul></section>
+<section id="tickets"><h2>チケット・受付（直近30日）</h2><ul class="list"><li data-artists="STARGLOW"><div class="meta"><time>11/26(木) 15:02</time><span class="cat c-ticket">チケット</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://starglow.tokyo/news/live/1620/" target="_blank" rel="noopener">【アップグレード抽選受付】『STARGLOW 1st Arena Tour 2027 Aurora The Dawn -』</a></li></ul></section>
+<section id="later"><h2>これからの予定（14日先まで）</h2><ul class="list"><li data-artists="MAZZEL"><div class="meta"><time>12/9(水) 09:00</time><span class="cat c-tv">テレビ・出演</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://ntv.co.jp/dayday/" target="_blank" rel="noopener">DayDay.（日本テレビ）</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/9(水) 22:00</time><span class="cat c-tv">テレビ・出演</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://abema.tv/video/title/90-2072?utm_campaign=series_share_cy&amp;utm_medium=referral&amp;utm_source=referral" target="_blank" rel="noopener">いのありちねん（Abema TV）</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/10(木)</time><span class="cat c-magazine">雑誌・記事</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://scawaiiweb.com/20261210_scawaiime_johoukaikin" target="_blank" rel="noopener">「S Cawaii! ME 2027 WINTER」＜通常版＞</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/10(木) 22:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://www.tbsradio.jp/sg/" target="_blank" rel="noopener">STARGLOW THE BASE（TBSラジオ）</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/11(金) 18:00</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（愛知） OPEN 17:00 / START 18:00</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/12(土)</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">SKY-HI Birthday Bash 2026 -X- “SKY-HI X FRIENDS” OPEN 17:30 / START 18:30</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/12(土) 22:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.tbsradio.jp/talk/" target="_blank" rel="noopener">TALK ABOUT（TBSラジオ）</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/14(月)</time><span class="cat c-birthday">誕生日</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">GOICHI 誕生日</a></li>
+<li data-artists="HANA"><div class="meta"><time>12/14(月) 18:30</time><span class="cat c-tv">テレビ・出演</span><span class="who" style="--c:#db61a2">HANA</span></div><a href="https://www.tbs.co.jp/cdtv_livelive/" target="_blank" rel="noopener">CDTVライブ！ライブ！クリスマス LOVE SONG Fes.（TBS）</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/15(火) 18:00</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（香川） OPEN 17:00 / START 18:00</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>12/16(水) 11:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://funky802.com/site/pickup_detail/8422" target="_blank" rel="noopener">UPBEAT!（FM802）</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/16(水) 18:00</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（高知） OPEN 17:00 / START 18:00</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/18(金)</time><span class="cat c-magazine">雑誌・記事</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://calendar-bmsg.tokyo/" target="_blank" rel="noopener">「CDジャーナル」2027冬号</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/18(金)</time><span class="cat c-magazine">雑誌・記事</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://qjweb.jp/news/168115/" target="_blank" rel="noopener">「Quick Japan」vol.187 SPECIAL EDITION特別カバー版</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>12/18(金) 06:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://funky802.com/site/pickup_detail/8422" target="_blank" rel="noopener">BRIGHT MORNING（FM802）</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>12/19(土) 07:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://funky802.com/site/pickup_detail/8422" target="_blank" rel="noopener">SATURDAY AMUSIC ISLANDS -MORNING EDITION-（FM802）</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/19(土) 22:00</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.tbsradio.jp/talk/" target="_blank" rel="noopener">TALK ABOUT（TBSラジオ）</a></li></ul></section>
+<section id="news"><h2>新着ニュース（7日分）</h2><ul class="list"><li data-artists="MAZZEL"><div class="meta"><time>12/5(土) 18:00</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://mazzel.tokyo/news/5794/" target="_blank" rel="noopener">2027/1/13(水)発売「MAZZEL 1st Arena Tour 2026 “Shall we hit the Banquet?”」購入特典の絵柄が決定！</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/4(金) 19:30</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://starglow.tokyo/news/media/1645/" target="_blank" rel="noopener">文化放送『トンボ鉛筆 presents レコメン！受験生応援スペシャル』KANON・GOICHI 出演</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/4(金) 18:58</time><span class="cat c-tv">テレビ・出演</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://mazzel.tokyo/media/5799/" target="_blank" rel="noopener">日本テレビ「DayDay.」</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/3(木) 13:13</time><span class="cat c-tv">テレビ・出演</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://starglow.tokyo/news/media/1641/" target="_blank" rel="noopener">12/9(月) Abema TV「いのありちねん」KANON・GOICHI 出演</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/3(木) 07:05</time><span class="cat c-tv">テレビ・出演</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://starglow.tokyo/news/media/1638/" target="_blank" rel="noopener">映画『不可抗力の I LOVE YOU』RUI 出演決定</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/2(水) 14:00</time><span class="cat c-live">ライブ</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://mazzel.tokyo/media/5792/" target="_blank" rel="noopener">「ユニ春！ライブ 2027」</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/1(火) 21:53</time><span class="cat c-radio">ラジオ</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://starglow.tokyo/news/media/1636/" target="_blank" rel="noopener">12月ラジオ出演情報（12/6更新）</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/1(火) 19:15</time><span class="cat c-magazine">雑誌・記事</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://starglow.tokyo/news/media/1635/" target="_blank" rel="noopener">12/4(金)発売「音楽と人」1月号</a></li></ul></section>
+<section id="videos"><h2>新着動画（7日分）</h2><ul class="list"><li data-artists="STARGLOW"><div class="meta"><time>12/6(日) 18:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#d29922">STARGLOW</span><span class="new">NEW</span></div><a href="https://www.youtube.com/watch?v=vUsB55Xsz70" target="_blank" rel="noopener">STARGLOW ‘Aurora’ TBS系「CDTVライブ！ライブ！」 #CDTVライブライブ  #CDTV #STARGLOW #SG_Aurora</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>12/6(日) 12:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span><span class="new">NEW</span></div><a href="https://www.youtube.com/watch?v=Qkfdl-udUxA" target="_blank" rel="noopener">BE:FIRST / Dance on Christmas -Music Video-</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>12/5(土) 23:30</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span><span class="new">NEW</span></div><a href="https://www.youtube.com/watch?v=h2iX3etsPMY" target="_blank" rel="noopener">BE:FIRST 海外ドキュメンタリー &quot;J-POP DREAM&quot;  Teaser2</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/5(土) 20:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#d29922">STARGLOW</span><span class="new">NEW</span></div><a href="https://www.youtube.com/watch?v=VPiwDZD9AYQ" target="_blank" rel="noopener">HIROSHIMA CONTI-NeW FeS 2026 THANK YOU✨ #continewfes #コンフェス #STARGLOW</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/5(土) 19:06</time><span class="cat c-video">動画</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.youtube.com/watch?v=5MhYAPf7Eo0" target="_blank" rel="noopener">#MAZZEL_Touch w/ #武藤潤 さん #原因は自分にある。 ありがとうございました💍#EIKI #MAZZEL</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/4(金) 18:34</time><span class="cat c-video">動画</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://www.youtube.com/watch?v=IaTt_a4sSDo" target="_blank" rel="noopener">BMSG FES’26 Vlog [STALOG #34] #STALOG #STARGLOW</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/4(金) 18:30</time><span class="cat c-video">動画</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://www.youtube.com/watch?v=fNCfM3wROW0" target="_blank" rel="noopener">BMSG FES’26  Vlog [STALOG#34]</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/4(金) 12:42</time><span class="cat c-video">動画</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.youtube.com/watch?v=KH8uRJ2Sg3Y" target="_blank" rel="noopener">#MAZZEL_Touch w/ #SOJUNGHWAN さん #TREASURE 中学生からの夢が叶いました！ありがとうございました💎#RYUKI #HAYATO #MAZZEL</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/3(木) 14:25</time><span class="cat c-video">動画</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.youtube.com/watch?v=08KxWL43Kl8" target="_blank" rel="noopener">Ep.77 | 【ピンチ】8人で揃えろ！激ムズポーズ一致ゲーム【なんか起きそう】[MAZZEL ROOM #まぜべや 🛋️]</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/2(水) 18:36</time><span class="cat c-video">動画</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.youtube.com/watch?v=gqaa7AdF764" target="_blank" rel="noopener">#MAZZEL_Touch w/ #SEITA さん #HYUI さん #NEXZ ありがとうございました✨#NAOYA #MAZZEL</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/2(水) 18:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://www.youtube.com/watch?v=lgTqOjN2fw8" target="_blank" rel="noopener">一年越しの勝負だ！Slidin対決💪#MOMOKA #HANA #KANON #STARGLOW</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/2(水) 15:18</time><span class="cat c-video">動画</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.youtube.com/watch?v=j12U22FAHcE" target="_blank" rel="noopener">[ Official Fan Club &quot;MUZEUM&quot;🏛️ ] #MUZEUM オリジナル動画コンテンツ [ MZ BASE - 023 ] 公開中☑️</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>12/1(火) 20:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.youtube.com/watch?v=iiA8qjRihzU" target="_blank" rel="noopener">BE:FIRST / 5th Anniversary DOME TOUR 2027 OFFICIAL MERCHANDISE！ [You&#x27;re My &quot;BESTY&quot; #76]</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>12/1(火) 20:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://www.youtube.com/watch?v=ktJvI5Qukjk" target="_blank" rel="noopener">STARGLOW / Aurora [TBS系「CDTVライブ！ライブ！」]</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>12/1(火) 19:29</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.youtube.com/watch?v=mJ6j7sxsuyE" target="_blank" rel="noopener">Let’s dance with #ILLIT 🎄 #YUNAH #MINJU #BF_DanceonChristmas #BEFIRST</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>12/1(火) 15:38</time><span class="cat c-video">動画</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.youtube.com/watch?v=a9VrIrduJX0" target="_blank" rel="noopener">Ep.76 | 【誰？】鋭い質問で正体を暴け！私は誰ですかゲーム！[MAZZEL ROOM #まぜべや 🛋️]</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>11/30(月) 21:19</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.youtube.com/watch?v=3VUEX7dyro0" target="_blank" rel="noopener">Dance on Christmas🎄 #BF_DanceonChristmas #BEFIRST</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>11/30(月) 21:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.youtube.com/watch?v=76DPG3fOg90" target="_blank" rel="noopener">BE:FIRST / Dance on Christmas -Teaser-</a></li>
+<li data-artists="MAZZEL"><div class="meta"><time>11/30(月) 19:08</time><span class="cat c-video">動画</span><span class="who" style="--c:#8957e5">MAZZEL</span></div><a href="https://www.youtube.com/watch?v=FRSmyamDiX4" target="_blank" rel="noopener">#MAZZEL_Touch w/ #YURA さん #KO1KEYZ ありがとうございました🌟#EIKI #MAZZEL</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>11/30(月) 00:28</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.youtube.com/watch?v=XiJIOtH0_vE" target="_blank" rel="noopener">BE:FIRST &#x27;Dance on Christmas&#x27; OUT NOW 🎄 #BF_DanceonChristmas #BEFIRST</a></li>
+<li data-artists="BE:FIRST"><div class="meta"><time>11/30(月) 00:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#1f6feb">BE:FIRST</span></div><a href="https://www.youtube.com/watch?v=_Rz0ShPAyhE" target="_blank" rel="noopener">BE:FIRST / Dance on Christmas -Lyric Video-</a></li>
+<li data-artists="STARGLOW"><div class="meta"><time>11/29(日) 20:00</time><span class="cat c-video">動画</span><span class="who" style="--c:#d29922">STARGLOW</span></div><a href="https://www.youtube.com/watch?v=ynf3IoxTYHE" target="_blank" rel="noopener">DriesとかYohjiが似合う大人になりたい#ootd #fashion #yohjiyamamoto #ruisoutfit #RUI #STARGLOW</a></li></ul></section>
+<footer>
+<p>予定をスマホのカレンダーに入れる（URLをコピーして「購読カレンダー」に追加）: <a href="calendar/all.ics">全員</a> <a href="calendar/be-first.ics">BE:FIRST</a> <a href="calendar/starglow.ics">STARGLOW</a> <a href="calendar/mazzel.ics">MAZZEL</a> <a href="calendar/hana.ics">HANA</a></p>
+<p>情報は各公式サイト・BMSG公式カレンダー・公式YouTubeから自動で集めています。タイトルとリンクのみ掲載し、内容は必ずリンク先の公式情報で確認してください。非公式のファンツールです。</p>
+</footer>
+</main>
+<script>
+document.querySelectorAll('.f').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.f').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;
+  document.querySelectorAll('.list li[data-artists]').forEach(li=>{
+    li.classList.toggle('hide', !!f && !li.dataset.artists.split('|').includes(f));
+  });
+  document.querySelectorAll('.list').forEach(ul=>{
+    const rows=ul.querySelectorAll('li[data-artists]');
+    if(!rows.length) return;
+    let e=ul.querySelector('.none');
+    if(!e){e=document.createElement('li');e.className='empty none';e.textContent='該当なし';ul.appendChild(e);}
+    e.classList.toggle('hide',[...rows].some(li=>!li.classList.contains('hide')));
+  });
+});
+</script></body></html>
