@@ -2028,6 +2028,23 @@
    "title": "#MAZZEL_Touch w/ #XINLONG さん #ALPHADRIVEONE #ALD1 ありがとうございました✨ #HAYATO #MAZZEL",
    "url": "https://www.youtube.com/watch?v=oEkpcaScNBI"
   },
+  "mazzel_youtube:oSQZnj-IiQs": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "video",
+   "end": null,
+   "excerpt": "",
+   "first_seen": "2026-12-06T20:40+09:00",
+   "id": "mazzel_youtube:oSQZnj-IiQs",
+   "kind": "video",
+   "published": "2026-12-06T20:26+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "title": "僕をあげるよ #Touch #MAZZEL_Touch #EIKI #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=oSQZnj-IiQs"
+  },
   "starglow_news:1524": {
    "all_day": false,
    "artists": [
@@ -2624,52 +2641,52 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-06T19:53+09:00",
+ "last_run": "2026-12-06T20:40+09:00",
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-06T19:53+09:00",
+   "at": "2026-12-06T20:40+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-06T19:53+09:00",
+   "at": "2026-12-06T20:40+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-06T19:53+09:00",
+   "at": "2026-12-06T20:40+09:00",
    "fetched": 101,
    "kept": 70,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-06T19:53+09:00",
+   "at": "2026-12-06T20:40+09:00",
    "fetched": 10,
    "kept": 1,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-06T19:53+09:00",
+   "at": "2026-12-06T20:40+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-06T19:53+09:00",
+   "at": "2026-12-06T20:40+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-06T19:53+09:00",
+   "at": "2026-12-06T20:40+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-06T19:53+09:00",
+   "at": "2026-12-06T20:40+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true

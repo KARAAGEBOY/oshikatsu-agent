@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:53+09:00",
+ "generated_at": "2026-12-06T20:40+09:00",
  "items": [
   {
    "id": "bmsg_calendar:1dcc47e0-0603-4c5d-b084-ed7a40cb73e3",
@@ -771,6 +771,22 @@
    "all_day": false,
    "category": "live",
    "first_seen": "2026-12-05T19:51+09:00"
+  },
+  {
+   "id": "mazzel_youtube:oSQZnj-IiQs",
+   "kind": "video",
+   "title": "僕をあげるよ #Touch #MAZZEL_Touch #EIKI #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=oSQZnj-IiQs",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-06T20:26+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-06T20:40+09:00"
   },
   {
    "id": "starglow_youtube:vUsB55Xsz70",
@@ -1797,20 +1813,20 @@
    "first_seen": "2026-11-26T18:59+09:00"
   },
   {
-   "id": "mazzel_youtube:oEkpcaScNBI",
-   "kind": "video",
-   "title": "#MAZZEL_Touch w/ #XINLONG さん #ALPHADRIVEONE #ALD1 ありがとうございました✨ #HAYATO #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=oEkpcaScNBI",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-11-26T17:36+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
-   "first_seen": "2026-11-26T17:36+09:00"
+   "end": null,
+   "first_seen": "2026-11-26T17:36+09:00",
+   "id": "mazzel_youtube:oEkpcaScNBI",
+   "kind": "video",
+   "published": "2026-11-26T17:36+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "title": "#MAZZEL_Touch w/ #XINLONG さん #ALPHADRIVEONE #ALD1 ありがとうございました✨ #HAYATO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=oEkpcaScNBI"
   },
   {
    "id": "starglow_news:1620",
