@@ -208,7 +208,7 @@ footer{{font-size:12px;color:var(--sub);margin:20px 0}}footer a{{color:var(--sub
 .jump{{display:flex;gap:10px;font-size:12px;overflow-x:auto;white-space:nowrap;padding-bottom:2px}}.jump a{{color:var(--sub)}}
 h2 .n{{font-weight:400;color:var(--sub);font-size:13px}}
 .stale{{background:#fff8c5;color:#7d4e00;border-radius:8px;padding:8px 12px;font-size:13px}}
-.cals{{list-style:none;padding:0;margin:6px 0}}.cal{{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:4px 0}}.cal b{{min-width:84px}}
+.cals{{list-style:none;padding:0;margin:6px 0}}.cal{{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:4px 0}}.cal b{{flex-basis:100%;font-size:14px}}
 .btn{{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;padding:2px 8px;font-size:12px;cursor:pointer;text-decoration:none}}
 </style></head><body data-base="{html.escape(site.get("url") or "")}"><main>
 <header><h1>{html.escape(site["title"])}</h1><p>{html.escape(site.get("description", ""))}<br>最終更新 <time id="upd" datetime="{now.isoformat(timespec="minutes")}">{_fmt(now.isoformat())}</time></p></header>
