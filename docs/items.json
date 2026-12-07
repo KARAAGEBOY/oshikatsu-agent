@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:39+09:00",
+ "generated_at": "2026-12-07T22:30+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -599,6 +599,24 @@
    "ticket_close": null
   },
   {
+   "id": "bmsg_calendar:6ab0b774-7204-456e-b666-8b1a0ab6a35f",
+   "kind": "event",
+   "title": "ドォーモ×ラジオ（KBCラジオ）",
+   "url": "https://calendar-bmsg.tokyo/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-19T00:00+09:00",
+   "end": "2026-12-13T01:00+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-07T22:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:5eaa45ca-e8b7-49d5-aa58-a7bc192491f3",
    "kind": "event",
    "title": "BRIGHT MORNING（FM802）",
@@ -779,6 +797,24 @@
    "ticket_close": null
   },
   {
+   "id": "bmsg_calendar:5b315ec9-c524-46ab-81eb-ddefb1473666",
+   "kind": "event",
+   "title": "FM FUKUOKA スペシャルウィーク特別番組 STARGLOWプレミアムトーク（FM FUKUOKA）",
+   "url": "https://fmfukuoka.co.jp/lp/specialweek202612/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-13T19:30+09:00",
+   "end": "2026-12-13T19:55+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-07T22:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "millionbillion:2026-12-12",
    "kind": "event",
    "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
@@ -815,20 +851,20 @@
    "ticket_close": null
   },
   {
-   "id": "bmsg_calendar:cb645a94-559c-4b5f-94e8-76e57a2546db",
+   "id": "bmsg_calendar:f58806c9-e7ed-4123-b7e4-33274bd5cef6",
    "kind": "event",
-   "title": "SKY-HI Birthday Bash 2026 -X- “SKY-HI X FRIENDS” OPEN 17:30 / START 18:30",
-   "url": "https://calendar-bmsg.tokyo/",
+   "title": "音道楽√（ytv）",
+   "url": "https://www.ytv.co.jp/otodoraku_root/",
    "source": "bmsg_calendar",
    "artists": [
     "STARGLOW"
    ],
    "published": null,
-   "start": "2026-12-12T00:00+09:00",
+   "start": "2026-12-12T00:35+09:00",
    "end": null,
-   "all_day": true,
-   "category": "live",
-   "first_seen": "2026-12-05T19:51+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-07T22:30+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -851,6 +887,24 @@
    "ticket_close": null
   },
   {
+   "id": "bmsg_calendar:cb645a94-559c-4b5f-94e8-76e57a2546db",
+   "kind": "event",
+   "title": "SKY-HI Birthday Bash 2026 -X- “SKY-HI X FRIENDS” OPEN 17:30 / START 18:30",
+   "url": "https://calendar-bmsg.tokyo/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-12T00:00+09:00",
+   "end": null,
+   "all_day": true,
+   "category": "live",
+   "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:55a516af-c3e9-4143-9a73-a8476310337d",
    "kind": "event",
    "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（愛知） OPEN 17:00 / START 18:00",
@@ -865,6 +919,24 @@
    "all_day": false,
    "category": "live",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "bmsg_calendar:304165b7-9a56-4da3-8eb1-b1981020b02a",
+   "kind": "event",
+   "title": "BRIGHT MORNING（FM802）",
+   "url": "https://funky802.com/site/blog/1506",
+   "source": "bmsg_calendar",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-11T06:00+09:00",
+   "end": "2026-12-11T12:50+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-07T22:30+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -901,6 +973,24 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "bmsg_calendar:fc1c9f91-9d9a-4ba9-b00b-ffe7a0fd2bdd",
+   "kind": "event",
+   "title": "トンボ鉛筆 presents レコメン！受験生応援スペシャル（文化放送）",
+   "url": "https://joqr.co.jp/juken/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-10T22:00+09:00",
+   "end": null,
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-07T22:30+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -977,6 +1067,42 @@
    "ticket_close": null
   },
   {
+   "id": "starglow_news:1655#air",
+   "kind": "event",
+   "title": "TBS「THE TIME,」KANON 出演",
+   "url": "https://starglow.tokyo/news/media/1655/",
+   "source": "starglow_news",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-08T05:20+09:00",
+   "end": null,
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-12-06T22:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_news:1655",
+   "kind": "news",
+   "title": "12/8(火)TBS「THE TIME,」KANON 出演",
+   "url": "https://starglow.tokyo/news/media/1655/",
+   "source": "starglow_news",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-07T20:41+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-12-07T22:29+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:5545dbb3-20e8-4e66-b190-169ddaee2dca",
    "kind": "event",
    "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（福岡）② OPEN 18:00 / START 19:00",
@@ -995,6 +1121,42 @@
    "ticket_close": null
   },
   {
+   "id": "mazzel_youtube:VOsU7Ze8lLM",
+   "kind": "video",
+   "title": "冬がやってきたね⛄️ #NAOYA #HAYATO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=VOsU7Ze8lLM",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-07T18:05+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-07T22:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "bmsg_calendar:26b695bf-e70c-4177-983d-a6cdea5dbac8",
+   "kind": "event",
+   "title": "江本一真のゴッジ（広島FM）",
+   "url": "https://hfm.jp/program/godj/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-07T16:00+09:00",
+   "end": "2026-12-07T17:50+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-07T16:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:18df00a2-3862-474a-b3eb-a7870208a934",
    "kind": "event",
    "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（福岡）① OPEN 14:00 / START 15:00",
@@ -1009,6 +1171,25 @@
    "all_day": false,
    "category": "live",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "bmsg_calendar:0ef35b44-1de8-4ac0-97ad-192a95279ca5",
+   "kind": "event",
+   "title": "'YOLO -You Only Live Once-'  Digital Release",
+   "url": "https://bmsg.tokyo/release/teamc-yolo/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "BE:FIRST",
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-07T00:00+09:00",
+   "end": null,
+   "all_day": true,
+   "category": "live",
+   "first_seen": "2026-12-07T00:00+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -2438,22 +2619,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:mU57hBKqJSo",
-   "kind": "video",
-   "title": "#MAZZEL_Touch w/ #JO さん #andTEAM ありがとうございました🕺#RAN #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=mU57hBKqJSo",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-11-27T17:09+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-27T17:09+09:00",
+   "id": "mazzel_youtube:mU57hBKqJSo",
+   "kind": "video",
+   "published": "2026-11-27T17:09+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#MAZZEL_Touch w/ #JO さん #andTEAM ありがとうございました🕺#RAN #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=mU57hBKqJSo"
   },
   {
    "id": "starglow_news:1624",
@@ -3444,22 +3625,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_news:1524",
-   "kind": "news",
-   "title": "11/16(月)先行配信 1st Album『Aurora』デジタルキャンペーン決定",
-   "url": "https://starglow.tokyo/news/music/1524/",
-   "source": "starglow_news",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-11-16T00:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "goods",
+   "end": null,
    "first_seen": "2026-11-16T00:00+09:00",
+   "id": "starglow_news:1524",
+   "kind": "news",
+   "published": "2026-11-16T00:00+09:00",
+   "source": "starglow_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "11/16(月)先行配信 1st Album『Aurora』デジタルキャンペーン決定",
+   "url": "https://starglow.tokyo/news/music/1524/"
   },
   {
    "id": "befirst_youtube:jv8PhuN2voo",
