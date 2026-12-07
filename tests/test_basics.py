@@ -162,5 +162,21 @@ class Monthly(unittest.TestCase):
         self.assertEqual(list(db["items"]), ["cal:x"])
 
 
+class Manual(unittest.TestCase):
+    def test_events_and_check(self):
+        from oshikatsu import sources
+        src = {"id": "m", "type": "manual", "events": [
+            {"date": "2026-11-30", "time": "19:00", "title": "番組（TBS）", "artist": "BE:FIRST", "category": "tv"},
+            {"date": "2027-03-20", "end_date": "2027-03-22", "title": "公演", "category": "live"}]}
+        a, b = sources.manual(src, {})
+        self.assertEqual((a.start, a.all_day, a.artists), ("2026-11-30T19:00+09:00", False, ["BE:FIRST"]))
+        self.assertEqual((b.start, b.end, b.all_day), ("2027-03-20T00:00+09:00", "2027-03-22T23:59+09:00", True))
+        c = good_cfg()
+        c["sources"].append({"id": "m", "type": "manual", "events": [{"title": "日付なし"}, {"date": "2026-11-30", "title": "t", "artist": "X"}]})
+        errs = "\n".join(config.validate(c))
+        self.assertIn("1 件目", errs)
+        self.assertIn("「X」", errs)
+
+
 if __name__ == "__main__":
     unittest.main()

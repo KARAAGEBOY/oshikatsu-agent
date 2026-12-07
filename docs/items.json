@@ -1,6 +1,24 @@
 {
- "generated_at": "2026-12-07T12:29+09:00",
+ "generated_at": "2026-12-07T12:36+09:00",
  "items": [
+  {
+   "id": "manual:2027-03-20:f3acab50",
+   "kind": "event",
+   "title": "D.U.N.K. Showcase 2027（有明アリーナ・3日間）",
+   "url": "https://dunk.dance/",
+   "source": "manual",
+   "artists": [
+    "BMSG"
+   ],
+   "published": null,
+   "start": "2027-03-20T00:00+09:00",
+   "end": "2027-03-22T23:59+09:00",
+   "all_day": true,
+   "category": "live",
+   "first_seen": "2026-12-06T12:36+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
   {
    "id": "bmsg_calendar:1dcc47e0-0603-4c5d-b084-ed7a40cb73e3",
    "kind": "event",
@@ -1002,7 +1020,8 @@
    "source": "bmsg_news",
    "artists": [
     "BE:FIRST",
-    "STARGLOW"
+    "STARGLOW",
+    "BMSG"
    ],
    "published": "2026-12-06T20:11+09:00",
    "start": null,
@@ -1028,6 +1047,24 @@
    "all_day": false,
    "category": "video",
    "first_seen": "2026-12-06T18:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "dunk_site:483f3be7bb",
+   "kind": "news",
+   "title": "D.U.N.K. 公式サイト更新：D.U.N.K. Showcase in Ariake Arena 2027 | 2027.3.20-22",
+   "url": "https://dunk.dance/",
+   "source": "dunk_site",
+   "artists": [
+    "BMSG"
+   ],
+   "published": "2026-12-06T12:36+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "live",
+   "first_seen": "2026-12-06T12:36+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -2023,6 +2060,24 @@
    "ticket_close": null
   },
   {
+   "id": "manual:2026-11-30:91eb5ef2",
+   "kind": "event",
+   "title": "CDTVライブ！ライブ！（TBS）",
+   "url": "https://www.tbs.co.jp/cdtv_livelive/",
+   "source": "manual",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": null,
+   "start": "2026-11-30T19:00+09:00",
+   "end": null,
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-11-30T19:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "befirst_youtube:XiJIOtH0_vE",
    "kind": "video",
    "title": "BE:FIRST 'Dance on Christmas' OUT NOW 🎄 #BF_DanceonChristmas #BEFIRST",
@@ -2073,6 +2128,24 @@
    "all_day": false,
    "category": "video",
    "first_seen": "2026-11-29T20:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "bmsg_news:https://bmsg.tokyo/?p=6400",
+   "kind": "news",
+   "title": "ShowMinorSavage OFFICIAL MERCHANDISE 数量限定販売のお知らせ",
+   "url": "https://bmsg.tokyo/goods/2611-sms-merchandise/",
+   "source": "bmsg_news",
+   "artists": [
+    "BMSG"
+   ],
+   "published": "2026-11-29T19:29+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "goods",
+   "first_seen": "2026-12-07T12:36+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -2199,6 +2272,24 @@
    "all_day": false,
    "category": "tv",
    "first_seen": "2026-11-28T16:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "manual:2026-11-28:20b5d8a5",
+   "kind": "event",
+   "title": "D.U.N.K. in the City（日本テレビ）",
+   "url": "https://dunk.dance/",
+   "source": "manual",
+   "artists": [
+    "BMSG"
+   ],
+   "published": null,
+   "start": "2026-11-28T14:30+09:00",
+   "end": null,
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-11-28T14:30+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3451,7 +3542,8 @@
    "artists": [
     "BE:FIRST",
     "STARGLOW",
-    "MAZZEL"
+    "MAZZEL",
+    "BMSG"
    ],
    "published": "2026-11-10T20:59+09:00",
    "start": null,
@@ -3796,7 +3888,8 @@
     "BE:FIRST",
     "STARGLOW",
     "MAZZEL",
-    "HANA"
+    "HANA",
+    "BMSG"
    ],
    "published": "2026-10-20T18:00+09:00",
    "start": null,

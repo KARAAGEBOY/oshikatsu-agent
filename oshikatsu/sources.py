@@ -4,13 +4,14 @@
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import xml.etree.ElementTree as ET
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from urllib.parse import urlparse
 
-from .core import (CALENDAR_CATEGORY_MAP, Item, classify, fetch, now_jst,
+from .core import (CALENDAR_CATEGORY_MAP, JST, Item, classify, fetch, now_jst,
                    strip_html, to_jst_iso)
 
 
@@ -197,4 +198,46 @@ def weekly(src: dict, cfg: dict) -> list[Item]:
     return items
 
 
-ADAPTERS = {"rss": rss, "tour_sites": tour_sites, "wp_rest": wp_rest, "youtube": youtube, "bmsg_calendar": bmsg_calendar, "weekly": weekly}
+
+# ---------- 日付を決めて自分で書く予定（取り逃した回・公式サイトに載らない発表など） ----------
+def manual(src: dict, cfg: dict) -> list[Item]:
+    items = []
+    for ev in src.get("events") or []:
+        day = date.fromisoformat(str(ev["date"]))
+        t = ev.get("time")
+        if t is None:
+            start, all_day = f"{day.isoformat()}T00:00+09:00", True
+        else:
+            hh, mm = divmod(t, 60) if isinstance(t, int) else map(int, str(t).split(":"))
+            start, all_day = (datetime(day.year, day.month, day.day, tzinfo=JST) + timedelta(hours=hh, minutes=mm)
+                              ).isoformat(timespec="minutes"), False
+        end = None
+        if ev.get("end_date"):
+            end = f"{date.fromisoformat(str(ev['end_date'])).isoformat()}T23:59+09:00"
+        key = hashlib.sha1(f"{ev['date']}{ev['title']}".encode()).hexdigest()[:8]
+        items.append(Item(
+            id=f"{src['id']}:{day.isoformat()}:{key}", kind="event", title=ev["title"],
+            url=ev.get("url") or src.get("url") or "", source=src["id"],
+            artists=[ev["artist"]] if ev.get("artist") else [],
+            start=start, end=end, all_day=all_day,
+            category=ev.get("category") or classify(ev["title"]), excerpt=ev.get("note", ""),
+        ))
+    return items
+
+
+# ---------- RSS の無いページ（中身が変わったら「更新」として出す） ----------
+def page_watch(src: dict, cfg: dict) -> list[Item]:
+    html = fetch(src["url"])
+    m = re.search(r"<title[^>]*>(.*?)</title>", html, re.S | re.I)
+    page_title = strip_html(m.group(1), 120) if m else ""
+    html = re.sub(r"<(script|style|noscript).*?</>", " ", html, flags=re.S | re.I)
+    text = strip_html(html, 20000)
+    key = hashlib.sha1(text.encode()).hexdigest()[:10]
+    return [Item(
+        id=f"{src['id']}:{key}", kind="news", title="：".join(x for x in (src.get("title"), page_title) if x) or f"{src['url']} が更新されました",
+        url=src["url"], source=src["id"], published=None,
+        category=src.get("category") or classify(text[:300]), excerpt=text[:BODY_LIMIT],
+    )]
+
+ADAPTERS = {"rss": rss, "tour_sites": tour_sites, "wp_rest": wp_rest, "youtube": youtube, "bmsg_calendar": bmsg_calendar, "weekly": weekly,
+            "manual": manual, "page_watch": page_watch}

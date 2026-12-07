@@ -28,11 +28,11 @@ def tag_artists(item: Item, src: dict, artists: list[dict]) -> list[str]:
     followed = {a["name"] for a in artists}
     if src.get("artist"):
         names = [src["artist"]]
-    elif item.artists:  # カレンダーは出演者が付いている
-        names = item.artists
+    elif item.artists:  # カレンダーは出演者が付いている（D.U.N.K. など全体の枠は題名でも見る）
+        names = item.artists + match_artists(item.title, artists)
     else:
         names = match_artists(f"{item.title} {item.excerpt}", artists)
-    return [n for n in names if n in followed]
+    return list(dict.fromkeys(n for n in names if n in followed))
 
 
 def merge(db: dict, new_items: list[Item], first_run: bool = False) -> list[str]:
@@ -57,6 +57,8 @@ def merge(db: dict, new_items: list[Item], first_run: bool = False) -> list[str]
             d["first_seen"] = ((d.get("published") or (now_jst() - timedelta(days=1)).isoformat(timespec="minutes"))
                                if first_run else now)
             added.append(it.id)
+        if d["kind"] == "news" and not d.get("published"):  # 更新日の分からないページは、見つけた日時
+            d["published"] = d["first_seen"]
         db["items"][it.id] = d
     return added
 
