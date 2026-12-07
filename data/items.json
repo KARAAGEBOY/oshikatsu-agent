@@ -180,6 +180,186 @@
    "title": "2026/12/05(土) NHK総合「Venue101 Presents BE:FIRST まだ見ぬ世界へ」放送決定",
    "url": "https://befirst.tokyo/media/tv/261205-venue101/"
   },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/31/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-06-24T14:59+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/31/",
+   "kind": "news",
+   "published": "2026-06-24T14:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-07-05T23:59+09:00",
+   "ticket_open": "2026-06-24T15:00+09:00",
+   "title": "ローソンチケット(Lencore・プレリクエスト)先行のご案内",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/31/"
+  },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/41/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-10-24T11:59+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/41/",
+   "kind": "news",
+   "published": "2026-10-24T11:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": "2026-10-27T18:00+09:00",
+   "title": "京セラドーム大阪の追加公演が決定！チケット先行のご案内",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/41/"
+  },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/43/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-10-27T14:59+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/43/",
+   "kind": "news",
+   "published": "2026-10-27T14:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "【重要】チケット購入に関する注意喚起",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/43/"
+  },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/45/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-10-27T17:59+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/45/",
+   "kind": "news",
+   "published": "2026-10-27T17:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-11-02T23:59+09:00",
+   "ticket_open": "2026-10-27T18:00+09:00",
+   "title": "BESTY会員／B-Town〈Architect〉会員先行（※追加公演対象）受付スタート",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/45/"
+  },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/49/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-11-02T13:29+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/49/",
+   "kind": "news",
+   "published": "2026-11-02T13:29+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-11-03T23:59+09:00",
+   "ticket_open": "2026-10-27T18:00+09:00",
+   "title": "【受付期間延長のお知らせ】BESTY会員／B-Town〈Architect〉会員先行（※追加公演対象）",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/49/"
+  },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/54/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-11-07T17:59+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/54/",
+   "kind": "news",
+   "published": "2026-11-07T17:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-11-12T23:59+09:00",
+   "ticket_open": "2026-11-07T18:00+09:00",
+   "title": "B-Town〈Resident〉会員先行（※追加公演対象）受付スタート",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/54/"
+  },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/59/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-11-18T18:00+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/59/",
+   "kind": "news",
+   "published": "2026-11-18T18:00+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-11-24T23:59+09:00",
+   "ticket_open": "2026-11-18T18:00+09:00",
+   "title": "CD封入先行 受付スタート",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/59/"
+  },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-11-25T11:59+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/",
+   "kind": "news",
+   "published": "2026-11-25T11:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-12-10T23:59+09:00",
+   "ticket_open": "2026-12-03T18:00+09:00",
+   "title": "SS席アップグレード抽選受付のご案内",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/63/"
+  },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/71/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-11-25T17:59+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/71/",
+   "kind": "news",
+   "published": "2026-11-25T17:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-11-30T23:59+09:00",
+   "ticket_open": "2026-11-25T18:00+09:00",
+   "title": "BESTY会員／B-Town〈Architect / Resident〉会員 2次先行（※全公演対象）受付スタート",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/71/"
+  },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/75/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "goods",
+   "end": null,
+   "first_seen": "2026-12-01T20:29+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/75/",
+   "kind": "news",
+   "published": "2026-12-01T20:29+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "OFFICIAL MERCHANDISE LINEUPと事前販売のお知らせ",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/75/"
+  },
   "befirst_youtube:3VUEX7dyro0": {
    "all_day": false,
    "artists": [
@@ -2386,6 +2566,186 @@
    "title": "日本テレビ「DayDay.」",
    "url": "https://mazzel.tokyo/media/5799/"
   },
+  "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/104/": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-11-20T20:30+09:00",
+   "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/104/",
+   "kind": "news",
+   "published": "2026-11-20T20:30+09:00",
+   "source": "mazzel_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "『「MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-」OFFICIAL MERCHANDISE』兵庫・埼玉・栃木公演・開演後の会場販売のお知らせ",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/news/104/"
+  },
+  "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/107/": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-11-30T20:00+09:00",
+   "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/107/",
+   "kind": "news",
+   "published": "2026-11-30T20:00+09:00",
+   "source": "mazzel_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "『「MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-」OFFICIAL MERCHANDISE』12月後半・会場販売のお知らせ",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/news/107/"
+  },
+  "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/111/": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-12-05T20:05+09:00",
+   "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/111/",
+   "kind": "news",
+   "published": "2026-12-05T20:05+09:00",
+   "source": "mazzel_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "『「MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-」OFFICIAL MERCHANDISE』愛知公演・開演後の会場販売のお知らせ",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/news/111/"
+  },
+  "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/73/": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-10-14T19:59+09:00",
+   "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/73/",
+   "kind": "news",
+   "published": "2026-10-14T19:59+09:00",
+   "source": "mazzel_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "『「MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-」OFFICIAL MERCHANDISE』10月-11月前半会場整理券・残り枠先着受付のお知らせ",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/news/73/"
+  },
+  "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/77/": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-10-21T17:00+09:00",
+   "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/77/",
+   "kind": "news",
+   "published": "2026-10-21T17:00+09:00",
+   "source": "mazzel_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- へご来場のみなさまへ",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/news/77/"
+  },
+  "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/83/": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-11-01T12:00+09:00",
+   "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/83/",
+   "kind": "news",
+   "published": "2026-11-01T12:00+09:00",
+   "source": "mazzel_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "『「MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-」OFFICIAL MERCHANDISE』会場販売・運営ルール変更についてのお知らせ",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/news/83/"
+  },
+  "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/85/": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-11-01T18:00+09:00",
+   "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/85/",
+   "kind": "news",
+   "published": "2026-11-01T18:00+09:00",
+   "source": "mazzel_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "『「MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-」OFFICIAL MERCHANDISE』神奈川公演・会場販売のお知らせ",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/news/85/"
+  },
+  "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/90/": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-11-07T12:24+09:00",
+   "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/90/",
+   "kind": "news",
+   "published": "2026-11-07T12:24+09:00",
+   "source": "mazzel_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "11月10日(火)パシフィコ横浜公演MAZZEL Official Fan Club “MUZEUM”会員追加先着販売のご案内",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/news/90/"
+  },
+  "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/95/": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-11-10T14:00+09:00",
+   "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/95/",
+   "kind": "news",
+   "published": "2026-11-10T14:00+09:00",
+   "source": "mazzel_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-」OFFICIAL MERCHANDISE 11月後半-12月前半・会場販売のお知らせ",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/news/95/"
+  },
+  "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/97/": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-11-18T17:30+09:00",
+   "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/97/",
+   "kind": "news",
+   "published": "2026-11-18T17:30+09:00",
+   "source": "mazzel_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "『「MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-」OFFICIAL MERCHANDISE』兵庫公演・会場販売のお知らせ",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/news/97/"
+  },
   "mazzel_youtube:08KxWL43Kl8": {
    "all_day": false,
    "artists": [
@@ -3483,92 +3843,104 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-07T11:34+09:00",
+ "last_run": "2026-12-07T12:28+09:00",
  "notified": {
   "morning:2026-12-06": "2026-12-06T22:11+09:00",
   "morning:2026-12-07": "2026-12-07T11:34+09:00"
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
+  "befirst_tour": {
+   "at": "2026-12-07T12:28+09:00",
+   "fetched": 40,
+   "kept": 40,
+   "ok": true
+  },
   "befirst_youtube": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 101,
    "kept": 70,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
+   "fetched": 10,
+   "kept": 10,
+   "ok": true
+  },
+  "mazzel_tour": {
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-07T11:34+09:00",
+   "at": "2026-12-07T12:28+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true

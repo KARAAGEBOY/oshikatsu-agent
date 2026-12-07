@@ -15,8 +15,62 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:befirst-tour-https---befirst-tokyo-tour-dometour2027-news-31--close@o
+ shikatsu-agent
+DTSTAMP:20261207T122901
+DTSTART;TZID=Asia/Tokyo:20260705T232900
+DTEND;TZID=Asia/Tokyo:20260705T235900
+SUMMARY:[BE:FIRST] 締切: ローソンチケット(Lencore・プレリ
+ クエスト)先行のご案内
+DESCRIPTION:チケット https://befirst.tokyo/tour/dometour2027/news/31/
+URL:https://befirst.tokyo/tour/dometour2027/news/31/
+END:VEVENT
+BEGIN:VEVENT
+UID:befirst-tour-https---befirst-tokyo-tour-dometour2027-news-45--close@o
+ shikatsu-agent
+DTSTAMP:20261207T122901
+DTSTART;TZID=Asia/Tokyo:20261102T232900
+DTEND;TZID=Asia/Tokyo:20261102T235900
+SUMMARY:[BE:FIRST] 締切: BESTY会員／B-Town〈Architect〉会員先
+ 行（※追加公演対象）受付スタート
+DESCRIPTION:チケット https://befirst.tokyo/tour/dometour2027/news/45/
+URL:https://befirst.tokyo/tour/dometour2027/news/45/
+END:VEVENT
+BEGIN:VEVENT
+UID:befirst-tour-https---befirst-tokyo-tour-dometour2027-news-49--close@o
+ shikatsu-agent
+DTSTAMP:20261207T122901
+DTSTART;TZID=Asia/Tokyo:20261103T232900
+DTEND;TZID=Asia/Tokyo:20261103T235900
+SUMMARY:[BE:FIRST] 締切: 【受付期間延長のお知らせ】BESTY
+ 会員／B-Town〈Architect〉会員先行（※追加公演対象）
+DESCRIPTION:チケット https://befirst.tokyo/tour/dometour2027/news/49/
+URL:https://befirst.tokyo/tour/dometour2027/news/49/
+END:VEVENT
+BEGIN:VEVENT
+UID:befirst-tour-https---befirst-tokyo-tour-dometour2027-news-54--close@o
+ shikatsu-agent
+DTSTAMP:20261207T122901
+DTSTART;TZID=Asia/Tokyo:20261112T232900
+DTEND;TZID=Asia/Tokyo:20261112T235900
+SUMMARY:[BE:FIRST] 締切: B-Town〈Resident〉会員先行（※追加
+ 公演対象）受付スタート
+DESCRIPTION:チケット https://befirst.tokyo/tour/dometour2027/news/54/
+URL:https://befirst.tokyo/tour/dometour2027/news/54/
+END:VEVENT
+BEGIN:VEVENT
+UID:befirst-tour-https---befirst-tokyo-tour-dometour2027-news-59--close@o
+ shikatsu-agent
+DTSTAMP:20261207T122901
+DTSTART;TZID=Asia/Tokyo:20261124T232900
+DTEND;TZID=Asia/Tokyo:20261124T235900
+SUMMARY:[BE:FIRST] 締切: CD封入先行 受付スタート
+DESCRIPTION:チケット https://befirst.tokyo/tour/dometour2027/news/59/
+URL:https://befirst.tokyo/tour/dometour2027/news/59/
+END:VEVENT
+BEGIN:VEVENT
 UID:millionbillion-2026-11-28@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261129T000000
 DTEND;TZID=Asia/Tokyo:20261129T010000
 SUMMARY:[BE:FIRST] MILLION BILLION（J-WAVE・毎週土曜 24:00〜）
@@ -24,8 +78,19 @@ DESCRIPTION:ラジオ https://www.j-wave.co.jp/original/millionbillion/
 URL:https://www.j-wave.co.jp/original/millionbillion/
 END:VEVENT
 BEGIN:VEVENT
+UID:befirst-tour-https---befirst-tokyo-tour-dometour2027-news-71--close@o
+ shikatsu-agent
+DTSTAMP:20261207T122901
+DTSTART;TZID=Asia/Tokyo:20261130T232900
+DTEND;TZID=Asia/Tokyo:20261130T235900
+SUMMARY:[BE:FIRST] 締切: BESTY会員／B-Town〈Architect / Resident〉
+ 会員 2次先行（※全公演対象）受付スタート
+DESCRIPTION:チケット https://befirst.tokyo/tour/dometour2027/news/71/
+URL:https://befirst.tokyo/tour/dometour2027/news/71/
+END:VEVENT
+BEGIN:VEVENT
 UID:bmsg-calendar-832288f0-d940-4b0b-9ace-eedd158d7d00@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261205T230000
 DTEND;TZID=Asia/Tokyo:20261205T233000
 SUMMARY:[BE:FIRST] Venue101 Presents BE:FIRST まだ見ぬ世界へ（NHK
@@ -36,7 +101,7 @@ URL:https://www.nhk.jp/g/ts/WX1N9WR8GY/blog/bl/p7x4Gzaqg7/bp/pP5x3MM8VW/
 END:VEVENT
 BEGIN:VEVENT
 UID:millionbillion-2026-12-05@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261206T000000
 DTEND;TZID=Asia/Tokyo:20261206T010000
 SUMMARY:[BE:FIRST] MILLION BILLION（J-WAVE・毎週土曜 24:00〜）
@@ -44,8 +109,19 @@ DESCRIPTION:ラジオ https://www.j-wave.co.jp/original/millionbillion/
 URL:https://www.j-wave.co.jp/original/millionbillion/
 END:VEVENT
 BEGIN:VEVENT
+UID:befirst-tour-https---befirst-tokyo-tour-dometour2027-news-63--close@o
+ shikatsu-agent
+DTSTAMP:20261207T122901
+DTSTART;TZID=Asia/Tokyo:20261210T232900
+DTEND;TZID=Asia/Tokyo:20261210T235900
+SUMMARY:[BE:FIRST] 締切: SS席アップグレード抽選受付のご
+ 案内
+DESCRIPTION:チケット https://befirst.tokyo/tour/dometour2027/news/63/
+URL:https://befirst.tokyo/tour/dometour2027/news/63/
+END:VEVENT
+BEGIN:VEVENT
 UID:millionbillion-2026-12-12@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261213T000000
 DTEND;TZID=Asia/Tokyo:20261213T010000
 SUMMARY:[BE:FIRST] MILLION BILLION（J-WAVE・毎週土曜 24:00〜）
@@ -54,7 +130,7 @@ URL:https://www.j-wave.co.jp/original/millionbillion/
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-bfb84f83-027b-4cfb-9a5c-0b749ceb17b3@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261216T110000
 DTEND;TZID=Asia/Tokyo:20261216T120000
 SUMMARY:[BE:FIRST] UPBEAT!（FM802）
@@ -63,7 +139,7 @@ URL:https://funky802.com/site/pickup_detail/8422
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-5eaa45ca-e8b7-49d5-aa58-a7bc192491f3@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261218T060000
 DTEND;TZID=Asia/Tokyo:20261218T070000
 SUMMARY:[BE:FIRST] BRIGHT MORNING（FM802）
@@ -72,7 +148,7 @@ URL:https://funky802.com/site/pickup_detail/8422
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-524bb538-8d70-4de0-8bc9-17b3a8ffd20a@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261219T070000
 DTEND;TZID=Asia/Tokyo:20261219T080000
 SUMMARY:[BE:FIRST] SATURDAY AMUSIC ISLANDS -MORNING EDITION-（FM802）
@@ -81,7 +157,7 @@ URL:https://funky802.com/site/pickup_detail/8422
 END:VEVENT
 BEGIN:VEVENT
 UID:millionbillion-2026-12-19@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261220T000000
 DTEND;TZID=Asia/Tokyo:20261220T010000
 SUMMARY:[BE:FIRST] MILLION BILLION（J-WAVE・毎週土曜 24:00〜）
@@ -90,7 +166,7 @@ URL:https://www.j-wave.co.jp/original/millionbillion/
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-8dd68075-b91a-4a64-ad23-b2f24ea89fb6@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261220T210000
 DTEND;TZID=Asia/Tokyo:20261220T220000
 SUMMARY:[BE:FIRST] 802 BINTANG GARDEN BE:FIRST 5th Anniversary Radio - 5 
@@ -100,7 +176,7 @@ URL:https://funky802.com/site/pickup_detail/8422
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-8fb947d1-bec5-4720-8041-c2e7ade05005@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261225T163000
 DTEND;TZID=Asia/Tokyo:20261225T231000
 SUMMARY:[BE:FIRST] ミュージックステーション SUPERLIVE 2026（
@@ -110,7 +186,7 @@ URL:https://tv-asahi.co.jp/music/
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-59167b5b-e08b-458e-ba7b-dcb5b3579243@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[BE:FIRST] UVERworld vs BE:FIRST
@@ -119,7 +195,7 @@ URL:https://www.uverworld.jp/news/detail/3231
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-16c45c20-8817-4bc6-97a4-89b0c8105556@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261230T173000
 DTEND;TZID=Asia/Tokyo:20261230T220000
 SUMMARY:[BE:FIRST・HANA・STARGLOW] 第68回 輝く！日本レコード
@@ -129,7 +205,7 @@ URL:https://tbs.co.jp/recordaward/
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-ee088eb6-a1cc-460e-9182-c17b716dbcca@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20261231T192000
 DTEND;TZID=Asia/Tokyo:20261231T234500
 SUMMARY:[BE:FIRST・HANA] 第77回NHK紅白歌合戦（NHK）
@@ -138,7 +214,7 @@ URL:https://nhk.or.jp/kouhaku/
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-faefb50a-3340-47fc-8e28-7833da86f4d3@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20270111T170000
 DTEND;TZID=Asia/Tokyo:20270111T180000
 SUMMARY:[BE:FIRST] BE:FIRST 5th Anniversary DOME TOUR 2027 -（東京）
@@ -148,7 +224,7 @@ URL:https://befirst.tokyo/tour/dometour2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-4580bacb-7d35-4412-a38f-380f15b6f5c7@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20270112T170000
 DTEND;TZID=Asia/Tokyo:20270112T180000
 SUMMARY:[BE:FIRST] BE:FIRST 5th Anniversary DOME TOUR 2027 -（東京）
@@ -158,7 +234,7 @@ URL:https://befirst.tokyo/tour/dometour2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-8ce134c6-f2da-4bac-ab3a-647b6f676a70@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20270116T170000
 DTEND;TZID=Asia/Tokyo:20270116T180000
 SUMMARY:[BE:FIRST] BE:FIRST 5th Anniversary DOME TOUR 2027 -（大阪）
@@ -168,7 +244,7 @@ URL:https://befirst.tokyo/tour/dometour2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:bmsg-calendar-352f89bb-6bfb-4e4e-8ec4-cfb87fed7d65@oshikatsu-agent
-DTSTAMP:20261207T113442
+DTSTAMP:20261207T122901
 DTSTART;TZID=Asia/Tokyo:20270117T170000
 DTEND;TZID=Asia/Tokyo:20270117T180000
 SUMMARY:[BE:FIRST] BE:FIRST 5th Anniversary DOME TOUR 2027 -（大阪）
