@@ -71,6 +71,9 @@ def main() -> int:
         # 初回、または情報源を足した直後は、過去の分が全部「新着」にならないようにする
         is_new_source = src["id"] not in db.get("source_status", {})
         quiet = first_run or is_new_source
+        if src["type"] == "manual":  # 自分で書く予定は、config.yaml から消した・直した分を残さない
+            ids = {it.id for it in kept}
+            db["items"] = {k: d for k, d in db["items"].items() if d["source"] != src["id"] or k in ids}
         added = store.merge(db, kept, quiet)
         total_new += len(added)
         if not quiet:

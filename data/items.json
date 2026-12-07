@@ -1975,6 +1975,60 @@
    "title": "D.U.N.K. 公式サイト更新：D.U.N.K. Showcase in Ariake Arena 2027 | 2027.3.20-22",
    "url": "https://dunk.dance/"
   },
+  "dunk_youtube:Jc_RJFhyOtc": {
+   "all_day": false,
+   "artists": [
+    "BMSG"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-11-18T21:30+09:00",
+   "id": "dunk_youtube:Jc_RJFhyOtc",
+   "kind": "video",
+   "published": "2026-11-18T21:30+09:00",
+   "source": "dunk_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "1カットで描く音楽番組「𝗗.𝗨.𝗡.𝗞. 𝗶𝗻 𝘁𝗵𝗲 𝗖𝗶𝘁𝘆」11/21(土)14:30～ 放送📺",
+   "url": "https://www.youtube.com/watch?v=Jc_RJFhyOtc"
+  },
+  "dunk_youtube:NwQE7RpF-tE": {
+   "all_day": false,
+   "artists": [
+    "BMSG"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-11-19T21:00+09:00",
+   "id": "dunk_youtube:NwQE7RpF-tE",
+   "kind": "video",
+   "published": "2026-11-19T21:00+09:00",
+   "source": "dunk_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "1カットで描く音楽番組「D.U.N.K. in the City」#AyumuImazu #ONEOREIGHT  #MAZZEL｜11/21(土)14:30～放送📡",
+   "url": "https://www.youtube.com/watch?v=NwQE7RpF-tE"
+  },
+  "dunk_youtube:qtBsLCSRPrg": {
+   "all_day": false,
+   "artists": [
+    "BMSG"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-11-23T20:00+09:00",
+   "id": "dunk_youtube:qtBsLCSRPrg",
+   "kind": "video",
+   "published": "2026-11-23T20:00+09:00",
+   "source": "dunk_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「D.U.N.K. in the City」の幕開け #SKYHI #D_U_N_K_",
+   "url": "https://www.youtube.com/watch?v=qtBsLCSRPrg"
+  },
   "hana_news:https://hana.b-rave.tokyo/?p=4261": {
    "all_day": false,
    "artists": [
@@ -2425,25 +2479,26 @@
    "title": "Slidin' KOHARU with ILLIT YUNAH #ILLIT #YUNAH #HANA #Slidin",
    "url": "https://www.youtube.com/watch?v=u_FcGGNGV8c"
   },
-  "manual:2026-11-28:20b5d8a5": {
+  "manual:2026-11-28:dc9288c0": {
    "all_day": false,
    "artists": [
-    "BMSG"
+    "BMSG",
+    "STARGLOW"
    ],
    "category": "tv",
    "end": null,
    "first_seen": "2026-11-28T14:30+09:00",
-   "id": "manual:2026-11-28:20b5d8a5",
+   "id": "manual:2026-11-28:dc9288c0",
    "kind": "event",
    "published": null,
    "source": "manual",
    "start": "2026-11-28T14:30+09:00",
    "ticket_close": null,
    "ticket_open": null,
-   "title": "D.U.N.K. in the City（日本テレビ）",
-   "url": "https://dunk.dance/"
+   "title": "D.U.N.K. in the City 第2弾（日本テレビ・関東）",
+   "url": "https://tver.jp/series/sr1mi6gl4c"
   },
-  "manual:2026-11-30:91eb5ef2": {
+  "manual:2026-11-30:ff86d1db": {
    "all_day": false,
    "artists": [
     "BE:FIRST"
@@ -2451,14 +2506,14 @@
    "category": "tv",
    "end": null,
    "first_seen": "2026-11-30T19:00+09:00",
-   "id": "manual:2026-11-30:91eb5ef2",
+   "id": "manual:2026-11-30:ff86d1db",
    "kind": "event",
    "published": null,
    "source": "manual",
    "start": "2026-11-30T19:00+09:00",
    "ticket_close": null,
    "ticket_open": null,
-   "title": "CDTVライブ！ライブ！（TBS）",
+   "title": "CDTVライブ！ライブ！ BE:FIRST マンスリーライブ最終週（TBS）",
    "url": "https://www.tbs.co.jp/cdtv_livelive/"
   },
   "manual:2027-03-20:f3acab50": {
@@ -3936,116 +3991,122 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-07T12:36+09:00",
+ "last_run": "2026-12-07T12:41+09:00",
  "notified": {
   "morning:2026-12-06": "2026-12-06T22:11+09:00",
   "morning:2026-12-07": "2026-12-07T11:34+09:00"
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 101,
    "kept": 70,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 10,
    "kept": 5,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
+  "dunk_youtube": {
+   "at": "2026-12-07T12:41+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
+  },
   "hana_news": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "manual": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-07T12:36+09:00",
+   "at": "2026-12-07T12:41+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true

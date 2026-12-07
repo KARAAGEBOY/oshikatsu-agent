@@ -199,6 +199,10 @@ def weekly(src: dict, cfg: dict) -> list[Item]:
 
 
 
+def _as_list(v) -> list[str]:
+    return [] if not v else [str(x) for x in v] if isinstance(v, list) else [str(v)]
+
+
 # ---------- 日付を決めて自分で書く予定（取り逃した回・公式サイトに載らない発表など） ----------
 def manual(src: dict, cfg: dict) -> list[Item]:
     items = []
@@ -218,7 +222,7 @@ def manual(src: dict, cfg: dict) -> list[Item]:
         items.append(Item(
             id=f"{src['id']}:{day.isoformat()}:{key}", kind="event", title=ev["title"],
             url=ev.get("url") or src.get("url") or "", source=src["id"],
-            artists=[ev["artist"]] if ev.get("artist") else [],
+            artists=_as_list(ev.get("artist")),
             start=start, end=end, all_day=all_day,
             category=ev.get("category") or classify(ev["title"]), excerpt=ev.get("note", ""),
         ))

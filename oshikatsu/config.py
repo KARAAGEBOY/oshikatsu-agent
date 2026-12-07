@@ -96,8 +96,11 @@ def validate(cfg) -> list[str]:
             for j, ev in enumerate(s.get("events") or [], 1):
                 if not isinstance(ev, dict) or not ev.get("title") or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(ev.get("date", ""))):
                     errs.append(f"情報源「{sid}」の {j} 件目は title: と date: \"2026-11-30\" を書いてください")
-                elif ev.get("artist") and ev["artist"] not in names:
-                    errs.append(f"情報源「{sid}」の {j} 件目の artist:「{ev['artist']}」が artists にありません")
+                else:
+                    a = ev.get("artist") or []
+                    for n in (a if isinstance(a, list) else [a]):
+                        if n not in names:
+                            errs.append(f"情報源「{sid}」の {j} 件目の artist:「{n}」が artists にありません")
         elif t in KNOWN_TYPES and not str(s.get("url", "")).startswith(("http://", "https://")):
             errs.append(f"情報源「{sid}」の url: は https:// から書いてください")
         if s.get("artist") and s["artist"] not in names:

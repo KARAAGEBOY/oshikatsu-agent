@@ -93,15 +93,16 @@ sources:
   - id: manual
     type: manual
     events:
+      # 出どころ: 音楽ナタリー／オリコン（日本テレビの発表）。第2弾で番組内に重大発表あり
       - date: 2026-11-28
         time: "14:30"
-        title: "D.U.N.K. in the City（日本テレビ）"
-        artist: "BMSG"
+        title: "D.U.N.K. in the City 第2弾（日本テレビ・関東）"
+        artist: ["BMSG", "STARGLOW"]
         category: tv
-        url: "https://dunk.dance/"
+        url: "https://tver.jp/series/sr1mi6gl4c"
       - date: 2026-11-30
         time: "19:00"
-        title: "CDTVライブ！ライブ！（TBS）"
+        title: "CDTVライブ！ライブ！ BE:FIRST マンスリーライブ最終週（TBS）"
         artist: "BE:FIRST"
         category: tv
         url: "https://www.tbs.co.jp/cdtv_livelive/"
@@ -166,6 +167,10 @@ sources:
     type: youtube
     channel_id: "UCMF_5h2OejEhVorTB02UUSg"
     artist: "MAZZEL"
+  - id: dunk_youtube
+    type: youtube
+    channel_id: "UCKoyIpGbN4VYk3MAeB7SvjA"
+    artist: "BMSG"
   - id: hana_youtube
     type: youtube
     channel_id: "UCJqWKSEmDP9ph3iVYCKyl3Q"

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:36+09:00",
+ "generated_at": "2026-12-07T12:42+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -2060,9 +2060,9 @@
    "ticket_close": null
   },
   {
-   "id": "manual:2026-11-30:91eb5ef2",
+   "id": "manual:2026-11-30:ff86d1db",
    "kind": "event",
-   "title": "CDTVライブ！ライブ！（TBS）",
+   "title": "CDTVライブ！ライブ！ BE:FIRST マンスリーライブ最終週（TBS）",
    "url": "https://www.tbs.co.jp/cdtv_livelive/",
    "source": "manual",
    "artists": [
@@ -2276,13 +2276,14 @@
    "ticket_close": null
   },
   {
-   "id": "manual:2026-11-28:20b5d8a5",
+   "id": "manual:2026-11-28:dc9288c0",
    "kind": "event",
-   "title": "D.U.N.K. in the City（日本テレビ）",
-   "url": "https://dunk.dance/",
+   "title": "D.U.N.K. in the City 第2弾（日本テレビ・関東）",
+   "url": "https://tver.jp/series/sr1mi6gl4c",
    "source": "manual",
    "artists": [
-    "BMSG"
+    "BMSG",
+    "STARGLOW"
    ],
    "published": null,
    "start": "2026-11-28T14:30+09:00",
@@ -2634,6 +2635,24 @@
    "ticket_close": null
   },
   {
+   "id": "dunk_youtube:qtBsLCSRPrg",
+   "kind": "video",
+   "title": "「D.U.N.K. in the City」の幕開け #SKYHI #D_U_N_K_",
+   "url": "https://www.youtube.com/watch?v=qtBsLCSRPrg",
+   "source": "dunk_youtube",
+   "artists": [
+    "BMSG"
+   ],
+   "published": "2026-11-23T20:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-23T20:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "starglow_news:1609",
    "kind": "news",
    "title": "「STARGLOW 1st Arena Tour 2027 Aurora -The Dawn- Official Merch.」事前EC販売のお知らせ",
@@ -2958,6 +2977,24 @@
    "ticket_close": null
   },
   {
+   "id": "dunk_youtube:NwQE7RpF-tE",
+   "kind": "video",
+   "title": "1カットで描く音楽番組「D.U.N.K. in the City」#AyumuImazu #ONEOREIGHT  #MAZZEL｜11/21(土)14:30～放送📡",
+   "url": "https://www.youtube.com/watch?v=NwQE7RpF-tE",
+   "source": "dunk_youtube",
+   "artists": [
+    "BMSG"
+   ],
+   "published": "2026-11-19T21:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-19T21:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "starglow_news:1595",
    "kind": "news",
    "title": "11/21(土)TBS「王様のブランチ」KANON・ADAM出演",
@@ -2972,6 +3009,24 @@
    "all_day": false,
    "category": "tv",
    "first_seen": "2026-11-19T09:08+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "dunk_youtube:Jc_RJFhyOtc",
+   "kind": "video",
+   "title": "1カットで描く音楽番組「𝗗.𝗨.𝗡.𝗞. 𝗶𝗻 𝘁𝗵𝗲 𝗖𝗶𝘁𝘆」11/21(土)14:30～ 放送📺",
+   "url": "https://www.youtube.com/watch?v=Jc_RJFhyOtc",
+   "source": "dunk_youtube",
+   "artists": [
+    "BMSG"
+   ],
+   "published": "2026-11-18T21:30+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-18T21:30+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
