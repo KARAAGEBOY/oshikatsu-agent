@@ -884,6 +884,24 @@
    "title": "DAZN AWARDS 2026",
    "url": "https://awards.dazn.com/"
   },
+  "bmsg_calendar:2ce981dc-cc62-4cf9-9017-d58642576851": {
+   "all_day": true,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-07T14:39+09:00",
+   "id": "bmsg_calendar:2ce981dc-cc62-4cf9-9017-d58642576851",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-12T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "エミレーツNBAカップ2026 決勝",
+   "url": "https://amazon.co.jp/gp/video/detail/B0HS54Z3S5?jic=16|CgNhbGwSA2FsbA%3D%3D&ref_=atv_dp_amz_c_3tcVTX_bFVhu7_1_1"
+  },
   "bmsg_calendar:2e9d2262-6ee1-400d-bcd5-b05d04c4003c": {
    "all_day": true,
    "artists": [
@@ -1950,10 +1968,6 @@
   "bmsg_news:https://bmsg.tokyo/?p=2449": {
    "all_day": false,
    "artists": [
-    "BE:FIRST",
-    "STARGLOW",
-    "MAZZEL",
-    "HANA",
     "BMSG"
    ],
    "category": "other",
@@ -2007,25 +2021,6 @@
    "ticket_open": null,
    "title": "ShowMinorSavage OFFICIAL MERCHANDISE 数量限定販売のお知らせ",
    "url": "https://bmsg.tokyo/goods/2611-sms-merchandise/"
-  },
-  "bmsg_news:https://bmsg.tokyo/?p=6409": {
-   "all_day": false,
-   "artists": [
-    "BE:FIRST",
-    "HANA"
-   ],
-   "category": "tv",
-   "end": null,
-   "first_seen": "2026-12-06T20:45+09:00",
-   "id": "bmsg_news:https://bmsg.tokyo/?p=6409",
-   "kind": "news",
-   "published": "2026-12-04T17:37+09:00",
-   "source": "bmsg_news",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
-   "title": "REIKOが『PHILIPPINE FESTIVAL TOKYO 2026』へ出演 / 駐日フィリピン共和国大使らより感謝状を受領",
-   "url": "https://bmsg.tokyo/topic/reiko_philippinefestivaltokyo2026/"
   },
   "bmsg_news:https://bmsg.tokyo/?p=6415": {
    "all_day": false,
@@ -4207,122 +4202,122 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-07T14:36+09:00",
+ "last_run": "2026-12-07T14:39+09:00",
  "notified": {
   "morning:2026-12-06": "2026-12-06T22:11+09:00",
   "morning:2026-12-07": "2026-12-07T11:34+09:00"
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-07T14:36+09:00",
-   "fetched": 106,
-   "kept": 72,
+   "at": "2026-12-07T14:39+09:00",
+   "fetched": 107,
+   "kept": 73,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 10,
-   "kept": 5,
+   "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "manual": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-07T14:36+09:00",
+   "at": "2026-12-07T14:39+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true

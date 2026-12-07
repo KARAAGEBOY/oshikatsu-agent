@@ -36,6 +36,16 @@ class Classify(unittest.TestCase):
         self.assertEqual(match_artists("HANABI 大会", ARTISTS), [])
         self.assertEqual(match_artists("HANA 新曲", ARTISTS), ["HANA"])
 
+    def test_tag_reads_only_the_head(self):
+        from oshikatsu import store
+        from oshikatsu.core import Item
+        art = [{"name": "BE:FIRST", "aliases": ["BE:FIRST"]}, {"name": "HANA", "aliases": ["HANA"]}]
+        it = Item(id="r", kind="news", title="REIKOがフェスへ出演", url="u", source="bmsg",
+                  excerpt="REIKOが出演。" + "あ" * 400 + "これまでにもBE:FIRSTが…また、HANAも")
+        self.assertEqual(store.tag_artists(it, {"id": "bmsg"}, art), [])  # 後半で触れただけの名前は拾わない
+        it.excerpt = "Team Cのメンバーは、SHUNTO（BE:FIRST）、REIKO。" + "あ" * 400
+        self.assertEqual(store.tag_artists(it, {"id": "bmsg"}, art), ["BE:FIRST"])
+
 
 class Ticket(unittest.TestCase):
     def test_window(self):

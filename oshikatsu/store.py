@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .core import Item, extract_air_time, match_artists, now_jst
 
+HEAD_CHARS = 300  # 誰の話かを見分けるときに読む本文の長さ
 KEEP_DAYS = {"news": 180, "video": 180, "event": 60}
 
 
@@ -31,8 +32,8 @@ def tag_artists(item: Item, src: dict, artists: list[dict]) -> list[str]:
         names = [src["artist"]]
     elif item.artists:  # カレンダーは出演者が付いている（D.U.N.K. など全体の枠は題名でも見る）
         names = item.artists + match_artists(item.title, artists)
-    else:
-        names = match_artists(f"{item.title} {item.excerpt}", artists)
+    else:  # 本文は冒頭だけ見る（後半の「これまでにも BE:FIRST と…」のような触れただけの名前を拾わない）
+        names = match_artists(f"{item.title} {item.excerpt[:HEAD_CHARS]}", artists)
     return list(dict.fromkeys(n for n in names if n in followed))
 
 
