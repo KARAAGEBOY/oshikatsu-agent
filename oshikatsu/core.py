@@ -81,6 +81,7 @@ CATEGORY_RULES: list[tuple[str, list[str]]] = [
                 "会員先行", "封入先行", "次先行", "最速先行", "プレリクエスト", "受付スタート", "アップグレード",
                 "当日券", "追加販売", "機材席", "見切れ席", "注釈付"]),
     ("radio", ["ラジオ", "RADIO", "FM", "J-WAVE", "文化放送", "ニッポン放送", "TBSラジオ", "radiko"]),
+    ("release", ["映画", "劇場公開", "全国公開"]),  # 映画の出演は「出演」の語でテレビにしない
     ("tv", ["テレビ", "TV", "NHK", "日本テレビ", "日テレ", "TBS", "フジテレビ", "テレビ朝日", "テレビ東京", "ABEMA", "Abema", "地上波", "放送", "出演"]),
     ("magazine", ["月号", "冬号", "春号", "夏号", "秋号", "雑誌", "掲載", "新聞", "表紙", "WEB記事", "インタビュー"]),
     ("live", ["LIVE", "ライブ", "公演", "ツアー", "TOUR", "FES", "フェス", "ワンマン", "Fan Meeting", "ファンミーティング"]),
@@ -169,3 +170,42 @@ def extract_ticket_window(text: str, ref: datetime) -> tuple[str | None, str | N
     o = min(opens) if opens else None
     c = max(closes) if closes else None
     return iso(o), iso(c)
+
+
+# ---------- 出演告知の放送日時 ----------
+_AIR = re.compile(
+    r"(?:(\d{4})\s*[年/])?\s*(\d{1,2})\s*[月/]\s*(\d{1,2})日?\s*[(（][^)）]{1,3}[)）]"
+    r"\s*(?:(\d{1,2})[:：](\d{2}))?(?:\s*[-‐－~〜～]\s*(\d{1,2})[:：](\d{2}))?")
+
+
+def extract_air_time(text: str, ref: datetime) -> tuple[str, str | None, bool] | None:
+    """出演告知の「12/9(水) 9:00-11:10」「12月14日(日)18:30-」から放送日時を読む。
+
+    日付が2つ以上ある告知（月まとめ・複数番組）は、どれが何の日か分からないので読まない。
+    25:00 のような深夜の書き方は翌日に直す。戻り値は (開始, 終了, 終日か)。
+    """
+    ms = list(_AIR.finditer(text))
+    if not ms:
+        return None
+    days = set()
+    for m in ms:
+        y, mo, d = m.group(1), int(m.group(2)), int(m.group(3))
+        try:
+            day = datetime(int(y) if y else ref.year, mo, d, tzinfo=JST)
+        except ValueError:
+            return None
+        if not y and day < ref - timedelta(days=60):  # 年が無ければ、公開日より後の近い方
+            day = day.replace(year=day.year + 1)
+        days.add(day)
+    if len(days) != 1:
+        return None
+    day, m = days.pop(), ms[0]
+    if not m.group(4) or len(ms) > 2:  # 時刻なし、または同じ日に何本もある告知は終日
+        return day.isoformat(timespec="minutes"), None, True
+    start = day + timedelta(hours=int(m.group(4)), minutes=int(m.group(5)))
+    end = None
+    if m.group(6):
+        end = day + timedelta(hours=int(m.group(6)), minutes=int(m.group(7)))
+        if end <= start:
+            end += timedelta(days=1)
+    return start.isoformat(timespec="minutes"), end.isoformat(timespec="minutes") if end else None, False

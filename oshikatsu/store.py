@@ -2,10 +2,11 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from .core import Item, match_artists, now_jst
+from .core import Item, extract_air_time, match_artists, now_jst
 
 KEEP_DAYS = {"news": 180, "video": 180, "event": 60}
 
@@ -61,6 +62,61 @@ def merge(db: dict, new_items: list[Item], first_run: bool = False) -> list[str]
             d["published"] = d["first_seen"]
         db["items"][it.id] = d
     return added
+
+
+AIR_SUFFIX = "#air"  # ニュースの出演告知から作った予定のIDの末尾
+_LEAD_DATE = re.compile(r"^\s*(?:\d{4}\s*[/年])?\s*\d{1,3}\s*[/月]\s*\d{1,2}日?\s*(?:[(（][^)）]{1,3}[)）])?"
+                        r"\s*(?:DAY\d+)?\s*[-‐－~〜～]?\s*")
+
+
+def news_to_event(it: Item) -> Item | None:
+    """テレビ・ラジオの出演告知から、放送日時の予定を作る（公式カレンダーに載るのが遅い・載らない回のため）。"""
+    if it.kind != "news" or it.category not in ("tv", "radio") or not it.artists:
+        return None
+    if not _name(it.title):  # 題名に「番組名」の無いもの（おわび・出演見合わせのお知らせなど）は作らない
+        return None
+    ref = datetime.fromisoformat(it.published) if it.published else now_jst()
+    air = extract_air_time(f"{it.excerpt[:300]} {it.title}", ref)
+    if not air:
+        return None
+    start, end, all_day = air
+    return Item(id=it.id + AIR_SUFFIX, kind="event", title=_LEAD_DATE.sub("", it.title).strip() or it.title,
+                url=it.url, source=it.source, artists=list(it.artists), start=start, end=end,
+                all_day=all_day, category=it.category)
+
+
+def _name(title: str) -> str:
+    """題名の「」『』の中（番組名）。空白と大文字小文字は無視して比べる。"""
+    m = re.search(r"[「『](.+?)[」』]", title)
+    return _norm(m.group(1)) if m else ""
+
+
+def _norm(s: str) -> str:
+    return re.sub(r"[\s　]", "", s).lower()
+
+
+def drop_covered_air_events(db: dict) -> None:
+    """告知から作った予定のうち、公式カレンダーなどに同じ出演が載ったものを消す。
+
+    同じ出演とみなすのは、同じアーティストで、開始が30分以内（時刻のある予定どうし）、
+    または番組名が相手の題名に入っていて、開始が36時間以内のとき。
+    """
+    others = [d for d in db["items"].values()
+              if d["kind"] == "event" and d.get("start") and not d["id"].endswith(AIR_SUFFIX)]
+    for k, d in list(db["items"].items()):
+        if not k.endswith(AIR_SUFFIX):
+            continue
+        s, name = datetime.fromisoformat(d["start"]), _name(d["title"])
+        for o in others:
+            if not set(o.get("artists") or []) & set(d.get("artists") or []):
+                continue
+            gap = abs(datetime.fromisoformat(o["start"]) - s)
+            close = gap <= timedelta(minutes=30) and not d.get("all_day") and not o.get("all_day")
+            same = gap <= timedelta(hours=36) and (
+                (name and name in _norm(o["title"])) or (_name(o["title"]) and _name(o["title"]) in _norm(d["title"])))
+            if close or same:
+                del db["items"][k]
+                break
 
 
 def _program_key(d: dict, match: dict) -> str:

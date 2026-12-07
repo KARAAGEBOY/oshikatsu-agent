@@ -46,6 +46,8 @@ def main() -> int:
     first_run = not db["items"]
     total_new = 0
     new_ids: list[str] = []
+    air_events = []  # 出演告知から作る予定（本文はこの回にしか無いので、取ったときに作る）
+    read_news: set[str] = set()
     for src in cfg["sources"]:
         if args.only and src["id"] != args.only:
             continue
@@ -68,6 +70,10 @@ def main() -> int:
                 it.ticket_open, it.ticket_close = extract_ticket_window(f"{it.title} {it.excerpt}", ref)
             if it.artists:  # 追いかけているアーティストの話だけ残す
                 kept.append(it)
+                read_news.add(it.id)
+                ev = store.news_to_event(it)
+                if ev:
+                    air_events.append(ev)
         # 初回、または情報源を足した直後は、過去の分が全部「新着」にならないようにする
         is_new_source = src["id"] not in db.get("source_status", {})
         quiet = first_run or is_new_source
@@ -81,6 +87,12 @@ def main() -> int:
         db.setdefault("source_status", {})[src["id"]] = {"ok": True, "at": now, "fetched": len(items), "kept": len(kept)}
         print(f"[{src['id']}] 取得 {len(items)} 件 / 対象 {len(kept)} 件 / 新規 {len(added)} 件")
 
+    # 告知はもうお知らせしているので、作った予定は「新着」にしない。カレンダーに載っている分は消す
+    made = {e.id for e in air_events}  # 読み直した告知から作れなくなった予定（作り方を直したときなど）は消す
+    db["items"] = {k: d for k, d in db["items"].items()
+                   if not (k.endswith(store.AIR_SUFFIX) and k[:-len(store.AIR_SUFFIX)] in read_news and k not in made)}
+    store.merge(db, air_events, first_run=True)
+    store.drop_covered_air_events(db)
     store.prune(db, {s["id"] for s in cfg["sources"]}, {a["name"] for a in cfg["artists"]})
     weekly_srcs = [s for s in cfg["sources"] if s["type"] == "weekly"]
     store.drop_weekly_duplicates(db, {s["id"] for s in weekly_srcs},

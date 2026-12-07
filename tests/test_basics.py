@@ -23,6 +23,7 @@ class Classify(unittest.TestCase):
         self.assertEqual(classify("文化放送「レコメン！」出演決定"), "radio")
         self.assertEqual(classify("「ViVi」2月号 掲載"), "magazine")
         self.assertEqual(classify("New Single 先行配信スタート"), "release")
+        self.assertEqual(classify("映画『タイトル』RUI 出演決定"), "release")
         self.assertEqual(classify("お知らせ", "全国ツアーの開催が決定"), "live")
         # ツアーサイトのチケット告知（「チケット」の語が無くても拾う）
         for t in ("SS席アップグレード抽選受付のご案内", "CD封入先行 受付スタート",
@@ -176,6 +177,44 @@ class Manual(unittest.TestCase):
         errs = "\n".join(config.validate(c))
         self.assertIn("1 件目", errs)
         self.assertIn("「X」", errs)
+
+
+class AirEvents(unittest.TestCase):
+    def test_read_air_time(self):
+        from oshikatsu.core import extract_air_time
+        ref = datetime(2026, 12, 4, 10, 0, tzinfo=JST)
+        self.assertEqual(extract_air_time("12/9(水) 9:00-11:10 日本テレビ「DayDay.」", ref),
+                         ("2026-12-09T09:00+09:00", "2026-12-09T11:10+09:00", False))
+        self.assertEqual(extract_air_time("12月14日(日)18:30- TBS系", ref)[:2], ("2026-12-14T18:30+09:00", None))
+        self.assertEqual(extract_air_time("1/2(土)25:00-25:30 OA", ref)[:2],
+                         ("2027-01-03T01:00+09:00", "2027-01-03T01:30+09:00"))
+        self.assertEqual(extract_air_time("開催日：2026年12月21日(月) 会場", ref), ("2026-12-21T00:00+09:00", None, True))
+        self.assertIsNone(extract_air_time("【12/2(火)】番組A 19:00 【12/3(水)】番組B 15:00", ref))  # 月まとめは読まない
+        self.assertIsNone(extract_air_time("11月29日に出演", ref))
+
+    def test_make_and_drop(self):
+        from oshikatsu import store
+        from oshikatsu.core import Item
+        news = Item(id="n:1", kind="news", title="12/25(金) テレビ朝日系「ミュージックステーション SUPER LIVE 2026」出演",
+                    url="u", source="n", artists=["HANA"], published="2026-11-28T10:00+09:00", category="tv",
+                    excerpt="12月25日(金)16:30- テレビ朝日系「ミュージックステーション SUPER LIVE 2026」 HANA出演")
+        ev = store.news_to_event(news)
+        self.assertEqual((ev.id, ev.start, ev.title[:3]), ("n:1#air", "2026-12-25T16:30+09:00", "テレビ"))
+        self.assertIsNone(store.news_to_event(Item(id="x", kind="news", title="新曲", url="u", source="n",
+                                                   artists=["HANA"], category="release", excerpt="12/9(水) 0:00 配信")))
+        sorry = Item(id="s", kind="news", title="2026/11/06 BE:FIRSTを応援してくださる皆様へ", url="u", source="n",
+                     artists=["HANA"], category="radio", excerpt="11/7(土)放送 J-WAVE「RADIO DONUTS」")
+        self.assertIsNone(store.news_to_event(sorry))  # 番組名の無いお知らせからは作らない
+        lead = Item(id="b", kind="news", title="2026/011/09(月)- 『BE:4U』全国 ラジオコメント出演情報", url="u",
+                    source="n", artists=["HANA"], category="radio", excerpt="11/9(月) 12:00-16:00 番組")
+        self.assertTrue(store.news_to_event(lead).title.startswith("『BE:4U』"))
+        db = {"items": {ev.id: ev.to_dict()}}
+        store.drop_covered_air_events(db)
+        self.assertIn(ev.id, db["items"])  # カレンダーに無ければ残る
+        db["items"]["cal:1"] = {"id": "cal:1", "kind": "event", "artists": ["HANA", "BE:FIRST"], "category": "tv",
+                                "title": "ミュージックステーションSUPERLIVE2026", "start": "2026-12-25T16:00+09:00"}
+        store.drop_covered_air_events(db)
+        self.assertEqual(list(db["items"]), ["cal:1"])  # 番組名が同じなので消える
 
 
 if __name__ == "__main__":
