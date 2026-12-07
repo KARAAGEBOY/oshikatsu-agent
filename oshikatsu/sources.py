@@ -20,19 +20,44 @@ BODY_LIMIT = 1500
 
 # ---------- RSS（WordPress の公式サイトなど） ----------
 def rss(src: dict, cfg: dict) -> list[Item]:
-    root = ET.fromstring(fetch(src["url"]))
+    return _parse_rss(fetch(src["url"]), src)
+
+
+def _parse_rss(xml: str, src: dict, use_link_as_id: bool = False, hint: str | None = None) -> list[Item]:
+    root = ET.fromstring(xml)
     items = []
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
         link = (it.findtext("link") or "").strip()
         body = it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or it.findtext("description")
         desc = strip_html(body, BODY_LIMIT)
-        guid = (it.findtext("guid") or link).strip()
+        guid = link if use_link_as_id else (it.findtext("guid") or link).strip()
+        cat = classify(title, desc)
+        if cat == "other" and hint:
+            cat = hint
         items.append(Item(
             id=f"{src['id']}:{guid}", kind="news", title=title, url=link, source=src["id"],
-            published=to_jst_iso(it.findtext("pubDate")),
-            category=classify(title, desc), excerpt=desc,
+            published=to_jst_iso(it.findtext("pubDate")), category=cat, excerpt=desc,
         ))
+    return items
+
+
+# ---------- ツアー専用サイト（公式サイトの /tour/<名前>/ 。お知らせが本体のRSSに流れない） ----------
+def tour_sites(src: dict, cfg: dict) -> list[Item]:
+    """公式サイトのトップから /tour/○○/ へのリンクを探し、それぞれの /feed/ を読む。
+    新しいツアーのサイトができても、設定を書き足さずに拾える。"""
+    base = src["url"].rstrip("/") + "/"
+    html = fetch(base)
+    sites = list(dict.fromkeys(re.findall(re.escape(base) + r"tour/[A-Za-z0-9_\-]+/", html)))
+    sites = sites[: int(src.get("max_sites", 5))]
+    if not sites:
+        raise RuntimeError("トップページにツアーサイトへのリンクが見つかりません")
+    items: list[Item] = []
+    for site in sites:
+        try:
+            items += _parse_rss(fetch(site + "feed/"), src, use_link_as_id=True, hint="live")
+        except Exception as e:  # 終わったツアーのサイトが消えていても、ほかは続ける
+            print(f"  {site} は読めませんでした: {str(e)[:80]}")
     return items
 
 
@@ -172,4 +197,4 @@ def weekly(src: dict, cfg: dict) -> list[Item]:
     return items
 
 
-ADAPTERS = {"rss": rss, "wp_rest": wp_rest, "youtube": youtube, "bmsg_calendar": bmsg_calendar, "weekly": weekly}
+ADAPTERS = {"rss": rss, "tour_sites": tour_sites, "wp_rest": wp_rest, "youtube": youtube, "bmsg_calendar": bmsg_calendar, "weekly": weekly}

@@ -148,6 +148,7 @@ RSS・WordPress の REST API・YouTube のチャンネルIDを調べて、`confi
 | 公式サイトのRSS | サイトのURLの後ろに `/feed/` を付けて開いてみる。ページのソースで `rss+xml` を検索 | `rss` |
 | RSSが空のサイト | WordPress 製なら `/wp-json/wp/v2/types` を開き、`rest_base` にニュース用の名前（`news` など）があるか見る | `wp_rest` |
 | YouTube | チャンネルページのソースで `"externalId":"UC` を検索。`UC` から始まる文字列がチャンネルID | `youtube` |
+| ツアー専用サイト（先行・アップグレード抽選など） | 公式サイトのトップの URL を書くだけ。`/tour/○○/` へのリンクを探して、各ツアーの RSS を読む（新しいツアーも自動） | `tour_sites` |
 | BMSG の出演予定 | `https://calendar-bmsg.tokyo/`（BMSG所属なら共通） | `bmsg_calendar` |
 | 公式カレンダーに載らないレギュラー番組 | 番組の公式ページで曜日と時刻を調べて、自分で書く（下の例） | `weekly` |
 
@@ -207,7 +208,7 @@ python -m unittest discover -s tests # テスト（ネット不要）
 config.yaml              何を・どこから集めるか（ここだけ書き換えればよい）
 run.py                   入口
 oshikatsu/core.py        取得・時刻・分類のルール
-oshikatsu/sources.py     情報源ごとの取り方（rss / wp_rest / youtube / bmsg_calendar）
+oshikatsu/sources.py     情報源ごとの取り方（rss / tour_sites / wp_rest / youtube / bmsg_calendar / weekly）
 oshikatsu/store.py       貯める・重複を除く・古いものを消す
 oshikatsu/digest.py      AIまとめ（任意）
 oshikatsu/notify.py      スマホへのお知らせ（任意・ntfy / Discord）

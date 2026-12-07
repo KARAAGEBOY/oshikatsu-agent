@@ -24,6 +24,11 @@ class Classify(unittest.TestCase):
         self.assertEqual(classify("「ViVi」2月号 掲載"), "magazine")
         self.assertEqual(classify("New Single 先行配信スタート"), "release")
         self.assertEqual(classify("お知らせ", "全国ツアーの開催が決定"), "live")
+        # ツアーサイトのチケット告知（「チケット」の語が無くても拾う）
+        for t in ("SS席アップグレード抽選受付のご案内", "CD封入先行 受付スタート",
+                  "BESTY会員／B-Town会員 2次先行（※全公演対象）受付スタート"):
+            self.assertEqual(classify(t), "ticket", t)
+        self.assertEqual(classify("New Single 先行配信スタート"), "release")
 
     def test_artists(self):
         self.assertEqual(match_artists("SOTA がラジオに出演", ARTISTS), ["BE:FIRST"])
@@ -116,9 +121,6 @@ class Output(unittest.TestCase):
             self.assertLessEqual(len(line.encode("utf-8")), 75)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class Weekly(unittest.TestCase):
     def test_late_night_and_dedupe(self):
@@ -158,3 +160,7 @@ class Monthly(unittest.TestCase):
                                   "start": (datetime.fromisoformat(it.start) - timedelta(days=1)).isoformat()}}}
         store.drop_weekly_duplicates(db, {"ann"}, {"ann": "番組X"})
         self.assertEqual(list(db["items"]), ["cal:x"])
+
+
+if __name__ == "__main__":
+    unittest.main()

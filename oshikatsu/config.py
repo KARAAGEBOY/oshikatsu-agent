@@ -10,7 +10,7 @@ from pathlib import Path
 
 import yaml
 
-KNOWN_TYPES = {"rss", "wp_rest", "youtube", "bmsg_calendar", "weekly"}
+KNOWN_TYPES = {"rss", "tour_sites", "wp_rest", "youtube", "bmsg_calendar", "weekly"}
 KNOWN_CATEGORIES = {"ticket", "live", "tv", "radio", "release", "goods", "magazine", "video", "birthday", "other"}
 
 

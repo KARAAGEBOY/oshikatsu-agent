@@ -59,6 +59,15 @@ sources:
     type: rss
     url: "https://hana.b-rave.tokyo/feed/"
     artist: "HANA"
+  # ツアー専用サイト（先行・アップグレード抽選などはここにしか載らないことがある）。新しいツアーも自動で見つける
+  - id: befirst_tour
+    type: tour_sites
+    url: "https://befirst.tokyo/"
+    artist: "BE:FIRST"
+  - id: mazzel_tour
+    type: tour_sites
+    url: "https://mazzel.tokyo/"
+    artist: "MAZZEL"
   - id: bmsg_news
     type: rss
     url: "https://bmsg.tokyo/feed/"
