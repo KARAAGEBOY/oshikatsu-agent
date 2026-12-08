@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:25+09:00",
+ "generated_at": "2026-12-09T03:30+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -16,6 +16,24 @@
    "all_day": true,
    "category": "live",
    "first_seen": "2026-12-06T12:36+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_news:1656#air",
+   "kind": "event",
+   "title": "22(月・祝)「D.U.N.K. Showcase 2027」STARGLOW 出演決定",
+   "url": "https://starglow.tokyo/news/media/1656/",
+   "source": "starglow_news",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2027-03-20T00:00+09:00",
+   "end": null,
+   "all_day": true,
+   "category": "tv",
+   "first_seen": "2026-12-08T03:30+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -505,6 +523,24 @@
    "all_day": false,
    "category": "live",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "bmsg_calendar:a070bb75-ee35-4880-bbba-f8e2c82de0b6",
+   "kind": "event",
+   "title": "CDTVライブ！ライブ！クリスマス年間ランキングFes.（TBS）",
+   "url": "https://www.tbs.co.jp/cdtv_livelive/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": null,
+   "start": "2026-12-21T18:00+09:00",
+   "end": "2026-12-21T22:00+09:00",
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-12-09T03:30+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -1085,6 +1121,96 @@
    "ticket_close": null
   },
   {
+   "id": "dunk_site:b709636e94",
+   "kind": "news",
+   "title": "D.U.N.K. 公式サイト更新：D.U.N.K. Showcase in Ariake Arena 2027 | 2027.3.20-22",
+   "url": "https://dunk.dance/",
+   "source": "dunk_site",
+   "artists": [
+    "BMSG"
+   ],
+   "published": "2026-12-09T03:30+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "live",
+   "first_seen": "2026-12-09T03:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:-gc11IRQsWM",
+   "kind": "video",
+   "title": "MAZZEL / Only You-from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"- #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=-gc11IRQsWM",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-08T21:48+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-09T03:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:7ETzUN2mxS0",
+   "kind": "video",
+   "title": "MAZZEL / Only You -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"-",
+   "url": "https://www.youtube.com/watch?v=7ETzUN2mxS0",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-08T21:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-09T03:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_news:1656",
+   "kind": "news",
+   "title": "3/20(土)-22(月・祝)「D.U.N.K. Showcase 2027」STARGLOW 出演決定",
+   "url": "https://starglow.tokyo/news/media/1656/",
+   "source": "starglow_news",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-08T18:21+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-12-09T03:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5809",
+   "kind": "news",
+   "title": "D.U.N.K. Showcase in Ariake Arena 2027",
+   "url": "https://mazzel.tokyo/live/5809/",
+   "source": "mazzel_news",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-08T18:07+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-12-09T03:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5807",
    "kind": "news",
    "title": "「anan」2524号 スペシャルエディション",
@@ -1103,11 +1229,11 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_news:1655#air",
+   "id": "bmsg_calendar:c9b7032d-8e0b-44dd-aec0-37b4a5e70cbd",
    "kind": "event",
-   "title": "TBS「THE TIME,」KANON 出演",
-   "url": "https://starglow.tokyo/news/media/1655/",
-   "source": "starglow_news",
+   "title": "THE TIME,（TBS） ※7:20頃出演",
+   "url": "https://www.tbs.co.jp/thetime_tbs/",
+   "source": "bmsg_calendar",
    "artists": [
     "STARGLOW"
    ],
@@ -1116,7 +1242,7 @@
    "end": null,
    "all_day": false,
    "category": "tv",
-   "first_seen": "2026-12-06T22:30+09:00",
+   "first_seen": "2026-12-08T05:20+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -1286,22 +1412,22 @@
    "ticket_close": null
   },
   {
-   "id": "dunk_site:483f3be7bb",
-   "kind": "news",
-   "title": "D.U.N.K. 公式サイト更新：D.U.N.K. Showcase in Ariake Arena 2027 | 2027.3.20-22",
-   "url": "https://dunk.dance/",
-   "source": "dunk_site",
+   "all_day": false,
    "artists": [
     "BMSG"
    ],
-   "published": "2026-12-06T12:36+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "live",
+   "end": null,
    "first_seen": "2026-12-06T12:36+09:00",
+   "id": "dunk_site:483f3be7bb",
+   "kind": "news",
+   "published": "2026-12-06T12:36+09:00",
+   "source": "dunk_site",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "D.U.N.K. 公式サイト更新：D.U.N.K. Showcase in Ariake Arena 2027 | 2027.3.20-22",
+   "url": "https://dunk.dance/"
   },
   {
    "id": "befirst_youtube:Qkfdl-udUxA",
@@ -2601,40 +2727,40 @@
    "ticket_close": null
   },
   {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-11-27T22:44+09:00",
    "id": "mazzel_youtube:h53mbRBbFjI",
    "kind": "video",
-   "title": "MAZZEL COLOR #まぜいろRAN & YOUTEE | Dance Collaboration #RAN #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=h53mbRBbFjI",
-   "source": "mazzel_youtube",
-   "artists": [
-    "MAZZEL"
-   ],
    "published": "2026-11-27T22:44+09:00",
+   "source": "mazzel_youtube",
    "start": null,
-   "end": null,
-   "all_day": false,
-   "category": "video",
-   "first_seen": "2026-11-27T22:44+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MAZZEL COLOR #まぜいろRAN & YOUTEE | Dance Collaboration #RAN #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=h53mbRBbFjI"
   },
   {
-   "id": "mazzel_youtube:7PkLI-WeOiU",
-   "kind": "video",
-   "title": "RAN & YOUTEE | Dance Collaboration [MAZZEL COLOR #まぜいろ]",
-   "url": "https://www.youtube.com/watch?v=7PkLI-WeOiU",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-11-27T22:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-27T22:00+09:00",
+   "id": "mazzel_youtube:7PkLI-WeOiU",
+   "kind": "video",
+   "published": "2026-11-27T22:00+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "RAN & YOUTEE | Dance Collaboration [MAZZEL COLOR #まぜいろ]",
+   "url": "https://www.youtube.com/watch?v=7PkLI-WeOiU"
   },
   {
    "id": "befirst_news:https://befirst.tokyo/?p=7240",
@@ -3409,22 +3535,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_news:https://mazzel.tokyo/?p=5774#air",
-   "kind": "event",
-   "title": "日本テレビ「上田と女が吠える夜」",
-   "url": "https://mazzel.tokyo/media/5774/",
-   "source": "mazzel_news",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": null,
-   "start": "2026-11-18T21:00+09:00",
-   "end": "2026-11-18T22:00+09:00",
-   "all_day": false,
    "category": "tv",
+   "end": "2026-11-18T22:00+09:00",
    "first_seen": "2026-11-18T21:00+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5774#air",
+   "kind": "event",
+   "published": null,
+   "source": "mazzel_news",
+   "start": "2026-11-18T21:00+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "日本テレビ「上田と女が吠える夜」",
+   "url": "https://mazzel.tokyo/media/5774/"
   },
   {
    "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/59/",
@@ -3643,22 +3769,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_news:1570",
-   "kind": "news",
-   "title": "11/16(月)-11/22(日) 1st Album『Aurora』特大ビジュアルが全国OOH・交通広告に登場",
-   "url": "https://starglow.tokyo/news/media/1570/",
-   "source": "starglow_news",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-11-16T09:41+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "release",
+   "end": null,
    "first_seen": "2026-11-16T09:41+09:00",
+   "id": "starglow_news:1570",
+   "kind": "news",
+   "published": "2026-11-16T09:41+09:00",
+   "source": "starglow_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "11/16(月)-11/22(日) 1st Album『Aurora』特大ビジュアルが全国OOH・交通広告に登場",
+   "url": "https://starglow.tokyo/news/media/1570/"
   },
   {
    "all_day": false,
@@ -3949,22 +4075,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_news:https://mazzel.tokyo/?p=5774",
-   "kind": "news",
-   "title": "日本テレビ「上田と女が吠える夜」",
-   "url": "https://mazzel.tokyo/media/5774/",
-   "source": "mazzel_news",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-11-11T22:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "tv",
+   "end": null,
    "first_seen": "2026-11-11T22:30+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5774",
+   "kind": "news",
+   "published": "2026-11-11T22:30+09:00",
+   "source": "mazzel_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "日本テレビ「上田と女が吠える夜」",
+   "url": "https://mazzel.tokyo/media/5774/"
   },
   {
    "id": "hana_news:https://hana.b-rave.tokyo/?p=4261",
@@ -4024,22 +4150,22 @@
    "ticket_close": null
   },
   {
-   "id": "befirst_youtube:VkX3oC6g3h4",
-   "kind": "video",
-   "title": "BE:FIRST / NOW U KNOW -from TBS系「CDTVライブ！ライブ！」-",
-   "url": "https://www.youtube.com/watch?v=VkX3oC6g3h4",
-   "source": "befirst_youtube",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-11-10T19:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-10T19:00+09:00",
+   "id": "befirst_youtube:VkX3oC6g3h4",
+   "kind": "video",
+   "published": "2026-11-10T19:00+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "BE:FIRST / NOW U KNOW -from TBS系「CDTVライブ！ライブ！」-",
+   "url": "https://www.youtube.com/watch?v=VkX3oC6g3h4"
   },
   {
    "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/95/",
@@ -4200,6 +4326,24 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-11-06T21:59+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "befirst_youtube:FZPAd4q63ps",
+   "kind": "video",
+   "title": "BE:FIRST WORLD SHOWCASE 2026 ”WATCH ME” in ASIA ［Vlog #29］",
+   "url": "https://www.youtube.com/watch?v=FZPAd4q63ps",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-11-06T20:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-09T03:30+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
