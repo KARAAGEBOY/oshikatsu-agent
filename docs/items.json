@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:50+09:00",
+ "generated_at": "2026-12-10T06:03+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -437,6 +437,24 @@
    "ticket_close": null
   },
   {
+   "id": "starglow_stamen:2026-12-24",
+   "kind": "event",
+   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
+   "url": "https://www.joqr.co.jp/qr/program/stamen/",
+   "source": "starglow_stamen",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-25T01:00+09:00",
+   "end": "2026-12-25T01:30+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-10T06:03+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:054e17d0-4a8b-4858-8ff4-15df7be0efa1",
    "kind": "event",
    "title": "『HANA 1st TOUR 2026 “Born to Bloom”』プライムビデオ武道館公演配信",
@@ -451,6 +469,24 @@
    "all_day": true,
    "category": "live",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_thebase:2026-12-24",
+   "kind": "event",
+   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
+   "url": "https://www.tbsradio.jp/sg/",
+   "source": "starglow_thebase",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-24T22:00+09:00",
+   "end": "2026-12-24T22:55+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-10T06:03+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -1103,6 +1139,78 @@
    "ticket_close": null
   },
   {
+   "id": "befirst_youtube:AqZHoimtSNs",
+   "kind": "video",
+   "title": "BE:FIRST / Dance on Christmas -Behind The Scenes-",
+   "url": "https://www.youtube.com/watch?v=AqZHoimtSNs",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-12-09T20:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-10T06:03+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:mRGVTNRGcC8",
+   "kind": "video",
+   "title": "MAZZEL / Only You-from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\" #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=mRGVTNRGcC8",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-09T19:26+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-10T06:03+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_youtube:ev-g2L8oTI0",
+   "kind": "video",
+   "title": "Aurora with Choreographer #三浦大知 #STARGLOW #SG_Aurora",
+   "url": "https://www.youtube.com/watch?v=ev-g2L8oTI0",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-09T19:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-10T06:03+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "hana_youtube:NEO1UC6B1Dk",
+   "kind": "video",
+   "title": "Blue Jeans🩵💙 NAOKO with BABYMONSTER #RUKA  & #AHYEON #HANA #BlueJeans",
+   "url": "https://www.youtube.com/watch?v=NEO1UC6B1Dk",
+   "source": "hana_youtube",
+   "artists": [
+    "HANA"
+   ],
+   "published": "2026-12-09T18:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-10T06:03+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:9e14dd09-b29c-403a-9987-a9302248167d",
    "kind": "event",
    "title": "DayDay.（日本テレビ）",
@@ -1139,40 +1247,40 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
-   "artists": [
-    "MAZZEL"
-   ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-09T03:30+09:00",
    "id": "mazzel_youtube:-gc11IRQsWM",
    "kind": "video",
-   "published": "2026-12-08T21:48+09:00",
-   "source": "mazzel_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "MAZZEL / Only You-from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"- #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=-gc11IRQsWM"
-  },
-  {
-   "all_day": false,
+   "url": "https://www.youtube.com/watch?v=-gc11IRQsWM",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
+   "published": "2026-12-08T21:48+09:00",
+   "start": null,
    "end": null,
+   "all_day": false,
+   "category": "video",
    "first_seen": "2026-12-09T03:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "mazzel_youtube:7ETzUN2mxS0",
    "kind": "video",
-   "published": "2026-12-08T21:00+09:00",
-   "source": "mazzel_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "MAZZEL / Only You -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"-",
-   "url": "https://www.youtube.com/watch?v=7ETzUN2mxS0"
+   "url": "https://www.youtube.com/watch?v=7ETzUN2mxS0",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-08T21:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-09T03:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
   },
   {
    "id": "starglow_news:1656",
@@ -1283,22 +1391,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:VOsU7Ze8lLM",
+   "kind": "video",
+   "title": "冬がやってきたね⛄️ #NAOYA #HAYATO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=VOsU7Ze8lLM",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-07T22:30+09:00",
-   "id": "mazzel_youtube:VOsU7Ze8lLM",
-   "kind": "video",
    "published": "2026-12-07T18:05+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-07T22:30+09:00",
    "ticket_open": null,
-   "title": "冬がやってきたね⛄️ #NAOYA #HAYATO #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=VOsU7Ze8lLM"
+   "ticket_close": null
   },
   {
    "id": "bmsg_calendar:26b695bf-e70c-4177-983d-a6cdea5dbac8",
@@ -1356,22 +1464,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:oSQZnj-IiQs",
+   "kind": "video",
+   "title": "僕をあげるよ #Touch #MAZZEL_Touch #EIKI #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=oSQZnj-IiQs",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-06T20:40+09:00",
-   "id": "mazzel_youtube:oSQZnj-IiQs",
-   "kind": "video",
    "published": "2026-12-06T20:26+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-06T20:40+09:00",
    "ticket_open": null,
-   "title": "僕をあげるよ #Touch #MAZZEL_Touch #EIKI #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=oSQZnj-IiQs"
+   "ticket_close": null
   },
   {
    "id": "bmsg_news:https://bmsg.tokyo/?p=6415",
@@ -1394,22 +1502,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "starglow_youtube:vUsB55Xsz70",
+   "kind": "video",
+   "title": "STARGLOW ‘Aurora’ TBS系「CDTVライブ！ライブ！」 #CDTVライブライブ  #CDTV #STARGLOW #SG_Aurora",
+   "url": "https://www.youtube.com/watch?v=vUsB55Xsz70",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-06T18:00+09:00",
-   "id": "starglow_youtube:vUsB55Xsz70",
-   "kind": "video",
    "published": "2026-12-06T18:00+09:00",
-   "source": "starglow_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-06T18:00+09:00",
    "ticket_open": null,
-   "title": "STARGLOW ‘Aurora’ TBS系「CDTVライブ！ライブ！」 #CDTVライブライブ  #CDTV #STARGLOW #SG_Aurora",
-   "url": "https://www.youtube.com/watch?v=vUsB55Xsz70"
+   "ticket_close": null
   },
   {
    "all_day": false,
@@ -1430,22 +1538,22 @@
    "url": "https://dunk.dance/"
   },
   {
-   "all_day": false,
+   "id": "befirst_youtube:Qkfdl-udUxA",
+   "kind": "video",
+   "title": "BE:FIRST / Dance on Christmas -Music Video-",
+   "url": "https://www.youtube.com/watch?v=Qkfdl-udUxA",
+   "source": "befirst_youtube",
    "artists": [
     "BE:FIRST"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-06T12:00+09:00",
-   "id": "befirst_youtube:Qkfdl-udUxA",
-   "kind": "video",
    "published": "2026-12-06T12:00+09:00",
-   "source": "befirst_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-06T12:00+09:00",
    "ticket_open": null,
-   "title": "BE:FIRST / Dance on Christmas -Music Video-",
-   "url": "https://www.youtube.com/watch?v=Qkfdl-udUxA"
+   "ticket_close": null
   },
   {
    "id": "bmsg_calendar:6017b294-45ef-4aac-98ab-8f6474666f6d",
@@ -1502,22 +1610,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "befirst_youtube:h2iX3etsPMY",
+   "kind": "video",
+   "title": "BE:FIRST 海外ドキュメンタリー \"J-POP DREAM\"  Teaser2",
+   "url": "https://www.youtube.com/watch?v=h2iX3etsPMY",
+   "source": "befirst_youtube",
    "artists": [
     "BE:FIRST"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-05T23:30+09:00",
-   "id": "befirst_youtube:h2iX3etsPMY",
-   "kind": "video",
    "published": "2026-12-05T23:30+09:00",
-   "source": "befirst_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-05T23:30+09:00",
    "ticket_open": null,
-   "title": "BE:FIRST 海外ドキュメンタリー \"J-POP DREAM\"  Teaser2",
-   "url": "https://www.youtube.com/watch?v=h2iX3etsPMY"
+   "ticket_close": null
   },
   {
    "id": "bmsg_calendar:832288f0-d940-4b0b-9ace-eedd158d7d00",
@@ -1574,40 +1682,40 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "starglow_youtube:VPiwDZD9AYQ",
+   "kind": "video",
+   "title": "HIROSHIMA CONTI-NeW FeS 2026 THANK YOU✨ #continewfes #コンフェス #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=VPiwDZD9AYQ",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-05T20:00+09:00",
-   "id": "starglow_youtube:VPiwDZD9AYQ",
-   "kind": "video",
    "published": "2026-12-05T20:00+09:00",
-   "source": "starglow_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-05T20:00+09:00",
    "ticket_open": null,
-   "title": "HIROSHIMA CONTI-NeW FeS 2026 THANK YOU✨ #continewfes #コンフェス #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=VPiwDZD9AYQ"
+   "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:5MhYAPf7Eo0",
+   "kind": "video",
+   "title": "#MAZZEL_Touch w/ #武藤潤 さん #原因は自分にある。 ありがとうございました💍#EIKI #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=5MhYAPf7Eo0",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-05T19:06+09:00",
-   "id": "mazzel_youtube:5MhYAPf7Eo0",
-   "kind": "video",
    "published": "2026-12-05T19:06+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-05T19:06+09:00",
    "ticket_open": null,
-   "title": "#MAZZEL_Touch w/ #武藤潤 さん #原因は自分にある。 ありがとうございました💍#EIKI #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=5MhYAPf7Eo0"
+   "ticket_close": null
   },
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5794",
@@ -1646,22 +1754,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "hana_youtube:u_FcGGNGV8c",
+   "kind": "video",
+   "title": "Slidin' KOHARU with ILLIT YUNAH #ILLIT #YUNAH #HANA #Slidin",
+   "url": "https://www.youtube.com/watch?v=u_FcGGNGV8c",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-04T19:30+09:00",
-   "id": "hana_youtube:u_FcGGNGV8c",
-   "kind": "video",
    "published": "2026-12-04T19:30+09:00",
-   "source": "hana_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-04T19:30+09:00",
    "ticket_open": null,
-   "title": "Slidin' KOHARU with ILLIT YUNAH #ILLIT #YUNAH #HANA #Slidin",
-   "url": "https://www.youtube.com/watch?v=u_FcGGNGV8c"
+   "ticket_close": null
   },
   {
    "id": "starglow_news:1645",
@@ -1718,40 +1826,40 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
-   "artists": [
-    "STARGLOW"
-   ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-04T18:34+09:00",
    "id": "starglow_youtube:IaTt_a4sSDo",
    "kind": "video",
-   "published": "2026-12-04T18:34+09:00",
-   "source": "starglow_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "BMSG FES’26 Vlog [STALOG #34] #STALOG #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=IaTt_a4sSDo"
-  },
-  {
-   "all_day": false,
+   "url": "https://www.youtube.com/watch?v=IaTt_a4sSDo",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
+   "published": "2026-12-04T18:34+09:00",
+   "start": null,
    "end": null,
-   "first_seen": "2026-12-04T18:30+09:00",
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-04T18:34+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "starglow_youtube:fNCfM3wROW0",
    "kind": "video",
-   "published": "2026-12-04T18:30+09:00",
-   "source": "starglow_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "BMSG FES’26  Vlog [STALOG#34]",
-   "url": "https://www.youtube.com/watch?v=fNCfM3wROW0"
+   "url": "https://www.youtube.com/watch?v=fNCfM3wROW0",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-04T18:30+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-04T18:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
   },
   {
    "id": "bmsg_calendar:ca527eef-3dd4-41dc-8f38-7c55708a0636",
@@ -1790,22 +1898,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:KH8uRJ2Sg3Y",
+   "kind": "video",
+   "title": "#MAZZEL_Touch w/ #SOJUNGHWAN さん #TREASURE 中学生からの夢が叶いました！ありがとうございました💎#RYUKI #HAYATO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=KH8uRJ2Sg3Y",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-04T12:42+09:00",
-   "id": "mazzel_youtube:KH8uRJ2Sg3Y",
-   "kind": "video",
    "published": "2026-12-04T12:42+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-04T12:42+09:00",
    "ticket_open": null,
-   "title": "#MAZZEL_Touch w/ #SOJUNGHWAN さん #TREASURE 中学生からの夢が叶いました！ありがとうございました💎#RYUKI #HAYATO #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=KH8uRJ2Sg3Y"
+   "ticket_close": null
   },
   {
    "id": "bmsg_calendar:e34dc88d-1d33-40b5-a868-8be77a72ef13",
@@ -1898,22 +2006,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:08KxWL43Kl8",
+   "kind": "video",
+   "title": "Ep.77 | 【ピンチ】8人で揃えろ！激ムズポーズ一致ゲーム【なんか起きそう】[MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=08KxWL43Kl8",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-03T14:25+09:00",
-   "id": "mazzel_youtube:08KxWL43Kl8",
-   "kind": "video",
    "published": "2026-12-03T14:25+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-03T14:25+09:00",
    "ticket_open": null,
-   "title": "Ep.77 | 【ピンチ】8人で揃えろ！激ムズポーズ一致ゲーム【なんか起きそう】[MAZZEL ROOM #まぜべや 🛋️]",
-   "url": "https://www.youtube.com/watch?v=08KxWL43Kl8"
+   "ticket_close": null
   },
   {
    "id": "starglow_news:1641",
@@ -2060,22 +2168,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:gqaa7AdF764",
+   "kind": "video",
+   "title": "#MAZZEL_Touch w/ #SEITA さん #HYUI さん #NEXZ ありがとうございました✨#NAOYA #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=gqaa7AdF764",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-02T18:36+09:00",
-   "id": "mazzel_youtube:gqaa7AdF764",
-   "kind": "video",
    "published": "2026-12-02T18:36+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-02T18:36+09:00",
    "ticket_open": null,
-   "title": "#MAZZEL_Touch w/ #SEITA さん #HYUI さん #NEXZ ありがとうございました✨#NAOYA #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=gqaa7AdF764"
+   "ticket_close": null
   },
   {
    "id": "bmsg_calendar:8ca1f7c1-e6e3-43a9-9651-f5356424c86e",
@@ -2096,40 +2204,40 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "starglow_youtube:lgTqOjN2fw8",
+   "kind": "video",
+   "title": "一年越しの勝負だ！Slidin対決💪#MOMOKA #HANA #KANON #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=lgTqOjN2fw8",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-02T18:00+09:00",
-   "id": "starglow_youtube:lgTqOjN2fw8",
-   "kind": "video",
    "published": "2026-12-02T18:00+09:00",
-   "source": "starglow_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-02T18:00+09:00",
    "ticket_open": null,
-   "title": "一年越しの勝負だ！Slidin対決💪#MOMOKA #HANA #KANON #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=lgTqOjN2fw8"
+   "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:j12U22FAHcE",
+   "kind": "video",
+   "title": "[ Official Fan Club \"MUZEUM\"🏛️ ] #MUZEUM オリジナル動画コンテンツ [ MZ BASE - 023 ] 公開中☑️",
+   "url": "https://www.youtube.com/watch?v=j12U22FAHcE",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-02T15:18+09:00",
-   "id": "mazzel_youtube:j12U22FAHcE",
-   "kind": "video",
    "published": "2026-12-02T15:18+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-02T15:18+09:00",
    "ticket_open": null,
-   "title": "[ Official Fan Club \"MUZEUM\"🏛️ ] #MUZEUM オリジナル動画コンテンツ [ MZ BASE - 023 ] 公開中☑️",
-   "url": "https://www.youtube.com/watch?v=j12U22FAHcE"
+   "ticket_close": null
   },
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5792",
@@ -2186,58 +2294,58 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "befirst_youtube:iiA8qjRihzU",
+   "kind": "video",
+   "title": "BE:FIRST / 5th Anniversary DOME TOUR 2027 OFFICIAL MERCHANDISE！ [You're My \"BESTY\" #76]",
+   "url": "https://www.youtube.com/watch?v=iiA8qjRihzU",
+   "source": "befirst_youtube",
    "artists": [
     "BE:FIRST"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-01T20:00+09:00",
-   "id": "befirst_youtube:iiA8qjRihzU",
-   "kind": "video",
    "published": "2026-12-01T20:00+09:00",
-   "source": "befirst_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-01T20:00+09:00",
    "ticket_open": null,
-   "title": "BE:FIRST / 5th Anniversary DOME TOUR 2027 OFFICIAL MERCHANDISE！ [You're My \"BESTY\" #76]",
-   "url": "https://www.youtube.com/watch?v=iiA8qjRihzU"
+   "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "starglow_youtube:ktJvI5Qukjk",
+   "kind": "video",
+   "title": "STARGLOW / Aurora [TBS系「CDTVライブ！ライブ！」]",
+   "url": "https://www.youtube.com/watch?v=ktJvI5Qukjk",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-01T20:00+09:00",
-   "id": "starglow_youtube:ktJvI5Qukjk",
-   "kind": "video",
    "published": "2026-12-01T20:00+09:00",
-   "source": "starglow_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-01T20:00+09:00",
    "ticket_open": null,
-   "title": "STARGLOW / Aurora [TBS系「CDTVライブ！ライブ！」]",
-   "url": "https://www.youtube.com/watch?v=ktJvI5Qukjk"
+   "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "befirst_youtube:mJ6j7sxsuyE",
+   "kind": "video",
+   "title": "Let’s dance with #ILLIT 🎄 #YUNAH #MINJU #BF_DanceonChristmas #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=mJ6j7sxsuyE",
+   "source": "befirst_youtube",
    "artists": [
     "BE:FIRST"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-01T19:29+09:00",
-   "id": "befirst_youtube:mJ6j7sxsuyE",
-   "kind": "video",
    "published": "2026-12-01T19:29+09:00",
-   "source": "befirst_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-01T19:29+09:00",
    "ticket_open": null,
-   "title": "Let’s dance with #ILLIT 🎄 #YUNAH #MINJU #BF_DanceonChristmas #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=mJ6j7sxsuyE"
+   "ticket_close": null
   },
   {
    "id": "starglow_news:1635",
@@ -2276,22 +2384,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:a9VrIrduJX0",
+   "kind": "video",
+   "title": "Ep.76 | 【誰？】鋭い質問で正体を暴け！私は誰ですかゲーム！[MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=a9VrIrduJX0",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-12-01T15:38+09:00",
-   "id": "mazzel_youtube:a9VrIrduJX0",
-   "kind": "video",
    "published": "2026-12-01T15:38+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-01T15:38+09:00",
    "ticket_open": null,
-   "title": "Ep.76 | 【誰？】鋭い質問で正体を暴け！私は誰ですかゲーム！[MAZZEL ROOM #まぜべや 🛋️]",
-   "url": "https://www.youtube.com/watch?v=a9VrIrduJX0"
+   "ticket_close": null
   },
   {
    "id": "hana_news:https://hana.b-rave.tokyo/?p=4338",
@@ -2312,58 +2420,58 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
-   "artists": [
-    "BE:FIRST"
-   ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-30T21:19+09:00",
    "id": "befirst_youtube:3VUEX7dyro0",
    "kind": "video",
-   "published": "2026-11-30T21:19+09:00",
-   "source": "befirst_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "Dance on Christmas🎄 #BF_DanceonChristmas #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=3VUEX7dyro0"
-  },
-  {
-   "all_day": false,
+   "url": "https://www.youtube.com/watch?v=3VUEX7dyro0",
+   "source": "befirst_youtube",
    "artists": [
     "BE:FIRST"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-30T21:00+09:00",
-   "id": "befirst_youtube:76DPG3fOg90",
-   "kind": "video",
-   "published": "2026-11-30T21:00+09:00",
-   "source": "befirst_youtube",
+   "published": "2026-11-30T21:19+09:00",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-30T21:19+09:00",
    "ticket_open": null,
-   "title": "BE:FIRST / Dance on Christmas -Teaser-",
-   "url": "https://www.youtube.com/watch?v=76DPG3fOg90"
+   "ticket_close": null
   },
   {
+   "id": "befirst_youtube:76DPG3fOg90",
+   "kind": "video",
+   "title": "BE:FIRST / Dance on Christmas -Teaser-",
+   "url": "https://www.youtube.com/watch?v=76DPG3fOg90",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-11-30T21:00+09:00",
+   "start": null,
+   "end": null,
    "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-30T21:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "hana_youtube:1zK8m3hPjjQ",
+   "kind": "video",
+   "title": "Slidin -Choreography Video-",
+   "url": "https://www.youtube.com/watch?v=1zK8m3hPjjQ",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-30T21:00+09:00",
-   "id": "hana_youtube:1zK8m3hPjjQ",
-   "kind": "video",
    "published": "2026-11-30T21:00+09:00",
-   "source": "hana_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-30T21:00+09:00",
    "ticket_open": null,
-   "title": "Slidin -Choreography Video-",
-   "url": "https://www.youtube.com/watch?v=1zK8m3hPjjQ"
+   "ticket_close": null
   },
   {
    "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/107/",
@@ -2402,22 +2510,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:FRSmyamDiX4",
+   "kind": "video",
+   "title": "#MAZZEL_Touch w/ #YURA さん #KO1KEYZ ありがとうございました🌟#EIKI #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=FRSmyamDiX4",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-30T19:08+09:00",
-   "id": "mazzel_youtube:FRSmyamDiX4",
-   "kind": "video",
    "published": "2026-11-30T19:08+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-30T19:08+09:00",
    "ticket_open": null,
-   "title": "#MAZZEL_Touch w/ #YURA さん #KO1KEYZ ありがとうございました🌟#EIKI #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=FRSmyamDiX4"
+   "ticket_close": null
   },
   {
    "id": "hana_news:https://hana.b-rave.tokyo/?p=4287#air",
@@ -2456,58 +2564,58 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
-   "artists": [
-    "BE:FIRST"
-   ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-30T00:28+09:00",
    "id": "befirst_youtube:XiJIOtH0_vE",
    "kind": "video",
-   "published": "2026-11-30T00:28+09:00",
-   "source": "befirst_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "BE:FIRST 'Dance on Christmas' OUT NOW 🎄 #BF_DanceonChristmas #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=XiJIOtH0_vE"
-  },
-  {
-   "all_day": false,
+   "url": "https://www.youtube.com/watch?v=XiJIOtH0_vE",
+   "source": "befirst_youtube",
    "artists": [
     "BE:FIRST"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-30T00:00+09:00",
-   "id": "befirst_youtube:_Rz0ShPAyhE",
-   "kind": "video",
-   "published": "2026-11-30T00:00+09:00",
-   "source": "befirst_youtube",
+   "published": "2026-11-30T00:28+09:00",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-30T00:28+09:00",
    "ticket_open": null,
-   "title": "BE:FIRST / Dance on Christmas -Lyric Video-",
-   "url": "https://www.youtube.com/watch?v=_Rz0ShPAyhE"
+   "ticket_close": null
   },
   {
+   "id": "befirst_youtube:_Rz0ShPAyhE",
+   "kind": "video",
+   "title": "BE:FIRST / Dance on Christmas -Lyric Video-",
+   "url": "https://www.youtube.com/watch?v=_Rz0ShPAyhE",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-11-30T00:00+09:00",
+   "start": null,
+   "end": null,
    "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-30T00:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_youtube:ynf3IoxTYHE",
+   "kind": "video",
+   "title": "DriesとかYohjiが似合う大人になりたい#ootd #fashion #yohjiyamamoto #ruisoutfit #RUI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-29T20:00+09:00",
-   "id": "starglow_youtube:ynf3IoxTYHE",
-   "kind": "video",
    "published": "2026-11-29T20:00+09:00",
-   "source": "starglow_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-29T20:00+09:00",
    "ticket_open": null,
-   "title": "DriesとかYohjiが似合う大人になりたい#ootd #fashion #yohjiyamamoto #ruisoutfit #RUI #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
+   "ticket_close": null
   },
   {
    "id": "bmsg_news:https://bmsg.tokyo/?p=6400",
@@ -2528,22 +2636,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:BgIzCbujMZE",
+   "kind": "video",
+   "title": "#MAZZEL_Touch w/ #MAI さん #izna ありがとうございました💫#HAYATO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=BgIzCbujMZE",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-29T13:27+09:00",
-   "id": "mazzel_youtube:BgIzCbujMZE",
-   "kind": "video",
    "published": "2026-11-29T13:27+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-29T13:27+09:00",
    "ticket_open": null,
-   "title": "#MAZZEL_Touch w/ #MAI さん #izna ありがとうございました💫#HAYATO #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=BgIzCbujMZE"
+   "ticket_close": null
   },
   {
    "id": "millionbillion:2026-11-28",
@@ -2582,58 +2690,58 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:Va0urkXltuQ",
+   "kind": "video",
+   "title": "Ep.77 | 【ピンチ】8人で揃えろ！激ムズポーズ一致ゲーム【なんか起きそう】[MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=Va0urkXltuQ",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-28T21:00+09:00",
-   "id": "mazzel_youtube:Va0urkXltuQ",
-   "kind": "video",
    "published": "2026-11-28T21:00+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-28T21:00+09:00",
    "ticket_open": null,
-   "title": "Ep.77 | 【ピンチ】8人で揃えろ！激ムズポーズ一致ゲーム【なんか起きそう】[MAZZEL ROOM #まぜべや 🛋️]",
-   "url": "https://www.youtube.com/watch?v=Va0urkXltuQ"
+   "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "starglow_youtube:ZLDDTpwVJrU",
+   "kind": "video",
+   "title": "swag🔥 #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=ZLDDTpwVJrU",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-28T20:00+09:00",
-   "id": "starglow_youtube:ZLDDTpwVJrU",
-   "kind": "video",
    "published": "2026-11-28T20:00+09:00",
-   "source": "starglow_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-28T20:00+09:00",
    "ticket_open": null,
-   "title": "swag🔥 #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=ZLDDTpwVJrU"
+   "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "mazzel_youtube:Yu1tTUZ8WZY",
+   "kind": "video",
+   "title": "MAZZEL / Touch -Special Live Performance- #MAZZEL_Touch #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=Yu1tTUZ8WZY",
+   "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-28T18:40+09:00",
-   "id": "mazzel_youtube:Yu1tTUZ8WZY",
-   "kind": "video",
    "published": "2026-11-28T18:40+09:00",
-   "source": "mazzel_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-28T18:40+09:00",
    "ticket_open": null,
-   "title": "MAZZEL / Touch -Special Live Performance- #MAZZEL_Touch #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=Yu1tTUZ8WZY"
+   "ticket_close": null
   },
   {
    "all_day": false,
@@ -3031,22 +3139,22 @@
    "ticket_close": "2026-12-10T23:59+09:00"
   },
   {
-   "all_day": false,
+   "id": "starglow_youtube:8rS8wjdvr8U",
+   "kind": "video",
+   "title": "STARGLOW / Aurora -Dance Practice-",
+   "url": "https://www.youtube.com/watch?v=8rS8wjdvr8U",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-24T18:00+09:00",
-   "id": "starglow_youtube:8rS8wjdvr8U",
-   "kind": "video",
    "published": "2026-11-24T18:00+09:00",
-   "source": "starglow_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-24T18:00+09:00",
    "ticket_open": null,
-   "title": "STARGLOW / Aurora -Dance Practice-",
-   "url": "https://www.youtube.com/watch?v=8rS8wjdvr8U"
+   "ticket_close": null
   },
   {
    "id": "starglow_news:1617",
@@ -3067,22 +3175,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "dunk_youtube:qtBsLCSRPrg",
+   "kind": "video",
+   "title": "「D.U.N.K. in the City」の幕開け #SKYHI #D_U_N_K_",
+   "url": "https://www.youtube.com/watch?v=qtBsLCSRPrg",
+   "source": "dunk_youtube",
    "artists": [
     "BMSG"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-23T20:00+09:00",
-   "id": "dunk_youtube:qtBsLCSRPrg",
-   "kind": "video",
    "published": "2026-11-23T20:00+09:00",
-   "source": "dunk_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-23T20:00+09:00",
    "ticket_open": null,
-   "title": "「D.U.N.K. in the City」の幕開け #SKYHI #D_U_N_K_",
-   "url": "https://www.youtube.com/watch?v=qtBsLCSRPrg"
+   "ticket_close": null
   },
   {
    "id": "starglow_news:1609",
@@ -3103,40 +3211,40 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
-   "artists": [
-    "STARGLOW"
-   ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-22T20:00+09:00",
    "id": "starglow_youtube:S8FrU_XCc48",
    "kind": "video",
-   "published": "2026-11-22T20:00+09:00",
-   "source": "starglow_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "5 Looks, 5 Styles #anan 2520号 #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=S8FrU_XCc48"
-  },
-  {
-   "all_day": false,
+   "url": "https://www.youtube.com/watch?v=S8FrU_XCc48",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
+   "published": "2026-11-22T20:00+09:00",
+   "start": null,
    "end": null,
-   "first_seen": "2026-11-22T16:00+09:00",
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-22T20:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "starglow_youtube:YdQsmrMEcVU",
    "kind": "video",
-   "published": "2026-11-22T16:00+09:00",
-   "source": "starglow_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "anan Behind🎥 #anan 2520号 #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=YdQsmrMEcVU"
+   "url": "https://www.youtube.com/watch?v=YdQsmrMEcVU",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-11-22T16:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-22T16:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
   },
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5783",
@@ -3175,22 +3283,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "starglow_youtube:VzSQDlnG1T8",
+   "kind": "video",
+   "title": "no fashion no life #QJ_Monologue #RUI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=VzSQDlnG1T8",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-21T18:30+09:00",
-   "id": "starglow_youtube:VzSQDlnG1T8",
-   "kind": "video",
    "published": "2026-11-21T18:30+09:00",
-   "source": "starglow_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-21T18:30+09:00",
    "ticket_open": null,
-   "title": "no fashion no life #QJ_Monologue #RUI #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=VzSQDlnG1T8"
+   "ticket_close": null
   },
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5778#air",
@@ -3211,22 +3319,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "starglow_youtube:_X3HV5kGFV8",
+   "kind": "video",
+   "title": "Quick Japan Monologue Behind🎥 #QJ_Monologue #RUI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=_X3HV5kGFV8",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-21T14:00+09:00",
-   "id": "starglow_youtube:_X3HV5kGFV8",
-   "kind": "video",
    "published": "2026-11-21T14:00+09:00",
-   "source": "starglow_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-21T14:00+09:00",
    "ticket_open": null,
-   "title": "Quick Japan Monologue Behind🎥 #QJ_Monologue #RUI #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=_X3HV5kGFV8"
+   "ticket_close": null
   },
   {
    "id": "starglow_news:1595#air",
@@ -3301,40 +3409,40 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "hana_youtube:VFIxQK1TjOE",
+   "kind": "video",
+   "title": "HANA / Slidin - Performance Video-",
+   "url": "https://www.youtube.com/watch?v=VFIxQK1TjOE",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-20T22:00+09:00",
-   "id": "hana_youtube:VFIxQK1TjOE",
-   "kind": "video",
    "published": "2026-11-20T22:00+09:00",
-   "source": "hana_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-20T22:00+09:00",
    "ticket_open": null,
-   "title": "HANA / Slidin - Performance Video-",
-   "url": "https://www.youtube.com/watch?v=VFIxQK1TjOE"
+   "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "starglow_youtube:BebAh3kjNms",
+   "kind": "video",
+   "title": "#ファッショニスタ #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=BebAh3kjNms",
+   "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-20T22:00+09:00",
-   "id": "starglow_youtube:BebAh3kjNms",
-   "kind": "video",
    "published": "2026-11-20T22:00+09:00",
-   "source": "starglow_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-20T22:00+09:00",
    "ticket_open": null,
-   "title": "#ファッショニスタ #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=BebAh3kjNms"
+   "ticket_close": null
   },
   {
    "id": "befirst_news:https://befirst.tokyo/?p=7217#air",
@@ -3445,22 +3553,22 @@
    "url": "https://www.youtube.com/watch?v=ZUYrpX3uldg"
   },
   {
-   "all_day": false,
+   "id": "hana_youtube:JaRV2-ptQU8",
+   "kind": "video",
+   "title": "Slidin Performance Videoon YouTube #HANA #Slidin",
+   "url": "https://www.youtube.com/watch?v=JaRV2-ptQU8",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-20T17:10+09:00",
-   "id": "hana_youtube:JaRV2-ptQU8",
-   "kind": "video",
    "published": "2026-11-20T17:10+09:00",
-   "source": "hana_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-20T17:10+09:00",
    "ticket_open": null,
-   "title": "Slidin Performance Videoon YouTube #HANA #Slidin",
-   "url": "https://www.youtube.com/watch?v=JaRV2-ptQU8"
+   "ticket_close": null
   },
   {
    "id": "hana_news:https://hana.b-rave.tokyo/?p=4292",
@@ -3481,22 +3589,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "dunk_youtube:NwQE7RpF-tE",
+   "kind": "video",
+   "title": "1カットで描く音楽番組「D.U.N.K. in the City」#AyumuImazu #ONEOREIGHT  #MAZZEL｜11/21(土)14:30～放送📡",
+   "url": "https://www.youtube.com/watch?v=NwQE7RpF-tE",
+   "source": "dunk_youtube",
    "artists": [
     "BMSG"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-19T21:00+09:00",
-   "id": "dunk_youtube:NwQE7RpF-tE",
-   "kind": "video",
    "published": "2026-11-19T21:00+09:00",
-   "source": "dunk_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-19T21:00+09:00",
    "ticket_open": null,
-   "title": "1カットで描く音楽番組「D.U.N.K. in the City」#AyumuImazu #ONEOREIGHT  #MAZZEL｜11/21(土)14:30～放送📡",
-   "url": "https://www.youtube.com/watch?v=NwQE7RpF-tE"
+   "ticket_close": null
   },
   {
    "id": "starglow_news:1595",
@@ -3517,22 +3625,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "dunk_youtube:Jc_RJFhyOtc",
+   "kind": "video",
+   "title": "1カットで描く音楽番組「𝗗.𝗨.𝗡.𝗞. 𝗶𝗻 𝘁𝗵𝗲 𝗖𝗶𝘁𝘆」11/21(土)14:30～ 放送📺",
+   "url": "https://www.youtube.com/watch?v=Jc_RJFhyOtc",
+   "source": "dunk_youtube",
    "artists": [
     "BMSG"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-18T21:30+09:00",
-   "id": "dunk_youtube:Jc_RJFhyOtc",
-   "kind": "video",
    "published": "2026-11-18T21:30+09:00",
-   "source": "dunk_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-18T21:30+09:00",
    "ticket_open": null,
-   "title": "1カットで描く音楽番組「𝗗.𝗨.𝗡.𝗞. 𝗶𝗻 𝘁𝗵𝗲 𝗖𝗶𝘁𝘆」11/21(土)14:30～ 放送📺",
-   "url": "https://www.youtube.com/watch?v=Jc_RJFhyOtc"
+   "ticket_close": null
   },
   {
    "all_day": false,
@@ -3589,40 +3697,40 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
-   "artists": [
-    "HANA"
-   ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-18T16:35+09:00",
    "id": "hana_youtube:1PMYztQq4wo",
    "kind": "video",
-   "published": "2026-11-18T16:35+09:00",
-   "source": "hana_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "Blue Jeans🩵💙 MAHINA with TUIDE SAKI #TUIDE #SAKI #HANA #BlueJeans #MAHINA",
-   "url": "https://www.youtube.com/watch?v=1PMYztQq4wo"
-  },
-  {
-   "all_day": false,
+   "url": "https://www.youtube.com/watch?v=1PMYztQq4wo",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
+   "published": "2026-11-18T16:35+09:00",
+   "start": null,
    "end": null,
-   "first_seen": "2026-11-17T21:30+09:00",
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-18T16:35+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "hana_youtube:k13gpk0UCg0",
    "kind": "video",
-   "published": "2026-11-17T21:30+09:00",
-   "source": "hana_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "LEE JISOO -Debut Vlog- on YouTube #LEEJISOO",
-   "url": "https://www.youtube.com/watch?v=k13gpk0UCg0"
+   "url": "https://www.youtube.com/watch?v=k13gpk0UCg0",
+   "source": "hana_youtube",
+   "artists": [
+    "HANA"
+   ],
+   "published": "2026-11-17T21:30+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-17T21:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
   },
   {
    "id": "starglow_news:1587",
@@ -3643,40 +3751,40 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "befirst_youtube:VUJDBi5PyBA",
+   "kind": "video",
+   "title": "BE:FIRST 'NOW U KNOW' #SOTA w/ #K #andTEAM #BF_NOWUKNOW #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=VUJDBi5PyBA",
+   "source": "befirst_youtube",
    "artists": [
     "BE:FIRST"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-17T19:08+09:00",
-   "id": "befirst_youtube:VUJDBi5PyBA",
-   "kind": "video",
    "published": "2026-11-17T19:08+09:00",
-   "source": "befirst_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-17T19:08+09:00",
    "ticket_open": null,
-   "title": "BE:FIRST 'NOW U KNOW' #SOTA w/ #K #andTEAM #BF_NOWUKNOW #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=VUJDBi5PyBA"
+   "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "hana_youtube:XAAnDKKHbIA",
+   "kind": "video",
+   "title": "LEE JISOO -Debut Vlog-",
+   "url": "https://www.youtube.com/watch?v=XAAnDKKHbIA",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-17T18:00+09:00",
-   "id": "hana_youtube:XAAnDKKHbIA",
-   "kind": "video",
    "published": "2026-11-17T18:00+09:00",
-   "source": "hana_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-17T18:00+09:00",
    "ticket_open": null,
-   "title": "LEE JISOO -Debut Vlog-",
-   "url": "https://www.youtube.com/watch?v=XAAnDKKHbIA"
+   "ticket_close": null
   },
   {
    "id": "starglow_news:1575",
@@ -3805,58 +3913,58 @@
    "url": "https://starglow.tokyo/news/music/1524/"
   },
   {
-   "all_day": false,
-   "artists": [
-    "BE:FIRST"
-   ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-15T19:07+09:00",
    "id": "befirst_youtube:jv8PhuN2voo",
    "kind": "video",
-   "published": "2026-11-15T19:07+09:00",
-   "source": "befirst_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "BE:FIRST 'NOW U KNOW' #LEO w/ #豆原一成 #JO1 #BF_NOWUKNOW #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=jv8PhuN2voo"
-  },
-  {
-   "all_day": false,
+   "url": "https://www.youtube.com/watch?v=jv8PhuN2voo",
+   "source": "befirst_youtube",
    "artists": [
     "BE:FIRST"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-14T20:00+09:00",
-   "id": "befirst_youtube:eixYdzoQ9Do",
-   "kind": "video",
-   "published": "2026-11-14T20:00+09:00",
-   "source": "befirst_youtube",
+   "published": "2026-11-15T19:07+09:00",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-15T19:07+09:00",
    "ticket_open": null,
-   "title": "BE:FIRST 'NOW U KNOW' #BE_4U #BF_NOWUKNOW #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=eixYdzoQ9Do"
+   "ticket_close": null
   },
   {
+   "id": "befirst_youtube:eixYdzoQ9Do",
+   "kind": "video",
+   "title": "BE:FIRST 'NOW U KNOW' #BE_4U #BF_NOWUKNOW #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=eixYdzoQ9Do",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-11-14T20:00+09:00",
+   "start": null,
+   "end": null,
    "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-14T20:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "hana_youtube:VGWWBdJmQFI",
+   "kind": "video",
+   "title": "JISOO🎥#HANA #Slidin#JISOO",
+   "url": "https://www.youtube.com/watch?v=VGWWBdJmQFI",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-14T15:30+09:00",
-   "id": "hana_youtube:VGWWBdJmQFI",
-   "kind": "video",
    "published": "2026-11-14T15:30+09:00",
-   "source": "hana_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-14T15:30+09:00",
    "ticket_open": null,
-   "title": "JISOO🎥#HANA #Slidin#JISOO",
-   "url": "https://www.youtube.com/watch?v=VGWWBdJmQFI"
+   "ticket_close": null
   },
   {
    "id": "hana_news:https://hana.b-rave.tokyo/?p=4265",
@@ -3877,58 +3985,58 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "hana_youtube:NTaTGGoNKN8",
+   "kind": "video",
+   "title": "NAOKO🎥 #HANA #Slidin #NAOKO",
+   "url": "https://www.youtube.com/watch?v=NTaTGGoNKN8",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-14T10:30+09:00",
-   "id": "hana_youtube:NTaTGGoNKN8",
-   "kind": "video",
    "published": "2026-11-14T10:30+09:00",
-   "source": "hana_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-14T10:30+09:00",
    "ticket_open": null,
-   "title": "NAOKO🎥 #HANA #Slidin #NAOKO",
-   "url": "https://www.youtube.com/watch?v=NTaTGGoNKN8"
+   "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "befirst_youtube:jowtVXRIKbE",
+   "kind": "video",
+   "title": "ステーキ定食 弱火でじっくり DC: RYUHEI(BE:FIRST) #HunterXHunter #dance #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=jowtVXRIKbE",
+   "source": "befirst_youtube",
    "artists": [
     "BE:FIRST"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-13T21:11+09:00",
-   "id": "befirst_youtube:jowtVXRIKbE",
-   "kind": "video",
    "published": "2026-11-13T21:11+09:00",
-   "source": "befirst_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-13T21:11+09:00",
    "ticket_open": null,
-   "title": "ステーキ定食 弱火でじっくり DC: RYUHEI(BE:FIRST) #HunterXHunter #dance #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=jowtVXRIKbE"
+   "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "hana_youtube:ZvA933nilLE",
+   "kind": "video",
+   "title": "2026年11月13日",
+   "url": "https://www.youtube.com/watch?v=ZvA933nilLE",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-13T20:30+09:00",
-   "id": "hana_youtube:ZvA933nilLE",
-   "kind": "video",
    "published": "2026-11-13T20:30+09:00",
-   "source": "hana_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-13T20:30+09:00",
    "ticket_open": null,
-   "title": "2026年11月13日",
-   "url": "https://www.youtube.com/watch?v=ZvA933nilLE"
+   "ticket_close": null
   },
   {
    "id": "befirst_news:https://befirst.tokyo/?p=7217",
@@ -3949,22 +4057,22 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
+   "id": "hana_youtube:XzkUsCOqR9c",
+   "kind": "video",
+   "title": "KOHARU🎥#HANA #Slidin#KOHARU",
+   "url": "https://www.youtube.com/watch?v=XzkUsCOqR9c",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-13T16:00+09:00",
-   "id": "hana_youtube:XzkUsCOqR9c",
-   "kind": "video",
    "published": "2026-11-13T16:00+09:00",
-   "source": "hana_youtube",
    "start": null,
-   "ticket_close": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-13T16:00+09:00",
    "ticket_open": null,
-   "title": "KOHARU🎥#HANA #Slidin#KOHARU",
-   "url": "https://www.youtube.com/watch?v=XzkUsCOqR9c"
+   "ticket_close": null
   },
   {
    "id": "hana_news:https://hana.b-rave.tokyo/?p=4269",
@@ -4003,58 +4111,58 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
-   "artists": [
-    "HANA"
-   ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-13T10:30+09:00",
    "id": "hana_youtube:_T9u5ZNr41w",
    "kind": "video",
-   "published": "2026-11-13T10:30+09:00",
-   "source": "hana_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "MAHINA🎥#HANA #Slidin #MAHINA",
-   "url": "https://www.youtube.com/watch?v=_T9u5ZNr41w"
-  },
-  {
-   "all_day": false,
+   "url": "https://www.youtube.com/watch?v=_T9u5ZNr41w",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
+   "published": "2026-11-13T10:30+09:00",
+   "start": null,
    "end": null,
-   "first_seen": "2026-11-12T20:30+09:00",
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-13T10:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "hana_youtube:j_gri_uS-Os",
    "kind": "video",
-   "published": "2026-11-12T20:30+09:00",
-   "source": "hana_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "YURI🎥 #HANA #Slidin #YURI",
-   "url": "https://www.youtube.com/watch?v=j_gri_uS-Os"
-  },
-  {
-   "all_day": false,
+   "url": "https://www.youtube.com/watch?v=j_gri_uS-Os",
+   "source": "hana_youtube",
    "artists": [
     "HANA"
    ],
-   "category": "video",
+   "published": "2026-11-12T20:30+09:00",
+   "start": null,
    "end": null,
-   "first_seen": "2026-11-12T16:00+09:00",
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-12T20:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "hana_youtube:gyLHkfbEgQU",
    "kind": "video",
-   "published": "2026-11-12T16:00+09:00",
-   "source": "hana_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "CHIKA🎥 #HANA #Slidin #CHIKA",
-   "url": "https://www.youtube.com/watch?v=gyLHkfbEgQU"
+   "url": "https://www.youtube.com/watch?v=gyLHkfbEgQU",
+   "source": "hana_youtube",
+   "artists": [
+    "HANA"
+   ],
+   "published": "2026-11-12T16:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-12T16:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
   },
   {
    "all_day": false,
@@ -4222,40 +4330,40 @@
    "ticket_close": null
   },
   {
-   "all_day": false,
-   "artists": [
-    "BE:FIRST"
-   ],
-   "category": "video",
-   "end": null,
-   "first_seen": "2026-11-08T21:02+09:00",
    "id": "befirst_youtube:4bUvm6LYRkg",
    "kind": "video",
-   "published": "2026-11-08T21:02+09:00",
-   "source": "befirst_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "BE:FIRST 'NOW U KNOW' #BE_4U #BF_NOWUKNOW #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=4bUvm6LYRkg"
-  },
-  {
-   "all_day": false,
+   "url": "https://www.youtube.com/watch?v=4bUvm6LYRkg",
+   "source": "befirst_youtube",
    "artists": [
     "BE:FIRST"
    ],
-   "category": "video",
+   "published": "2026-11-08T21:02+09:00",
+   "start": null,
    "end": null,
-   "first_seen": "2026-11-08T20:56+09:00",
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-08T21:02+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "befirst_youtube:73PTMvuCSYs",
    "kind": "video",
-   "published": "2026-11-08T20:56+09:00",
-   "source": "befirst_youtube",
-   "start": null,
-   "ticket_close": null,
-   "ticket_open": null,
    "title": "NOU U KNOW? #BE_4U #BF_NOWUKNOW #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=73PTMvuCSYs"
+   "url": "https://www.youtube.com/watch?v=73PTMvuCSYs",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-11-08T20:56+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-11-08T20:56+09:00",
+   "ticket_open": null,
+   "ticket_close": null
   },
   {
    "id": "befirst_news:https://befirst.tokyo/?p=7208",
