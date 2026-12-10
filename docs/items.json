@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:01+09:00",
+ "generated_at": "2026-12-10T18:42+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -1081,6 +1081,24 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-07T22:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "hana_news:https://hana.b-rave.tokyo/?p=4393",
+   "kind": "news",
+   "title": "2027年4月17日(土)「docomo presents THE MUSIC STADIUM 2027」出演",
+   "url": "https://hana.b-rave.tokyo/live/261210/",
+   "source": "hana_news",
+   "artists": [
+    "HANA"
+   ],
+   "published": "2026-12-10T18:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-12-10T18:41+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -4237,22 +4255,22 @@
    "url": "https://mazzel.tokyo/media/5774/"
   },
   {
-   "id": "hana_news:https://hana.b-rave.tokyo/?p=4261",
-   "kind": "news",
-   "title": "東京ネイルエキスポ2026「ネイルオブザイヤー2026」MOMOKA受賞",
-   "url": "https://hana.b-rave.tokyo/news/261111/",
-   "source": "hana_news",
+   "all_day": false,
    "artists": [
     "HANA"
    ],
-   "published": "2026-11-11T17:38+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "other",
+   "end": null,
    "first_seen": "2026-11-11T17:38+09:00",
+   "id": "hana_news:https://hana.b-rave.tokyo/?p=4261",
+   "kind": "news",
+   "published": "2026-11-11T17:38+09:00",
+   "source": "hana_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "東京ネイルエキスポ2026「ネイルオブザイヤー2026」MOMOKA受賞",
+   "url": "https://hana.b-rave.tokyo/news/261111/"
   },
   {
    "id": "befirst_news:https://befirst.tokyo/?p=7201#air",
