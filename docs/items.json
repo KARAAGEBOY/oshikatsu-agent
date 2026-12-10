@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:01+09:00",
+ "generated_at": "2026-12-11T00:01+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -3033,40 +3033,40 @@
    "ticket_close": null
   },
   {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "radio",
+   "end": "2026-11-27T01:30+09:00",
+   "first_seen": "2026-11-27T01:00+09:00",
    "id": "starglow_stamen:2026-11-26",
    "kind": "event",
-   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
-   "url": "https://www.joqr.co.jp/qr/program/stamen/",
-   "source": "starglow_stamen",
-   "artists": [
-    "STARGLOW"
-   ],
    "published": null,
+   "source": "starglow_stamen",
    "start": "2026-11-27T01:00+09:00",
-   "end": "2026-11-27T01:30+09:00",
-   "all_day": false,
-   "category": "radio",
-   "first_seen": "2026-11-27T01:00+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
+   "url": "https://www.joqr.co.jp/qr/program/stamen/"
   },
   {
-   "id": "starglow_thebase:2026-11-26",
-   "kind": "event",
-   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
-   "url": "https://www.tbsradio.jp/sg/",
-   "source": "starglow_thebase",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": null,
-   "start": "2026-11-26T22:00+09:00",
-   "end": "2026-11-26T22:55+09:00",
-   "all_day": false,
    "category": "radio",
+   "end": "2026-11-26T22:55+09:00",
    "first_seen": "2026-11-26T22:00+09:00",
+   "id": "starglow_thebase:2026-11-26",
+   "kind": "event",
+   "published": null,
+   "source": "starglow_thebase",
+   "start": "2026-11-26T22:00+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
+   "url": "https://www.tbsradio.jp/sg/"
   },
   {
    "id": "starglow_news:1618",
