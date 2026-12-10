@@ -4274,6 +4274,24 @@
    "title": "22(月・祝)「D.U.N.K. Showcase 2027」STARGLOW 出演決定",
    "url": "https://starglow.tokyo/news/media/1656/"
   },
+  "starglow_news:1658": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-12-10T17:38+09:00",
+   "id": "starglow_news:1658",
+   "kind": "news",
+   "published": "2026-12-10T15:00+09:00",
+   "source": "starglow_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": "2026-12-12T10:00+09:00",
+   "title": "【一般発売】『STARGLOW 1st Arena Tour 2027 Aurora The Dawn -』一般発売(先着)の実施決定",
+   "url": "https://starglow.tokyo/news/live/1658/"
+  },
   "starglow_stamen:2026-11-26": {
    "all_day": false,
    "artists": [
@@ -4598,6 +4616,24 @@
    "title": "BMSG FES’26  Vlog [STALOG#34]",
    "url": "https://www.youtube.com/watch?v=fNCfM3wROW0"
   },
+  "starglow_youtube:khRWEN1FnAc": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-10T17:38+09:00",
+   "id": "starglow_youtube:khRWEN1FnAc",
+   "kind": "video",
+   "published": "2026-12-10T17:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "S Cawaii! ME 2027 WINTER Behind #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=khRWEN1FnAc"
+  },
   "starglow_youtube:ktJvI5Qukjk": {
    "all_day": false,
    "artists": [
@@ -4671,125 +4707,127 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-10T06:02+09:00",
+ "last_run": "2026-12-10T17:38+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/:2026-12-10T23:59+09:00": "2026-12-10T06:03+09:00",
   "morning:2026-12-06": "2026-12-06T22:11+09:00",
   "morning:2026-12-07": "2026-12-07T11:34+09:00",
   "morning:2026-12-08": "2026-12-08T13:25+09:00",
-  "morning:2026-12-09": "2026-12-09T14:50+09:00"
+  "morning:2026-12-09": "2026-12-09T14:50+09:00",
+  "morning:2026-12-10": "2026-12-10T17:39+09:00",
+  "new:starglow_news:1658": "2026-12-10T17:39+09:00"
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 120,
    "kept": 83,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "manual": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 5,
    "kept": 5,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 5,
    "kept": 5,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-10T06:02+09:00",
+   "at": "2026-12-10T17:38+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true

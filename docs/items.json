@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:03+09:00",
+ "generated_at": "2026-12-10T17:39+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -1082,6 +1082,42 @@
    "category": "radio",
    "first_seen": "2026-12-07T22:30+09:00",
    "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_youtube:khRWEN1FnAc",
+   "kind": "video",
+   "title": "S Cawaii! ME 2027 WINTER Behind #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=khRWEN1FnAc",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-10T17:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-10T17:38+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_news:1658",
+   "kind": "news",
+   "title": "【一般発売】『STARGLOW 1st Arena Tour 2027 Aurora The Dawn -』一般発売(先着)の実施決定",
+   "url": "https://starglow.tokyo/news/live/1658/",
+   "source": "starglow_news",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-10T15:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "ticket",
+   "first_seen": "2026-12-10T17:38+09:00",
+   "ticket_open": "2026-12-12T10:00+09:00",
    "ticket_close": null
   },
   {
@@ -3427,22 +3463,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:BebAh3kjNms",
-   "kind": "video",
-   "title": "#ファッショニスタ #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=BebAh3kjNms",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-11-20T22:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-20T22:00+09:00",
+   "id": "starglow_youtube:BebAh3kjNms",
+   "kind": "video",
+   "published": "2026-11-20T22:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#ファッショニスタ #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=BebAh3kjNms"
   },
   {
    "id": "befirst_news:https://befirst.tokyo/?p=7217#air",
@@ -3859,22 +3895,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_news:1572",
-   "kind": "news",
-   "title": "11/16(月)「MUSICA」12月号",
-   "url": "https://starglow.tokyo/news/media/1572/",
-   "source": "starglow_news",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-11-16T14:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "magazine",
+   "end": null,
    "first_seen": "2026-11-16T14:00+09:00",
+   "id": "starglow_news:1572",
+   "kind": "news",
+   "published": "2026-11-16T14:00+09:00",
+   "source": "starglow_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "11/16(月)「MUSICA」12月号",
+   "url": "https://starglow.tokyo/news/media/1572/"
   },
   {
    "all_day": false,
