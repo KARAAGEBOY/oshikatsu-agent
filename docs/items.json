@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:42+09:00",
+ "generated_at": "2026-12-10T21:01+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -1081,6 +1081,42 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-07T22:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "befirst_youtube:yoeae5c7y0U",
+   "kind": "video",
+   "title": "BE:FIRST / Missing -from 読売テレビ「ベストヒット歌謡祭2026」-",
+   "url": "https://www.youtube.com/watch?v=yoeae5c7y0U",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-12-10T20:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-10T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_youtube:G7yt0eCg26s",
+   "kind": "video",
+   "title": "Aurora with Choreographer #三浦大知 #RUI #ADAM  #KANON #STARGLOW #SG_Aurora",
+   "url": "https://www.youtube.com/watch?v=G7yt0eCg26s",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-10T19:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-10T21:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3373,22 +3409,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:_X3HV5kGFV8",
-   "kind": "video",
-   "title": "Quick Japan Monologue Behind🎥 #QJ_Monologue #RUI #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=_X3HV5kGFV8",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-11-21T14:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-21T14:00+09:00",
+   "id": "starglow_youtube:_X3HV5kGFV8",
+   "kind": "video",
+   "published": "2026-11-21T14:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Quick Japan Monologue Behind🎥 #QJ_Monologue #RUI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=_X3HV5kGFV8"
   },
   {
    "id": "starglow_news:1595#air",
@@ -4402,22 +4438,22 @@
    "ticket_close": null
   },
   {
-   "id": "befirst_youtube:73PTMvuCSYs",
-   "kind": "video",
-   "title": "NOU U KNOW? #BE_4U #BF_NOWUKNOW #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=73PTMvuCSYs",
-   "source": "befirst_youtube",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-11-08T20:56+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-08T20:56+09:00",
+   "id": "befirst_youtube:73PTMvuCSYs",
+   "kind": "video",
+   "published": "2026-11-08T20:56+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "NOU U KNOW? #BE_4U #BF_NOWUKNOW #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=73PTMvuCSYs"
   },
   {
    "id": "befirst_news:https://befirst.tokyo/?p=7208",
