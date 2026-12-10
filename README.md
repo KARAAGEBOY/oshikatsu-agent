@@ -114,6 +114,24 @@ notify:
 
 同じお知らせは2回送りません。最初の実行と、情報源を足した直後は、過去の分をまとめて送らないようにしています。
 
+## 時間どおりに動かす（任意）
+
+GitHub の予約実行（cron）は、混み具合で数時間遅れたり抜けたりします。実際、1日8回の設定で2回ほどしか動かない日がありました。時間どおりに動かしたいときは、外の無料サービスから3時間ごとに「実行して」と頼みます。GitHub の予約はそのまま残しておけば予備になります（同時には動かない設定です）。
+
+1. **トークンを作る**: GitHub の Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token
+   - Repository access: **Only select repositories** でこのリポジトリだけ
+   - Permissions → Repository permissions → **Actions: Read and write**（ほかは触らない）
+   - 有効期限は最長1年。切れたら作り直して貼り替える
+2. **[cron-job.org](https://cron-job.org/) に登録して、ジョブを作る**
+   - URL: `https://api.github.com/repos/<あなたの名前>/oshikatsu-agent/actions/workflows/update.yml/dispatches`
+   - 実行間隔: 3時間ごと（例: 毎日 0,3,6,…,21 時の17分）
+   - Advanced → Request method: **POST**
+   - Headers: `Authorization: Bearer <作ったトークン>` / `Accept: application/vnd.github+json` / `X-GitHub-Api-Version: 2022-11-28`
+   - Request body: `{"ref":"main"}`
+3. 「Test run」で **204** が返れば成功。Actions 画面に `workflow_dispatch` の実行が増えます
+
+トークンはリポジトリのファイルやチャットには書かず、cron-job.org の画面にだけ入れてください。
+
 ## 別の推しに使う
 
 `config.yaml` の書き方:
