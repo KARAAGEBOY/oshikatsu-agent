@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:01+09:00",
+ "generated_at": "2026-12-12T00:01+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -344,6 +344,24 @@
    "all_day": false,
    "category": "tv",
    "first_seen": "2026-12-11T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "millionbillion:2026-12-26",
+   "kind": "event",
+   "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
+   "url": "https://www.j-wave.co.jp/original/millionbillion/",
+   "source": "millionbillion",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": null,
+   "start": "2026-12-27T00:00+09:00",
+   "end": "2026-12-27T01:00+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-12T00:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
