@@ -3791,6 +3791,24 @@
    "title": "#MAZZEL_Touch w/ #YURA さん #KO1KEYZ ありがとうございました🌟#EIKI #MAZZEL",
    "url": "https://www.youtube.com/watch?v=FRSmyamDiX4"
   },
+  "mazzel_youtube:GfY0ai-wlhE": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-12T18:01+09:00",
+   "id": "mazzel_youtube:GfY0ai-wlhE",
+   "kind": "video",
+   "published": "2026-12-12T09:28+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "Ep.78 | 【絶叫】お題に合う言葉を最速で叫べ！ワードスナイパー対決！[MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=GfY0ai-wlhE"
+  },
   "mazzel_youtube:KH8uRJ2Sg3Y": {
    "all_day": false,
    "artists": [
@@ -4797,6 +4815,24 @@
    "title": "5 Looks, 5 Styles #anan 2520号 #STARGLOW",
    "url": "https://www.youtube.com/watch?v=S8FrU_XCc48"
   },
+  "starglow_youtube:UPPWZD3nCl8": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-12T18:01+09:00",
+   "id": "starglow_youtube:UPPWZD3nCl8",
+   "kind": "video",
+   "published": "2026-12-12T13:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "Aurora with Choreographer #三浦大知 #STARGLOW #SG_Aurora",
+   "url": "https://www.youtube.com/watch?v=UPPWZD3nCl8"
+  },
   "starglow_youtube:VPiwDZD9AYQ": {
    "all_day": false,
    "artists": [
@@ -5050,7 +5086,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-12T15:00+09:00",
+ "last_run": "2026-12-12T18:00+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/:2026-12-10T23:59+09:00": "2026-12-10T06:03+09:00",
   "morning:2026-12-06": "2026-12-06T22:11+09:00",
@@ -5064,113 +5100,118 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-12T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-12T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 132,
    "kept": 93,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-12T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-12T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "hana_news": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-12T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-12T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "manual": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-12T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-12T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 5,
    "kept": 5,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-12T15:00+09:00",
+   "at": "2026-12-12T18:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-12T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-12T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   }
  }
 }
