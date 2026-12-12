@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:51+09:00",
+ "generated_at": "2026-12-13T00:01+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -3087,22 +3087,22 @@
    "ticket_close": null
   },
   {
-   "id": "millionbillion:2026-11-28",
-   "kind": "event",
-   "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
-   "url": "https://www.j-wave.co.jp/original/millionbillion/",
-   "source": "millionbillion",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": null,
-   "start": "2026-11-29T00:00+09:00",
-   "end": "2026-11-29T01:00+09:00",
-   "all_day": false,
    "category": "radio",
+   "end": "2026-11-29T01:00+09:00",
    "first_seen": "2026-11-29T00:00+09:00",
+   "id": "millionbillion:2026-11-28",
+   "kind": "event",
+   "published": null,
+   "source": "millionbillion",
+   "start": "2026-11-29T00:00+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
+   "url": "https://www.j-wave.co.jp/original/millionbillion/"
   },
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5783#air",
