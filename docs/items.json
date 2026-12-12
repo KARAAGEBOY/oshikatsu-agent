@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:01+09:00",
+ "generated_at": "2026-12-12T21:01+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -1086,15 +1086,15 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:UPPWZD3nCl8",
+   "id": "mazzel_youtube:GfY0ai-wlhE",
    "kind": "video",
-   "title": "Aurora with Choreographer #三浦大知 #STARGLOW #SG_Aurora",
-   "url": "https://www.youtube.com/watch?v=UPPWZD3nCl8",
-   "source": "starglow_youtube",
+   "title": "Ep.78 | 【絶叫】お題に合う言葉を最速で叫べ！ワードスナイパー対決！[MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=GfY0ai-wlhE",
+   "source": "mazzel_youtube",
    "artists": [
-    "STARGLOW"
+    "MAZZEL"
    ],
-   "published": "2026-12-12T13:00+09:00",
+   "published": "2026-12-12T21:00+09:00",
    "start": null,
    "end": null,
    "all_day": false,
@@ -1104,15 +1104,33 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:GfY0ai-wlhE",
-   "kind": "video",
-   "title": "Ep.78 | 【絶叫】お題に合う言葉を最速で叫べ！ワードスナイパー対決！[MAZZEL ROOM #まぜべや 🛋️]",
-   "url": "https://www.youtube.com/watch?v=GfY0ai-wlhE",
-   "source": "mazzel_youtube",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/",
+   "kind": "news",
+   "title": "ローソンチケット(Lencore・プレリクエスト)先行のご案内 (※大阪・福岡公演対象)",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/86/",
+   "source": "befirst_tour",
    "artists": [
-    "MAZZEL"
+    "BE:FIRST"
    ],
-   "published": "2026-12-12T09:28+09:00",
+   "published": "2026-12-12T18:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "ticket",
+   "first_seen": "2026-12-12T21:01+09:00",
+   "ticket_open": "2026-12-12T12:00+09:00",
+   "ticket_close": "2026-12-15T23:59+09:00"
+  },
+  {
+   "id": "starglow_youtube:UPPWZD3nCl8",
+   "kind": "video",
+   "title": "Aurora with Choreographer #三浦大知 #STARGLOW #SG_Aurora",
+   "url": "https://www.youtube.com/watch?v=UPPWZD3nCl8",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-12T13:00+09:00",
    "start": null,
    "end": null,
    "all_day": false,
@@ -5069,22 +5087,22 @@
    "ticket_close": null
   },
   {
-   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/31/",
-   "kind": "news",
-   "title": "ローソンチケット(Lencore・プレリクエスト)先行のご案内",
-   "url": "https://befirst.tokyo/tour/dometour2027/news/31/",
-   "source": "befirst_tour",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-06-24T14:59+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "ticket",
+   "end": null,
    "first_seen": "2026-06-24T14:59+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/31/",
+   "kind": "news",
+   "published": "2026-06-24T14:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-07-05T23:59+09:00",
    "ticket_open": "2026-06-24T15:00+09:00",
-   "ticket_close": "2026-07-05T23:59+09:00"
+   "title": "ローソンチケット(Lencore・プレリクエスト)先行のご案内",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/31/"
   }
  ]
 }
