@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:01+09:00",
+ "generated_at": "2026-12-13T21:01+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -1046,6 +1046,60 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-07T22:30+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_news:1609",
+   "kind": "news",
+   "title": "「STARGLOW 1st Arena Tour 2027 Aurora -The Dawn- Official Merch.」事前EC販売のお知らせ",
+   "url": "https://starglow.tokyo/news/goods/1609/",
+   "source": "starglow_news",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-13T19:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "live",
+   "first_seen": "2026-11-23T18:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_news:1657",
+   "kind": "news",
+   "title": "「STARGLOW 1st Arena Tour 2027 Aurora -The Dawn- Official Merch.」2次事前EC販売のお知らせ",
+   "url": "https://starglow.tokyo/news/goods/1657/",
+   "source": "starglow_news",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-13T19:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "live",
+   "first_seen": "2026-12-13T21:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:vd0vxfxOooY",
+   "kind": "video",
+   "title": "#MAZZEL_Touch w/ #竹下ぱらだいす さん ありがとうございました🍊#KAIRYU #MAZZEL #トークアバウト",
+   "url": "https://www.youtube.com/watch?v=vd0vxfxOooY",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-13T18:11+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-13T21:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3159,22 +3213,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:Va0urkXltuQ",
-   "kind": "video",
-   "title": "Ep.77 | 【ピンチ】8人で揃えろ！激ムズポーズ一致ゲーム【なんか起きそう】[MAZZEL ROOM #まぜべや 🛋️]",
-   "url": "https://www.youtube.com/watch?v=Va0urkXltuQ",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-11-28T21:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-28T21:00+09:00",
+   "id": "mazzel_youtube:Va0urkXltuQ",
+   "kind": "video",
+   "published": "2026-11-28T21:00+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Ep.77 | 【ピンチ】8人で揃えろ！激ムズポーズ一致ゲーム【なんか起きそう】[MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=Va0urkXltuQ"
   },
   {
    "all_day": false,
@@ -3658,24 +3712,6 @@
    "all_day": false,
    "category": "video",
    "first_seen": "2026-11-23T20:00+09:00",
-   "ticket_open": null,
-   "ticket_close": null
-  },
-  {
-   "id": "starglow_news:1609",
-   "kind": "news",
-   "title": "「STARGLOW 1st Arena Tour 2027 Aurora -The Dawn- Official Merch.」事前EC販売のお知らせ",
-   "url": "https://starglow.tokyo/news/goods/1609/",
-   "source": "starglow_news",
-   "artists": [
-    "STARGLOW"
-   ],
-   "published": "2026-11-23T18:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "category": "live",
-   "first_seen": "2026-11-23T18:00+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -4274,22 +4310,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_news:1573",
-   "kind": "news",
-   "title": "11/18(水) STARGLOW 1st Album『Aurora』リリース記念 HMVキャンペーン 実施決定",
-   "url": "https://starglow.tokyo/news/music/1573/",
-   "source": "starglow_news",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-11-16T22:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "goods",
+   "end": null,
    "first_seen": "2026-11-16T22:30+09:00",
+   "id": "starglow_news:1573",
+   "kind": "news",
+   "published": "2026-11-16T22:30+09:00",
+   "source": "starglow_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "11/18(水) STARGLOW 1st Album『Aurora』リリース記念 HMVキャンペーン 実施決定",
+   "url": "https://starglow.tokyo/news/music/1573/"
   },
   {
    "id": "hana_news:https://hana.b-rave.tokyo/?p=4287",
