@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:01+09:00",
+ "generated_at": "2026-12-14T03:01+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -1028,6 +1028,24 @@
    "all_day": true,
    "category": "birthday",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_youtube:MSP8lLG8iuE",
+   "kind": "video",
+   "title": "20 years #2 / GOICHI",
+   "url": "https://www.youtube.com/watch?v=MSP8lLG8iuE",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-14T00:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-14T03:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -2853,22 +2871,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:ktJvI5Qukjk",
-   "kind": "video",
-   "title": "STARGLOW / Aurora [TBS系「CDTVライブ！ライブ！」]",
-   "url": "https://www.youtube.com/watch?v=ktJvI5Qukjk",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-01T20:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-01T20:00+09:00",
+   "id": "starglow_youtube:ktJvI5Qukjk",
+   "kind": "video",
+   "published": "2026-12-01T20:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "STARGLOW / Aurora [TBS系「CDTVライブ！ライブ！」]",
+   "url": "https://www.youtube.com/watch?v=ktJvI5Qukjk"
   },
   {
    "id": "befirst_youtube:mJ6j7sxsuyE",
