@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:01+09:00",
+ "generated_at": "2026-12-14T21:01+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -978,6 +978,24 @@
    "ticket_close": null
   },
   {
+   "id": "befirst_youtube:3V4nqc8nyqo",
+   "kind": "video",
+   "title": "POV: It's Christmas 🏀 #basketball #MANATO",
+   "url": "https://www.youtube.com/watch?v=3V4nqc8nyqo",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-12-14T20:10+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-14T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:4546dc75-f20e-43de-b7bd-3d23588992a6",
    "kind": "event",
    "title": "CDTVライブ！ライブ！クリスマス LOVE SONG Fes.（TBS）",
@@ -992,6 +1010,42 @@
    "all_day": false,
    "category": "tv",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_youtube:BltvnoF86CA",
+   "kind": "video",
+   "title": "#HappyGOICHIday #GOICHI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=BltvnoF86CA",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-14T18:30+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-14T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:BfBCwIRVrwQ",
+   "kind": "video",
+   "title": "Ep.78 | 【絶叫】お題に合う言葉を最速で叫べ！ワードスナイパー対決！[MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=BfBCwIRVrwQ",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-14T18:08+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-14T21:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -2457,22 +2511,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:fNCfM3wROW0",
-   "kind": "video",
-   "title": "BMSG FES’26  Vlog [STALOG#34]",
-   "url": "https://www.youtube.com/watch?v=fNCfM3wROW0",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-04T18:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-04T18:30+09:00",
+   "id": "starglow_youtube:fNCfM3wROW0",
+   "kind": "video",
+   "published": "2026-12-04T18:30+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "BMSG FES’26  Vlog [STALOG#34]",
+   "url": "https://www.youtube.com/watch?v=fNCfM3wROW0"
   },
   {
    "id": "bmsg_calendar:ca527eef-3dd4-41dc-8f38-7c55708a0636",
@@ -3249,22 +3303,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:BgIzCbujMZE",
-   "kind": "video",
-   "title": "#MAZZEL_Touch w/ #MAI さん #izna ありがとうございました💫#HAYATO #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=BgIzCbujMZE",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-11-29T13:27+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-29T13:27+09:00",
+   "id": "mazzel_youtube:BgIzCbujMZE",
+   "kind": "video",
+   "published": "2026-11-29T13:27+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#MAZZEL_Touch w/ #MAI さん #izna ありがとうございました💫#HAYATO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=BgIzCbujMZE"
   },
   {
    "all_day": false,
@@ -4598,22 +4652,22 @@
    "ticket_close": null
   },
   {
-   "id": "befirst_youtube:jowtVXRIKbE",
-   "kind": "video",
-   "title": "ステーキ定食 弱火でじっくり DC: RYUHEI(BE:FIRST) #HunterXHunter #dance #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=jowtVXRIKbE",
-   "source": "befirst_youtube",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-11-13T21:11+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-13T21:11+09:00",
+   "id": "befirst_youtube:jowtVXRIKbE",
+   "kind": "video",
+   "published": "2026-11-13T21:11+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "ステーキ定食 弱火でじっくり DC: RYUHEI(BE:FIRST) #HunterXHunter #dance #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=jowtVXRIKbE"
   },
   {
    "id": "hana_youtube:ZvA933nilLE",
