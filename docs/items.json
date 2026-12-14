@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:01+09:00",
+ "generated_at": "2026-12-14T23:10+09:00",
  "items": [
   {
    "id": "manual:2027-03-20:f3acab50",
@@ -974,6 +974,42 @@
    "all_day": false,
    "category": "live",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "befirst_youtube:BKXA1s0fmL0",
+   "kind": "video",
+   "title": "BE:FIRST / Dance on Christmas -from TBS系「CDTVライブ！ライブ！」-",
+   "url": "https://www.youtube.com/watch?v=BKXA1s0fmL0",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-12-14T22:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-14T23:10+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "hana_youtube:qqzq7svqWCM",
+   "kind": "video",
+   "title": "HANA / Special Dance Break",
+   "url": "https://www.youtube.com/watch?v=qqzq7svqWCM",
+   "source": "hana_youtube",
+   "artists": [
+    "HANA"
+   ],
+   "published": "2026-12-14T21:30+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-14T23:10+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -4580,22 +4616,22 @@
    "ticket_close": null
   },
   {
-   "id": "befirst_youtube:eixYdzoQ9Do",
-   "kind": "video",
-   "title": "BE:FIRST 'NOW U KNOW' #BE_4U #BF_NOWUKNOW #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=eixYdzoQ9Do",
-   "source": "befirst_youtube",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-11-14T20:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-14T20:00+09:00",
+   "id": "befirst_youtube:eixYdzoQ9Do",
+   "kind": "video",
+   "published": "2026-11-14T20:00+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "BE:FIRST 'NOW U KNOW' #BE_4U #BF_NOWUKNOW #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=eixYdzoQ9Do"
   },
   {
    "id": "hana_youtube:VGWWBdJmQFI",
@@ -4796,22 +4832,22 @@
    "ticket_close": null
   },
   {
-   "id": "hana_youtube:gyLHkfbEgQU",
-   "kind": "video",
-   "title": "CHIKA🎥 #HANA #Slidin #CHIKA",
-   "url": "https://www.youtube.com/watch?v=gyLHkfbEgQU",
-   "source": "hana_youtube",
+   "all_day": false,
    "artists": [
     "HANA"
    ],
-   "published": "2026-11-12T16:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-12T16:00+09:00",
+   "id": "hana_youtube:gyLHkfbEgQU",
+   "kind": "video",
+   "published": "2026-11-12T16:00+09:00",
+   "source": "hana_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "CHIKA🎥 #HANA #Slidin #CHIKA",
+   "url": "https://www.youtube.com/watch?v=gyLHkfbEgQU"
   },
   {
    "all_day": false,

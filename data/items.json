@@ -558,6 +558,24 @@
    "title": "BE:FIRST / Dance on Christmas -Behind The Scenes-",
    "url": "https://www.youtube.com/watch?v=AqZHoimtSNs"
   },
+  "befirst_youtube:BKXA1s0fmL0": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-14T23:10+09:00",
+   "id": "befirst_youtube:BKXA1s0fmL0",
+   "kind": "video",
+   "published": "2026-12-14T22:00+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "BE:FIRST / Dance on Christmas -from TBS系「CDTVライブ！ライブ！」-",
+   "url": "https://www.youtube.com/watch?v=BKXA1s0fmL0"
+  },
   "befirst_youtube:FZPAd4q63ps": {
    "all_day": false,
    "artists": [
@@ -3196,6 +3214,24 @@
    "title": "LEE JISOO -Debut Vlog- on YouTube #LEEJISOO",
    "url": "https://www.youtube.com/watch?v=k13gpk0UCg0"
   },
+  "hana_youtube:qqzq7svqWCM": {
+   "all_day": false,
+   "artists": [
+    "HANA"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-14T23:10+09:00",
+   "id": "hana_youtube:qqzq7svqWCM",
+   "kind": "video",
+   "published": "2026-12-14T21:30+09:00",
+   "source": "hana_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "HANA / Special Dance Break",
+   "url": "https://www.youtube.com/watch?v=qqzq7svqWCM"
+  },
   "hana_youtube:u_FcGGNGV8c": {
    "all_day": false,
    "artists": [
@@ -5302,7 +5338,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-14T21:00+09:00",
+ "last_run": "2026-12-14T23:09+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/:2026-12-10T23:59+09:00": "2026-12-10T06:03+09:00",
   "morning:2026-12-06": "2026-12-06T22:11+09:00",
@@ -5321,115 +5357,115 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 141,
    "kept": 94,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "manual": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-14T21:00+09:00",
+   "at": "2026-12-14T23:09+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
