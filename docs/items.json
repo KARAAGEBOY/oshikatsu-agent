@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:01+09:00",
+ "generated_at": "2026-12-15T21:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5811#air",
@@ -996,20 +996,20 @@
    "ticket_close": null
   },
   {
-   "id": "bmsg_calendar:6a300019-9561-4809-842a-5fb2ba6589ee",
-   "kind": "event",
-   "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（香川） OPEN 17:00 / START 18:00",
-   "url": "https://calendar-bmsg.tokyo/",
-   "source": "bmsg_calendar",
+   "id": "starglow_youtube:6YYH_0n8ais",
+   "kind": "video",
+   "title": "#fashion #archive #ootd #ruisoutfit #RUI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=6YYH_0n8ais",
+   "source": "starglow_youtube",
    "artists": [
-    "MAZZEL"
+    "STARGLOW"
    ],
-   "published": null,
-   "start": "2026-12-15T18:00+09:00",
+   "published": "2026-12-15T18:01+09:00",
+   "start": null,
    "end": null,
    "all_day": false,
-   "category": "live",
-   "first_seen": "2026-12-05T19:51+09:00",
+   "category": "video",
+   "first_seen": "2026-12-15T21:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -1030,6 +1030,42 @@
    "first_seen": "2026-12-15T18:01+09:00",
    "ticket_open": "2026-12-15T18:00+09:00",
    "ticket_close": "2026-12-23T23:59+09:00"
+  },
+  {
+   "id": "bmsg_calendar:6a300019-9561-4809-842a-5fb2ba6589ee",
+   "kind": "event",
+   "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（香川） OPEN 17:00 / START 18:00",
+   "url": "https://calendar-bmsg.tokyo/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": null,
+   "start": "2026-12-15T18:00+09:00",
+   "end": null,
+   "all_day": false,
+   "category": "live",
+   "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "hana_youtube:xs7Zn0kPQ5c",
+   "kind": "video",
+   "title": "Slidin -Moving Camera-",
+   "url": "https://www.youtube.com/watch?v=xs7Zn0kPQ5c",
+   "source": "hana_youtube",
+   "artists": [
+    "HANA"
+   ],
+   "published": "2026-12-15T18:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-15T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
   },
   {
    "id": "bmsg_news:https://bmsg.tokyo/?p=6423",
@@ -2619,22 +2655,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:IaTt_a4sSDo",
-   "kind": "video",
-   "title": "BMSG FES’26 Vlog [STALOG #34] #STALOG #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=IaTt_a4sSDo",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-04T18:34+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-04T18:34+09:00",
+   "id": "starglow_youtube:IaTt_a4sSDo",
+   "kind": "video",
+   "published": "2026-12-04T18:34+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "BMSG FES’26 Vlog [STALOG #34] #STALOG #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=IaTt_a4sSDo"
   },
   {
    "all_day": false,
@@ -4904,22 +4940,22 @@
    "ticket_close": null
   },
   {
-   "id": "hana_youtube:j_gri_uS-Os",
-   "kind": "video",
-   "title": "YURI🎥 #HANA #Slidin #YURI",
-   "url": "https://www.youtube.com/watch?v=j_gri_uS-Os",
-   "source": "hana_youtube",
+   "all_day": false,
    "artists": [
     "HANA"
    ],
-   "published": "2026-11-12T20:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-12T20:30+09:00",
+   "id": "hana_youtube:j_gri_uS-Os",
+   "kind": "video",
+   "published": "2026-11-12T20:30+09:00",
+   "source": "hana_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "YURI🎥 #HANA #Slidin #YURI",
+   "url": "https://www.youtube.com/watch?v=j_gri_uS-Os"
   },
   {
    "all_day": false,
