@@ -1,6 +1,24 @@
 {
- "generated_at": "2026-12-15T09:01+09:00",
+ "generated_at": "2026-12-15T12:01+09:00",
  "items": [
+  {
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5811#air",
+   "kind": "event",
+   "title": "「CENTRAL27 Curated by THE FIRST TAKE」",
+   "url": "https://mazzel.tokyo/live/5811/",
+   "source": "mazzel_news",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": null,
+   "start": "2027-04-04T00:00+09:00",
+   "end": null,
+   "all_day": true,
+   "category": "tv",
+   "first_seen": "2026-12-14T12:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
   {
    "id": "manual:2027-03-20:f3acab50",
    "kind": "event",
@@ -974,6 +992,24 @@
    "all_day": false,
    "category": "live",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5811",
+   "kind": "news",
+   "title": "「CENTRAL27 Curated by THE FIRST TAKE」",
+   "url": "https://mazzel.tokyo/live/5811/",
+   "source": "mazzel_news",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-15T10:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-12-15T12:00+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3986,22 +4022,22 @@
    "url": "https://www.youtube.com/watch?v=VzSQDlnG1T8"
   },
   {
-   "id": "mazzel_news:https://mazzel.tokyo/?p=5778#air",
-   "kind": "event",
-   "title": "日本テレビ「D.U.N.K. in the City」",
-   "url": "https://mazzel.tokyo/media/5778/",
-   "source": "mazzel_news",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": null,
-   "start": "2026-11-21T14:30+09:00",
-   "end": "2026-11-21T15:00+09:00",
-   "all_day": false,
    "category": "tv",
+   "end": "2026-11-21T15:00+09:00",
    "first_seen": "2026-11-21T14:30+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5778#air",
+   "kind": "event",
+   "published": null,
+   "source": "mazzel_news",
+   "start": "2026-11-21T14:30+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "日本テレビ「D.U.N.K. in the City」",
+   "url": "https://mazzel.tokyo/media/5778/"
   },
   {
    "all_day": false,
@@ -4526,22 +4562,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_news:https://mazzel.tokyo/?p=5778",
-   "kind": "news",
-   "title": "日本テレビ「D.U.N.K. in the City」",
-   "url": "https://mazzel.tokyo/media/5778/",
-   "source": "mazzel_news",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-11-16T17:20+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "tv",
+   "end": null,
    "first_seen": "2026-11-16T17:20+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5778",
+   "kind": "news",
+   "published": "2026-11-16T17:20+09:00",
+   "source": "mazzel_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "日本テレビ「D.U.N.K. in the City」",
+   "url": "https://mazzel.tokyo/media/5778/"
   },
   {
    "all_day": false,
