@@ -2486,7 +2486,7 @@
    "start": "2027-01-11T17:00+09:00",
    "ticket_close": null,
    "ticket_open": null,
-   "title": "BE:FIRST 5th Anniversary DOME TOUR 2027 -（東京）東京ドーム OPEN 15:00 / START 17:00",
+   "title": "BE:FIRST 5th Anniversary DOME TOUR 2027 -（東京）東京ドーム DAY.1 OPEN 15:00 / START 17:00",
    "url": "https://befirst.tokyo/tour/dometour2027/"
   },
   "bmsg_calendar:fc1c9f91-9d9a-4ba9-b00b-ffe7a0fd2bdd": {
@@ -3701,6 +3701,42 @@
    "title": "「CENTRAL27 Curated by THE FIRST TAKE」",
    "url": "https://mazzel.tokyo/live/5811/"
   },
+  "mazzel_news:https://mazzel.tokyo/?p=5815": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-16T14:57+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5815",
+   "kind": "news",
+   "published": "2026-12-16T13:00+09:00",
+   "source": "mazzel_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「マイナビ 東京ガールズコレクション 2027 SPRING/SUMMER」",
+   "url": "https://mazzel.tokyo/live/5815/"
+  },
+  "mazzel_news:https://mazzel.tokyo/?p=5815#air": {
+   "all_day": true,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-15T14:58+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5815#air",
+   "kind": "event",
+   "published": null,
+   "source": "mazzel_news",
+   "start": "2027-03-06T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「マイナビ 東京ガールズコレクション 2027 SPRING/SUMMER」",
+   "url": "https://mazzel.tokyo/live/5815/"
+  },
   "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/104/": {
    "all_day": false,
    "artists": [
@@ -4905,6 +4941,24 @@
    "title": "【一般発売】『STARGLOW 1st Arena Tour 2027 Aurora The Dawn -』一般発売(先着)の実施決定",
    "url": "https://starglow.tokyo/news/live/1658/"
   },
+  "starglow_news:1671": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "release",
+   "end": null,
+   "first_seen": "2026-12-16T14:57+09:00",
+   "id": "starglow_news:1671",
+   "kind": "news",
+   "published": "2026-12-16T13:32+09:00",
+   "source": "starglow_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "12/25(金)発売「Rolling Stone Japan」Vol.37",
+   "url": "https://starglow.tokyo/news/media/1671/"
+  },
   "starglow_stamen:2026-11-26": {
    "all_day": false,
    "artists": [
@@ -5482,7 +5536,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-16T12:00+09:00",
+ "last_run": "2026-12-16T14:57+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/:2026-12-10T23:59+09:00": "2026-12-10T06:03+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/:2026-12-15T23:59+09:00": "2026-12-15T00:01+09:00",
@@ -5502,122 +5556,118 @@
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/93/": "2026-12-14T18:01+09:00",
   "new:bmsg_news:https://bmsg.tokyo/?p=6423": "2026-12-15T18:01+09:00",
   "new:starglow_news:1657": "2026-12-13T21:01+09:00",
-  "new:starglow_news:1658": "2026-12-10T17:39+09:00"
+  "new:starglow_news:1658": "2026-12-10T17:39+09:00",
+  "new:starglow_news:1671": "2026-12-16T14:58+09:00"
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-16T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-16T14:57+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   },
   "bmsg_calendar": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 141,
    "kept": 94,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-16T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-16T14:57+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   },
   "hana_news": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-16T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-16T14:57+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   },
   "manual": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-16T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-16T14:57+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   },
   "millionbillion": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-16T12:00+09:00",
+   "at": "2026-12-16T14:57+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-16T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-16T14:57+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   }
  }
 }
