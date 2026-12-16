@@ -252,6 +252,24 @@
    "title": "BESTY会員／B-Town〈Architect / Resident〉会員先行（※愛知公演対象）受付スタート",
    "url": "https://befirst.tokyo/tour/dometour2027/news/100/"
   },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/103/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-12-16T21:00+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/103/",
+   "kind": "news",
+   "published": "2026-12-16T19:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-12-23T23:59+09:00",
+   "ticket_open": "2026-12-17T18:00+09:00",
+   "title": "”BMSG presents BF Band Mingle Night” アフターパーティーの開催が決定・チケット先行のご案内",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/103/"
+  },
   "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/31/": {
    "all_day": false,
    "artists": [
@@ -1694,6 +1712,24 @@
    "ticket_open": null,
    "title": "ドデスカ！（メ～テレ）",
    "url": "https://www.nagoyatv.com/dode/"
+  },
+  "bmsg_calendar:6db77896-b646-4d3a-b78a-e6c20c080c56": {
+   "all_day": true,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "magazine",
+   "end": null,
+   "first_seen": "2026-12-16T21:01+09:00",
+   "id": "bmsg_calendar:6db77896-b646-4d3a-b78a-e6c20c080c56",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-25T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「Rolling Stone Japan」Vol.37",
+   "url": "https://rollingstonejapan.com/articles/detail/45961"
   },
   "bmsg_calendar:7361621f-2ee3-4ca6-b9d1-da937d51ed87": {
    "all_day": false,
@@ -3303,6 +3339,24 @@
    "ticket_open": null,
    "title": "HANA / Special Dance Break",
    "url": "https://www.youtube.com/watch?v=qqzq7svqWCM"
+  },
+  "hana_youtube:rfXl_KyvT-o": {
+   "all_day": false,
+   "artists": [
+    "HANA"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-16T21:01+09:00",
+   "id": "hana_youtube:rfXl_KyvT-o",
+   "kind": "video",
+   "published": "2026-12-16T19:30+09:00",
+   "source": "hana_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "Slidin' with KAZtheFIRE #HANA #Slidin",
+   "url": "https://www.youtube.com/watch?v=rfXl_KyvT-o"
   },
   "hana_youtube:u_FcGGNGV8c": {
    "all_day": false,
@@ -5554,7 +5608,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-16T18:00+09:00",
+ "last_run": "2026-12-16T21:00+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/:2026-12-10T23:59+09:00": "2026-12-10T06:03+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/:2026-12-15T23:59+09:00": "2026-12-15T00:01+09:00",
@@ -5570,6 +5624,7 @@
   "morning:2026-12-15": "2026-12-15T09:01+09:00",
   "morning:2026-12-16": "2026-12-16T09:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/100/": "2026-12-15T18:01+09:00",
+  "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/103/": "2026-12-16T21:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/": "2026-12-12T21:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/93/": "2026-12-14T18:01+09:00",
   "new:bmsg_news:https://bmsg.tokyo/?p=6423": "2026-12-15T18:01+09:00",
@@ -5579,115 +5634,115 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-16T18:00+09:00",
-   "fetched": 141,
-   "kept": 94,
+   "at": "2026-12-16T21:00+09:00",
+   "fetched": 143,
+   "kept": 95,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "manual": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-16T18:00+09:00",
+   "at": "2026-12-16T21:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
