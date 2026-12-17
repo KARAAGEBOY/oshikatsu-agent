@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:07+09:00",
+ "generated_at": "2026-12-17T12:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5811#air",
@@ -978,6 +978,24 @@
    "ticket_close": null
   },
   {
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/107/",
+   "kind": "news",
+   "title": "一般発売のご案内",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/107/",
+   "source": "befirst_tour",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-12-17T11:59+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "ticket",
+   "first_seen": "2026-12-17T12:01+09:00",
+   "ticket_open": "2026-12-19T10:00+09:00",
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:da8e216b-a435-4cbc-aace-fd58fcf61d5d",
    "kind": "event",
    "title": "STARGLOWのスタメン！（文化放送）",
@@ -998,7 +1016,7 @@
   {
    "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/103/",
    "kind": "news",
-   "title": "”BMSG presents BF Band Mingle Night” アフターパーティーの開催が決定・チケット先行のご案内",
+   "title": "”BMSG presents BF Band Mingle Night” After Party の開催が決定・チケット先行のご案内",
    "url": "https://befirst.tokyo/tour/dometour2027/news/103/",
    "source": "befirst_tour",
    "artists": [
@@ -5375,22 +5393,22 @@
    "ticket_close": null
   },
   {
-   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/54/",
-   "kind": "news",
-   "title": "B-Town〈Resident〉会員先行（※追加公演対象）受付スタート",
-   "url": "https://befirst.tokyo/tour/dometour2027/news/54/",
-   "source": "befirst_tour",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-11-07T17:59+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "ticket",
+   "end": null,
    "first_seen": "2026-11-07T17:59+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/54/",
+   "kind": "news",
+   "published": "2026-11-07T17:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-11-12T23:59+09:00",
    "ticket_open": "2026-11-07T18:00+09:00",
-   "ticket_close": "2026-11-12T23:59+09:00"
+   "title": "B-Town〈Resident〉会員先行（※追加公演対象）受付スタート",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/54/"
   },
   {
    "id": "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/90/",
