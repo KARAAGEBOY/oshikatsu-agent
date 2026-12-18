@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:39+09:00",
+ "generated_at": "2026-12-18T21:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -327,6 +327,24 @@
    "ticket_close": null
   },
   {
+   "id": "bmsg_calendar:509b885b-b365-4921-b165-535353943d80",
+   "kind": "event",
+   "title": "プレミアMelodiX! 年始SP（テレビ東京）",
+   "url": "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": null,
+   "start": "2027-01-03T23:45+09:00",
+   "end": "2027-01-04T01:15+09:00",
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-12-18T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:ef79d5c3-6d5e-48be-a1bf-5e108cdcc517",
    "kind": "event",
    "title": "HANAのオールナイトニッポンX（ニッポン放送）",
@@ -438,22 +456,22 @@
    "url": "https://www.ntv.co.jp/music-award/"
   },
   {
-   "id": "bmsg_calendar:4caee510-cae3-4473-9bdf-35c2ff004d4f",
-   "kind": "event",
-   "title": "発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～（日本テレビ）",
-   "url": "https://www.ntv.co.jp/music-award/",
-   "source": "bmsg_calendar",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": null,
-   "start": "2026-12-28T17:30+09:00",
-   "end": "2026-12-28T22:54+09:00",
-   "all_day": false,
    "category": "tv",
+   "end": "2026-12-28T22:54+09:00",
    "first_seen": "2026-12-18T15:00+09:00",
+   "id": "bmsg_calendar:4caee510-cae3-4473-9bdf-35c2ff004d4f",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-28T17:30+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～（日本テレビ）",
+   "url": "https://www.ntv.co.jp/music-award/"
   },
   {
    "id": "bmsg_calendar:7361621f-2ee3-4ca6-b9d1-da937d51ed87",
@@ -463,6 +481,7 @@
    "source": "bmsg_calendar",
    "artists": [
     "BE:FIRST",
+    "MAZZEL",
     "HANA"
    ],
    "published": null,
@@ -583,12 +602,68 @@
    "ticket_close": null
   },
   {
+   "all_day": false,
+   "artists": [
+    "HANA"
+   ],
+   "category": "tv",
+   "end": "2026-12-25T23:10+09:00",
+   "first_seen": "2026-12-05T19:51+09:00",
    "id": "bmsg_calendar:69094e3f-d6d0-4381-90e9-76986933a506",
    "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-25T16:30+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
    "title": "ミュージックステーション SUPER LIVE 2026（テレビ朝日系）",
+   "url": "https://www.tv-asahi.co.jp/music/"
+  },
+  {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "tv",
+   "end": "2026-12-25T23:10+09:00",
+   "first_seen": "2026-12-05T19:51+09:00",
+   "id": "bmsg_calendar:8fb947d1-bec5-4720-8041-c2e7ade05005",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-25T16:30+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "ミュージックステーション SUPERLIVE 2026（テレビ朝日）",
+   "url": "https://tv-asahi.co.jp/music/"
+  },
+  {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "tv",
+   "end": "2026-12-25T23:10+09:00",
+   "first_seen": "2026-12-05T19:51+09:00",
+   "id": "bmsg_calendar:9ead95bb-7b91-471d-8d15-2e7b4f85496b",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-25T16:30+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "ミュージックステーション SUPERLIVE 2026（テレビ朝日）",
+   "url": "https://www.tv-asahi.co.jp/music/"
+  },
+  {
+   "id": "bmsg_calendar:90025c39-0e0e-4b10-993d-df0108d0b048",
+   "kind": "event",
+   "title": "ミュージックステーション SUPERLIVE 2026（テレビ朝日）",
    "url": "https://www.tv-asahi.co.jp/music/",
    "source": "bmsg_calendar",
    "artists": [
+    "BE:FIRST",
+    "MAZZEL",
     "HANA"
    ],
    "published": null,
@@ -596,43 +671,7 @@
    "end": "2026-12-25T23:10+09:00",
    "all_day": false,
    "category": "tv",
-   "first_seen": "2026-12-05T19:51+09:00",
-   "ticket_open": null,
-   "ticket_close": null
-  },
-  {
-   "id": "bmsg_calendar:8fb947d1-bec5-4720-8041-c2e7ade05005",
-   "kind": "event",
-   "title": "ミュージックステーション SUPERLIVE 2026（テレビ朝日）",
-   "url": "https://tv-asahi.co.jp/music/",
-   "source": "bmsg_calendar",
-   "artists": [
-    "BE:FIRST"
-   ],
-   "published": null,
-   "start": "2026-12-25T16:30+09:00",
-   "end": "2026-12-25T23:10+09:00",
-   "all_day": false,
-   "category": "tv",
-   "first_seen": "2026-12-05T19:51+09:00",
-   "ticket_open": null,
-   "ticket_close": null
-  },
-  {
-   "id": "bmsg_calendar:9ead95bb-7b91-471d-8d15-2e7b4f85496b",
-   "kind": "event",
-   "title": "ミュージックステーション SUPERLIVE 2026（テレビ朝日）",
-   "url": "https://www.tv-asahi.co.jp/music/",
-   "source": "bmsg_calendar",
-   "artists": [
-    "MAZZEL"
-   ],
-   "published": null,
-   "start": "2026-12-25T16:30+09:00",
-   "end": "2026-12-25T23:10+09:00",
-   "all_day": false,
-   "category": "tv",
-   "first_seen": "2026-12-05T19:51+09:00",
+   "first_seen": "2026-12-18T21:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -709,11 +748,11 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_thebase:2026-12-24",
+   "id": "bmsg_calendar:9fd5895b-4d92-4290-adb5-bd6c14b66f03",
    "kind": "event",
-   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
+   "title": "STARGLOW THE BASE（TBSラジオ）",
    "url": "https://www.tbsradio.jp/sg/",
-   "source": "starglow_thebase",
+   "source": "bmsg_calendar",
    "artists": [
     "STARGLOW"
    ],
@@ -722,7 +761,7 @@
    "end": "2026-12-24T22:55+09:00",
    "all_day": false,
    "category": "radio",
-   "first_seen": "2026-12-10T06:03+09:00",
+   "first_seen": "2026-12-18T21:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -957,6 +996,24 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-11T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5823",
+   "kind": "news",
+   "title": "テレビ東京「プレミアMelodiX! 年始SP」",
+   "url": "https://mazzel.tokyo/media/5823/",
+   "source": "mazzel_news",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-18T20:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "tv",
+   "first_seen": "2026-12-18T21:00+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3106,22 +3163,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_news:https://mazzel.tokyo/?p=5799",
-   "kind": "news",
-   "title": "日本テレビ「DayDay.」",
-   "url": "https://mazzel.tokyo/media/5799/",
-   "source": "mazzel_news",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-04T18:58+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "tv",
+   "end": null,
    "first_seen": "2026-12-04T18:58+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5799",
+   "kind": "news",
+   "published": "2026-12-04T18:58+09:00",
+   "source": "mazzel_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "日本テレビ「DayDay.」",
+   "url": "https://mazzel.tokyo/media/5799/"
   },
   {
    "all_day": false,
