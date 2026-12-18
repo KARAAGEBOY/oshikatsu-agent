@@ -234,6 +234,24 @@
    "title": "2026/12/05(土) NHK総合「Venue101 Presents BE:FIRST まだ見ぬ世界へ」放送決定",
    "url": "https://befirst.tokyo/media/tv/261205-venue101/"
   },
+  "befirst_news:https://befirst.tokyo/?p=7248": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "ticket",
+   "end": null,
+   "first_seen": "2026-12-18T15:00+09:00",
+   "id": "befirst_news:https://befirst.tokyo/?p=7248",
+   "kind": "news",
+   "published": "2026-12-18T14:59+09:00",
+   "source": "befirst_news",
+   "start": null,
+   "ticket_close": "2026-12-25T23:59+09:00",
+   "ticket_open": "2026-12-19T12:00+09:00",
+   "title": "BE:FIRST 出演 UVERworld VS シリーズ「UVERworld vs BE:FIRST」公式チケットリセールのご案内",
+   "url": "https://befirst.tokyo/news/261226-uver-resale/"
+  },
   "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/100/": {
    "all_day": false,
    "artists": [
@@ -1299,6 +1317,24 @@
    "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（群馬） OPEN 17:00 / START 18:00",
    "url": "https://calendar-bmsg.tokyo/"
   },
+  "bmsg_calendar:3f109e0f-12f0-4e5f-ad72-3533f6487138": {
+   "all_day": true,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "magazine",
+   "end": null,
+   "first_seen": "2026-12-18T15:00+09:00",
+   "id": "bmsg_calendar:3f109e0f-12f0-4e5f-ad72-3533f6487138",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-25T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「ディズニーファン」2月号",
+   "url": "https://disneyfan.kodansha.co.jp"
+  },
   "bmsg_calendar:429a4855-ac1e-4b0c-8609-d8cd750aea0f": {
    "all_day": false,
    "artists": [
@@ -1388,6 +1424,24 @@
    "ticket_open": null,
    "title": "「CDジャーナル」2027冬号",
    "url": "https://calendar-bmsg.tokyo/"
+  },
+  "bmsg_calendar:4caee510-cae3-4473-9bdf-35c2ff004d4f": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "tv",
+   "end": "2026-12-28T22:54+09:00",
+   "first_seen": "2026-12-18T15:00+09:00",
+   "id": "bmsg_calendar:4caee510-cae3-4473-9bdf-35c2ff004d4f",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-28T17:30+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～（日本テレビ）",
+   "url": "https://www.ntv.co.jp/music-award/"
   },
   "bmsg_calendar:5010af5b-bae8-4964-a71a-f4c7ecfd311d": {
    "all_day": false,
@@ -3864,6 +3918,42 @@
    "title": "「CENTRAL27 Curated by THE FIRST TAKE」",
    "url": "https://mazzel.tokyo/live/5811/"
   },
+  "mazzel_news:https://mazzel.tokyo/?p=5813": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-18T15:00+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5813",
+   "kind": "news",
+   "published": "2026-12-16T13:00+09:00",
+   "source": "mazzel_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "日本テレビ「ZIP!」",
+   "url": "https://mazzel.tokyo/media/5813/"
+  },
+  "mazzel_news:https://mazzel.tokyo/?p=5813#air": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "tv",
+   "end": "2026-12-17T09:00+09:00",
+   "first_seen": "2026-12-17T05:50+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5813#air",
+   "kind": "event",
+   "published": null,
+   "source": "mazzel_news",
+   "start": "2026-12-17T05:50+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "日本テレビ「ZIP!」",
+   "url": "https://mazzel.tokyo/media/5813/"
+  },
   "mazzel_news:https://mazzel.tokyo/?p=5815": {
    "all_day": false,
    "artists": [
@@ -3935,6 +4025,42 @@
    "ticket_open": null,
    "title": "「JAPAN JAM 2027」",
    "url": "https://mazzel.tokyo/live/5818/"
+  },
+  "mazzel_news:https://mazzel.tokyo/?p=5821": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-18T15:00+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5821",
+   "kind": "news",
+   "published": "2026-12-18T13:28+09:00",
+   "source": "mazzel_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "日本テレビ「発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～」",
+   "url": "https://mazzel.tokyo/media/5821/"
+  },
+  "mazzel_news:https://mazzel.tokyo/?p=5825": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "magazine",
+   "end": null,
+   "first_seen": "2026-12-18T15:00+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5825",
+   "kind": "news",
+   "published": "2026-12-18T14:57+09:00",
+   "source": "mazzel_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「ディズニーファン」2月号",
+   "url": "https://mazzel.tokyo/media/5825/"
   },
   "mazzel_tour:https://mazzel.tokyo/tour/play_at_the_muzeum2/news/104/": {
    "all_day": false,
@@ -5807,7 +5933,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-18T12:00+09:00",
+ "last_run": "2026-12-18T15:00+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/:2026-12-10T23:59+09:00": "2026-12-10T06:03+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/:2026-12-15T23:59+09:00": "2026-12-15T00:01+09:00",
@@ -5824,6 +5950,7 @@
   "morning:2026-12-16": "2026-12-16T09:01+09:00",
   "morning:2026-12-17": "2026-12-17T09:01+09:00",
   "morning:2026-12-18": "2026-12-18T09:01+09:00",
+  "new:befirst_news:https://befirst.tokyo/?p=7248": "2026-12-18T15:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/100/": "2026-12-15T18:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/103/": "2026-12-16T21:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/107/": "2026-12-17T12:01+09:00",
@@ -5837,118 +5964,113 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-18T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-18T15:00+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   },
   "bmsg_calendar": {
-   "at": "2026-12-18T12:00+09:00",
-   "fetched": 145,
-   "kept": 96,
+   "at": "2026-12-18T15:00+09:00",
+   "fetched": 147,
+   "kept": 98,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-18T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-18T15:00+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   },
   "hana_news": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-18T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-18T15:00+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   },
   "manual": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-18T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-18T15:00+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   },
   "millionbillion": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-18T12:00+09:00",
+   "at": "2026-12-18T15:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-18T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-18T15:00+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   }
  }
 }
