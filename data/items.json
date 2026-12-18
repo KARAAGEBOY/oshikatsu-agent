@@ -2438,6 +2438,24 @@
    "title": "〈DAZED〉KOREA",
    "url": "https://calendar-bmsg.tokyo/"
   },
+  "bmsg_calendar:d9b39929-df46-4395-9fca-0aa32973bb55": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-12-19T02:44+09:00",
+   "id": "bmsg_calendar:d9b39929-df46-4395-9fca-0aa32973bb55",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-23T17:50+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- 熊本城ホール公演 一部YouTube生配信",
+   "url": "https://calendar-bmsg.tokyo/"
+  },
   "bmsg_calendar:d9f64880-486c-418c-bcd5-e54e0ad911b8": {
    "all_day": false,
    "artists": [
@@ -4507,7 +4525,7 @@
    "first_seen": "2026-12-18T12:01+09:00",
    "id": "mazzel_youtube:JrrXIwYofb8",
    "kind": "video",
-   "published": "2026-12-17T16:11+09:00",
+   "published": "2026-12-18T21:40+09:00",
    "source": "mazzel_youtube",
    "start": null,
    "ticket_close": null,
@@ -4850,6 +4868,24 @@
    "published": null,
    "source": "millionbillion",
    "start": "2026-12-27T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
+   "url": "https://www.j-wave.co.jp/original/millionbillion/"
+  },
+  "millionbillion:2027-01-02": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "radio",
+   "end": "2027-01-03T01:00+09:00",
+   "first_seen": "2026-12-19T02:44+09:00",
+   "id": "millionbillion:2027-01-02",
+   "kind": "event",
+   "published": null,
+   "source": "millionbillion",
+   "start": "2027-01-03T00:00+09:00",
    "ticket_close": null,
    "ticket_open": null,
    "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
@@ -5376,6 +5412,60 @@
    "ticket_open": null,
    "title": "12/25(金)発売「Rolling Stone Japan」Vol.37",
    "url": "https://starglow.tokyo/news/media/1671/"
+  },
+  "starglow_news:1679": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "release",
+   "end": null,
+   "first_seen": "2026-12-19T02:43+09:00",
+   "id": "starglow_news:1679",
+   "kind": "news",
+   "published": "2026-12-18T21:30+09:00",
+   "source": "starglow_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "12/18(金)「META TAXI」KANON × 諦めないアキラ 対談配信スタート",
+   "url": "https://starglow.tokyo/news/media/1679/"
+  },
+  "starglow_news:1681": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-19T02:43+09:00",
+   "id": "starglow_news:1681",
+   "kind": "news",
+   "published": "2026-12-18T21:18+09:00",
+   "source": "starglow_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "1/3(日) テレビ東京「大正製薬presents プレミアMelodiX! スペシャル2027」STARGLOW 出演",
+   "url": "https://starglow.tokyo/news/media/1681/"
+  },
+  "starglow_news:1681#air": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-18T02:44+09:00",
+   "id": "starglow_news:1681#air",
+   "kind": "event",
+   "published": null,
+   "source": "starglow_news",
+   "start": "2027-01-03T23:45+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "テレビ東京「大正製薬presents プレミアMelodiX! スペシャル2027」STARGLOW 出演",
+   "url": "https://starglow.tokyo/news/media/1681/"
   },
   "starglow_stamen:2026-11-26": {
    "all_day": false,
@@ -5990,7 +6080,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-18T21:00+09:00",
+ "last_run": "2026-12-19T02:43+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/:2026-12-10T23:59+09:00": "2026-12-10T06:03+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/:2026-12-15T23:59+09:00": "2026-12-15T00:01+09:00",
@@ -6017,119 +6107,120 @@
   "new:bmsg_news:https://bmsg.tokyo/?p=6423": "2026-12-15T18:01+09:00",
   "new:starglow_news:1657": "2026-12-13T21:01+09:00",
   "new:starglow_news:1658": "2026-12-10T17:39+09:00",
-  "new:starglow_news:1671": "2026-12-16T14:58+09:00"
+  "new:starglow_news:1671": "2026-12-16T14:58+09:00",
+  "new:starglow_news:1679": "2026-12-19T02:44+09:00"
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-18T21:00+09:00",
-   "fetched": 152,
-   "kept": 97,
+   "at": "2026-12-19T02:43+09:00",
+   "fetched": 153,
+   "kept": 98,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "manual": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-18T21:00+09:00",
-   "fetched": 4,
-   "kept": 4,
+   "at": "2026-12-19T02:43+09:00",
+   "fetched": 5,
+   "kept": 5,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-18T21:00+09:00",
+   "at": "2026-12-19T02:43+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
