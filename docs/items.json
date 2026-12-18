@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:37+09:00",
+ "generated_at": "2026-12-18T12:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -1083,6 +1083,24 @@
    "all_day": false,
    "category": "live",
    "first_seen": "2026-12-17T18:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:JrrXIwYofb8",
+   "kind": "video",
+   "title": "Ep.79 | Christmas Party 2026 生配信🎄 [MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=JrrXIwYofb8",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-17T16:11+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-18T12:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3538,22 +3556,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:a9VrIrduJX0",
-   "kind": "video",
-   "title": "Ep.76 | 【誰？】鋭い質問で正体を暴け！私は誰ですかゲーム！[MAZZEL ROOM #まぜべや 🛋️]",
-   "url": "https://www.youtube.com/watch?v=a9VrIrduJX0",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-01T15:38+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-01T15:38+09:00",
+   "id": "mazzel_youtube:a9VrIrduJX0",
+   "kind": "video",
+   "published": "2026-12-01T15:38+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Ep.76 | 【誰？】鋭い質問で正体を暴け！私は誰ですかゲーム！[MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=a9VrIrduJX0"
   },
   {
    "id": "hana_news:https://hana.b-rave.tokyo/?p=4338",

@@ -4296,6 +4296,24 @@
    "title": "Ep.78 | 【絶叫】お題に合う言葉を最速で叫べ！ワードスナイパー対決！[MAZZEL ROOM #まぜべや 🛋️]",
    "url": "https://www.youtube.com/watch?v=GfY0ai-wlhE"
   },
+  "mazzel_youtube:JrrXIwYofb8": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-18T12:01+09:00",
+   "id": "mazzel_youtube:JrrXIwYofb8",
+   "kind": "video",
+   "published": "2026-12-17T16:11+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "Ep.79 | Christmas Party 2026 生配信🎄 [MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=JrrXIwYofb8"
+  },
   "mazzel_youtube:KH8uRJ2Sg3Y": {
    "all_day": false,
    "artists": [
@@ -5789,7 +5807,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-18T09:37+09:00",
+ "last_run": "2026-12-18T12:00+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/:2026-12-10T23:59+09:00": "2026-12-10T06:03+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/:2026-12-15T23:59+09:00": "2026-12-15T00:01+09:00",
@@ -5819,115 +5837,115 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 145,
    "kept": 96,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "manual": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-18T09:37+09:00",
+   "at": "2026-12-18T12:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
