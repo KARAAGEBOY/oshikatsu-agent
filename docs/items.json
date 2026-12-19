@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:12+09:00",
+ "generated_at": "2026-12-20T00:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -960,6 +960,24 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-05T23:36+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:0BMwLX4F1vg",
+   "kind": "video",
+   "title": "MAZZEL / Get Up And Dance-from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"- #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=0BMwLX4F1vg",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-19T22:06+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-20T00:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3055,22 +3073,22 @@
    "ticket_close": null
   },
   {
-   "id": "millionbillion:2026-12-05",
-   "kind": "event",
-   "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
-   "url": "https://www.j-wave.co.jp/original/millionbillion/",
-   "source": "millionbillion",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": null,
-   "start": "2026-12-06T00:00+09:00",
-   "end": "2026-12-06T01:00+09:00",
-   "all_day": false,
    "category": "radio",
+   "end": "2026-12-06T01:00+09:00",
    "first_seen": "2026-12-06T00:00+09:00",
+   "id": "millionbillion:2026-12-05",
+   "kind": "event",
+   "published": null,
+   "source": "millionbillion",
+   "start": "2026-12-06T00:00+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
+   "url": "https://www.j-wave.co.jp/original/millionbillion/"
   },
   {
    "id": "bmsg_calendar:fdb96ebe-edae-4516-9ff5-c1121d11affb",
@@ -3649,22 +3667,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:gqaa7AdF764",
-   "kind": "video",
-   "title": "#MAZZEL_Touch w/ #SEITA さん #HYUI さん #NEXZ ありがとうございました✨#NAOYA #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=gqaa7AdF764",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-02T18:36+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-02T18:36+09:00",
+   "id": "mazzel_youtube:gqaa7AdF764",
+   "kind": "video",
+   "published": "2026-12-02T18:36+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#MAZZEL_Touch w/ #SEITA さん #HYUI さん #NEXZ ありがとうございました✨#NAOYA #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=gqaa7AdF764"
   },
   {
    "id": "bmsg_calendar:8ca1f7c1-e6e3-43a9-9651-f5356424c86e",
