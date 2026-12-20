@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:01+09:00",
+ "generated_at": "2026-12-20T21:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -1014,6 +1014,42 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:IdUu7yvhb84",
+   "kind": "video",
+   "title": "- GAME ON,MAZZEL! - 👾MAZZEL Moment Box 2027🎮 Coming Soon...🎱 #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=IdUu7yvhb84",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-20T20:05+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-20T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_youtube:I4KL6w0LQn0",
+   "kind": "video",
+   "title": "🌲𝐷𝑒𝑐𝑜𝑟𝑎𝑡𝑒 𝑡ℎ𝑒 𝐶ℎ𝑟𝑖𝑠𝑡𝑚𝑎𝑠 𝑇𝑟𝑒𝑒 #STARGLOWクリスマスライブ #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=I4KL6w0LQn0",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-20T18:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-20T21:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3109,22 +3145,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:vUsB55Xsz70",
-   "kind": "video",
-   "title": "STARGLOW ‘Aurora’ TBS系「CDTVライブ！ライブ！」 #CDTVライブライブ  #CDTV #STARGLOW #SG_Aurora",
-   "url": "https://www.youtube.com/watch?v=vUsB55Xsz70",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-06T18:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-06T18:00+09:00",
+   "id": "starglow_youtube:vUsB55Xsz70",
+   "kind": "video",
+   "published": "2026-12-06T18:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "STARGLOW ‘Aurora’ TBS系「CDTVライブ！ライブ！」 #CDTVライブライブ  #CDTV #STARGLOW #SG_Aurora",
+   "url": "https://www.youtube.com/watch?v=vUsB55Xsz70"
   },
   {
    "all_day": false,
@@ -3505,22 +3541,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:KH8uRJ2Sg3Y",
-   "kind": "video",
-   "title": "#MAZZEL_Touch w/ #SOJUNGHWAN さん #TREASURE 中学生からの夢が叶いました！ありがとうございました💎#RYUKI #HAYATO #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=KH8uRJ2Sg3Y",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-04T12:42+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-04T12:42+09:00",
+   "id": "mazzel_youtube:KH8uRJ2Sg3Y",
+   "kind": "video",
+   "published": "2026-12-04T12:42+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#MAZZEL_Touch w/ #SOJUNGHWAN さん #TREASURE 中学生からの夢が叶いました！ありがとうございました💎#RYUKI #HAYATO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=KH8uRJ2Sg3Y"
   },
   {
    "id": "bmsg_calendar:e34dc88d-1d33-40b5-a868-8be77a72ef13",
