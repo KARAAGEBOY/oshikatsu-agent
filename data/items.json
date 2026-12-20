@@ -1317,6 +1317,24 @@
    "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-（群馬） OPEN 17:00 / START 18:00",
    "url": "https://calendar-bmsg.tokyo/"
   },
+  "bmsg_calendar:3e4f2c27-8133-4d02-8f5e-88163ba903b2": {
+   "all_day": true,
+   "artists": [
+    "HANA"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-20T14:03+09:00",
+   "id": "bmsg_calendar:3e4f2c27-8133-4d02-8f5e-88163ba903b2",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-01-10T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
+   "url": "https://mashle.pw/"
+  },
   "bmsg_calendar:3f109e0f-12f0-4e5f-ad72-3533f6487138": {
    "all_day": true,
    "artists": [
@@ -2239,6 +2257,24 @@
    "title": "iDoBuddy（FM大阪）",
    "url": "https://www.fmosaka.net/_sites/16783751"
   },
+  "bmsg_calendar:b50c4ca6-2fea-4fc3-a1e5-7b42123efac3": {
+   "all_day": true,
+   "artists": [
+    "HANA"
+   ],
+   "category": "other",
+   "end": null,
+   "first_seen": "2026-12-20T14:03+09:00",
+   "id": "bmsg_calendar:b50c4ca6-2fea-4fc3-a1e5-7b42123efac3",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-01-08T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「I'm not the Villain」Digital Release",
+   "url": "https://hana.b-rave.tokyo/music/im-not-the-villain/"
+  },
   "bmsg_calendar:b77d31b2-fd5c-47ef-8bb3-7664d7cecff3": {
    "all_day": false,
    "artists": [
@@ -2528,6 +2564,24 @@
    "ticket_open": null,
    "title": "第77回NHK紅白歌合戦（NHK）",
    "url": "https://nhk.or.jp/kouhaku/"
+  },
+  "bmsg_calendar:ee391c3c-9159-42cc-b922-84fa99691e7e": {
+   "all_day": true,
+   "artists": [
+    "HANA"
+   ],
+   "category": "other",
+   "end": null,
+   "first_seen": "2026-12-20T14:03+09:00",
+   "id": "bmsg_calendar:ee391c3c-9159-42cc-b922-84fa99691e7e",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-01-27T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「I'm not the Villain」CD Release",
+   "url": "https://hana.b-rave.tokyo/music/im-not-the-villain/"
   },
   "bmsg_calendar:ef79d5c3-6d5e-48be-a1bf-5e108cdcc517": {
    "all_day": false,
@@ -3253,6 +3307,42 @@
    "ticket_open": null,
    "title": "『HANA OFFICIAL LIGHT STICK』、『HANA 1st TOUR 2026 “Born to Bloom”』グッズEC販売について",
    "url": "https://hana.b-rave.tokyo/goods/261217/"
+  },
+  "hana_news:https://hana.b-rave.tokyo/?p=4484": {
+   "all_day": false,
+   "artists": [
+    "HANA"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-20T14:03+09:00",
+   "id": "hana_news:https://hana.b-rave.tokyo/?p=4484",
+   "kind": "news",
+   "published": "2026-12-20T13:15+09:00",
+   "source": "hana_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「I’m not the Villain」TVアニメ「マッシュル-MASHLE- 三魔対争神覚者最終試験編」オープニング主題歌に決定",
+   "url": "https://hana.b-rave.tokyo/music/im-not-the-villain/"
+  },
+  "hana_news:https://hana.b-rave.tokyo/?p=4484#air": {
+   "all_day": true,
+   "artists": [
+    "HANA"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-19T14:03+09:00",
+   "id": "hana_news:https://hana.b-rave.tokyo/?p=4484#air",
+   "kind": "event",
+   "published": null,
+   "source": "hana_news",
+   "start": "2027-01-09T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「I’m not the Villain」TVアニメ「マッシュル-MASHLE- 三魔対争神覚者最終試験編」オープニング主題歌に決定",
+   "url": "https://hana.b-rave.tokyo/music/im-not-the-villain/"
   },
   "hana_youtube:1PMYztQq4wo": {
    "all_day": false,
@@ -6134,7 +6224,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-20T12:00+09:00",
+ "last_run": "2026-12-20T14:03+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/63/:2026-12-10T23:59+09:00": "2026-12-10T06:03+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/:2026-12-15T23:59+09:00": "2026-12-15T00:01+09:00",
@@ -6168,118 +6258,115 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-20T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-20T14:03+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   },
   "bmsg_calendar": {
-   "at": "2026-12-20T12:00+09:00",
-   "fetched": 153,
-   "kept": 98,
+   "at": "2026-12-20T14:03+09:00",
+   "fetched": 156,
+   "kept": 101,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "manual": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-20T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-20T14:03+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   },
   "millionbillion": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-20T12:00+09:00",
+   "at": "2026-12-20T14:03+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-20T12:00+09:00",
-   "fetched": 15,
-   "kept": 15,
-   "ok": true
+   "at": "2026-12-20T14:03+09:00",
+   "error": "HTTP Error 503: Service Unavailable",
+   "ok": false
   }
  }
 }
