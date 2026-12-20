@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:03+09:00",
+ "generated_at": "2026-12-20T15:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -4764,22 +4764,22 @@
    "ticket_close": null
   },
   {
-   "id": "dunk_youtube:qtBsLCSRPrg",
-   "kind": "video",
-   "title": "「D.U.N.K. in the City」の幕開け #SKYHI #D_U_N_K_",
-   "url": "https://www.youtube.com/watch?v=qtBsLCSRPrg",
-   "source": "dunk_youtube",
+   "all_day": false,
    "artists": [
     "BMSG"
    ],
-   "published": "2026-11-23T20:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-23T20:00+09:00",
+   "id": "dunk_youtube:qtBsLCSRPrg",
+   "kind": "video",
+   "published": "2026-11-23T20:00+09:00",
+   "source": "dunk_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "「D.U.N.K. in the City」の幕開け #SKYHI #D_U_N_K_",
+   "url": "https://www.youtube.com/watch?v=qtBsLCSRPrg"
   },
   {
    "all_day": false,
@@ -5160,22 +5160,22 @@
    "url": "https://hana.b-rave.tokyo/media/magazine/261120/"
   },
   {
-   "id": "dunk_youtube:NwQE7RpF-tE",
-   "kind": "video",
-   "title": "1カットで描く音楽番組「D.U.N.K. in the City」#AyumuImazu #ONEOREIGHT  #MAZZEL｜11/21(土)14:30～放送📡",
-   "url": "https://www.youtube.com/watch?v=NwQE7RpF-tE",
-   "source": "dunk_youtube",
+   "all_day": false,
    "artists": [
     "BMSG"
    ],
-   "published": "2026-11-19T21:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-19T21:00+09:00",
+   "id": "dunk_youtube:NwQE7RpF-tE",
+   "kind": "video",
+   "published": "2026-11-19T21:00+09:00",
+   "source": "dunk_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "1カットで描く音楽番組「D.U.N.K. in the City」#AyumuImazu #ONEOREIGHT  #MAZZEL｜11/21(土)14:30～放送📡",
+   "url": "https://www.youtube.com/watch?v=NwQE7RpF-tE"
   },
   {
    "all_day": false,
@@ -5196,22 +5196,22 @@
    "url": "https://starglow.tokyo/news/media/1595/"
   },
   {
-   "id": "dunk_youtube:Jc_RJFhyOtc",
-   "kind": "video",
-   "title": "1カットで描く音楽番組「𝗗.𝗨.𝗡.𝗞. 𝗶𝗻 𝘁𝗵𝗲 𝗖𝗶𝘁𝘆」11/21(土)14:30～ 放送📺",
-   "url": "https://www.youtube.com/watch?v=Jc_RJFhyOtc",
-   "source": "dunk_youtube",
+   "all_day": false,
    "artists": [
     "BMSG"
    ],
-   "published": "2026-11-18T21:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-18T21:30+09:00",
+   "id": "dunk_youtube:Jc_RJFhyOtc",
+   "kind": "video",
+   "published": "2026-11-18T21:30+09:00",
+   "source": "dunk_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "1カットで描く音楽番組「𝗗.𝗨.𝗡.𝗞. 𝗶𝗻 𝘁𝗵𝗲 𝗖𝗶𝘁𝘆」11/21(土)14:30～ 放送📺",
+   "url": "https://www.youtube.com/watch?v=Jc_RJFhyOtc"
   },
   {
    "all_day": false,
