@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:01+09:00",
+ "generated_at": "2026-12-21T15:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -784,24 +784,6 @@
    "url": "https://www.tv-asahi.co.jp/music/"
   },
   {
-   "id": "starglow_stamen:2026-12-24",
-   "kind": "event",
-   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
-   "url": "https://www.joqr.co.jp/qr/program/stamen/",
-   "source": "starglow_stamen",
-   "artists": [
-    "STARGLOW"
-   ],
-   "published": null,
-   "start": "2026-12-25T01:00+09:00",
-   "end": "2026-12-25T01:30+09:00",
-   "all_day": false,
-   "category": "radio",
-   "first_seen": "2026-12-10T06:03+09:00",
-   "ticket_open": null,
-   "ticket_close": null
-  },
-  {
    "id": "bmsg_calendar:054e17d0-4a8b-4858-8ff4-15df7be0efa1",
    "kind": "event",
    "title": "『HANA 1st TOUR 2026 “Born to Bloom”』プライムビデオ武道館公演配信",
@@ -870,6 +852,24 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-18T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "bmsg_calendar:096c5be9-7813-4497-95b5-f86bac804e00",
+   "kind": "event",
+   "title": "STARGLOWのスタメン！（文化放送）",
+   "url": "https://www.joqr.co.jp/qr/program/stamen/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2026-12-24T01:00+09:00",
+   "end": "2026-12-24T01:30+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-21T15:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -1054,22 +1054,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:I4KL6w0LQn0",
-   "kind": "video",
-   "title": "🌲𝐷𝑒𝑐𝑜𝑟𝑎𝑡𝑒 𝑡ℎ𝑒 𝐶ℎ𝑟𝑖𝑠𝑡𝑚𝑎𝑠 𝑇𝑟𝑒𝑒 #STARGLOWクリスマスライブ #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=I4KL6w0LQn0",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-20T18:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-20T21:01+09:00",
+   "id": "starglow_youtube:I4KL6w0LQn0",
+   "kind": "video",
+   "published": "2026-12-20T18:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "🌲𝐷𝑒𝑐𝑜𝑟𝑎𝑡𝑒 𝑡ℎ𝑒 𝐶ℎ𝑟𝑖𝑠𝑡𝑚𝑎𝑠 𝑇𝑟𝑒𝑒 #STARGLOWクリスマスライブ #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=I4KL6w0LQn0"
   },
   {
    "id": "mazzel_youtube:Y2jgXQFQMgs",
@@ -1522,22 +1522,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:eWyvZV6sU1E",
-   "kind": "video",
-   "title": "STARGLOW 1st Fan Meeting -STAR CRUISE Special Edition- [Digest]",
-   "url": "https://www.youtube.com/watch?v=eWyvZV6sU1E",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-17T18:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-17T21:01+09:00",
+   "id": "starglow_youtube:eWyvZV6sU1E",
+   "kind": "video",
+   "published": "2026-12-17T18:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "STARGLOW 1st Fan Meeting -STAR CRUISE Special Edition- [Digest]",
+   "url": "https://www.youtube.com/watch?v=eWyvZV6sU1E"
   },
   {
    "id": "hana_news:https://hana.b-rave.tokyo/?p=4454",
@@ -1828,22 +1828,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:6YYH_0n8ais",
-   "kind": "video",
-   "title": "#fashion #archive #ootd #ruisoutfit #RUI #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=6YYH_0n8ais",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-15T18:01+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-15T21:01+09:00",
+   "id": "starglow_youtube:6YYH_0n8ais",
+   "kind": "video",
+   "published": "2026-12-15T18:01+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#fashion #archive #ootd #ruisoutfit #RUI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=6YYH_0n8ais"
   },
   {
    "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/100/",
@@ -2026,22 +2026,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:BltvnoF86CA",
-   "kind": "video",
-   "title": "#HappyGOICHIday #GOICHI #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=BltvnoF86CA",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-14T18:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-14T21:01+09:00",
+   "id": "starglow_youtube:BltvnoF86CA",
+   "kind": "video",
+   "published": "2026-12-14T18:30+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#HappyGOICHIday #GOICHI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=BltvnoF86CA"
   },
   {
    "id": "mazzel_youtube:BfBCwIRVrwQ",
@@ -2080,22 +2080,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:QzewfcdtV6w",
-   "kind": "video",
-   "title": "20 years #2 / GOICHI #HappyGOICHIday #GOICHI #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=QzewfcdtV6w",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-14T16:15+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-14T18:01+09:00",
+   "id": "starglow_youtube:QzewfcdtV6w",
+   "kind": "video",
+   "published": "2026-12-14T16:15+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "20 years #2 / GOICHI #HappyGOICHIday #GOICHI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=QzewfcdtV6w"
   },
   {
    "id": "bmsg_calendar:bba2948f-6692-4478-82b4-240a6beb26e6",
@@ -2134,22 +2134,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:MSP8lLG8iuE",
-   "kind": "video",
-   "title": "20 years #2 / GOICHI",
-   "url": "https://www.youtube.com/watch?v=MSP8lLG8iuE",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-14T00:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-14T03:01+09:00",
+   "id": "starglow_youtube:MSP8lLG8iuE",
+   "kind": "video",
+   "published": "2026-12-14T00:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "20 years #2 / GOICHI",
+   "url": "https://www.youtube.com/watch?v=MSP8lLG8iuE"
   },
   {
    "id": "befirst_youtube:R4OGrIP8QdQ",
@@ -2242,40 +2242,40 @@
    "ticket_close": null
   },
   {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-13T14:58+09:00",
    "id": "starglow_youtube:vG5_32hXYeU",
    "kind": "video",
-   "title": "完成★初のメンプログッズお披露目SHOW [#16]",
-   "url": "https://www.youtube.com/watch?v=vG5_32hXYeU",
-   "source": "starglow_youtube",
-   "artists": [
-    "STARGLOW"
-   ],
    "published": "2026-12-13T18:00+09:00",
+   "source": "starglow_youtube",
    "start": null,
-   "end": null,
-   "all_day": false,
-   "category": "video",
-   "first_seen": "2026-12-13T14:58+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "完成★初のメンプログッズお披露目SHOW [#16]",
+   "url": "https://www.youtube.com/watch?v=vG5_32hXYeU"
   },
   {
-   "id": "starglow_youtube:_ukwunJbhEs",
-   "kind": "video",
-   "title": "Beep Beep🖐️🖐️ #TAIKI #GOICHI #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=_ukwunJbhEs",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-13T14:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-13T14:58+09:00",
+   "id": "starglow_youtube:_ukwunJbhEs",
+   "kind": "video",
+   "published": "2026-12-13T14:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Beep Beep🖐️🖐️ #TAIKI #GOICHI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=_ukwunJbhEs"
   },
   {
    "id": "millionbillion:2026-12-12",
@@ -2350,22 +2350,22 @@
    "ticket_close": "2026-12-15T23:59+09:00"
   },
   {
-   "id": "starglow_youtube:UPPWZD3nCl8",
-   "kind": "video",
-   "title": "Aurora with Choreographer #三浦大知 #STARGLOW #SG_Aurora",
-   "url": "https://www.youtube.com/watch?v=UPPWZD3nCl8",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-12T13:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-12T18:01+09:00",
+   "id": "starglow_youtube:UPPWZD3nCl8",
+   "kind": "video",
+   "published": "2026-12-12T13:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Aurora with Choreographer #三浦大知 #STARGLOW #SG_Aurora",
+   "url": "https://www.youtube.com/watch?v=UPPWZD3nCl8"
   },
   {
    "id": "bmsg_calendar:f58806c9-e7ed-4123-b7e4-33274bd5cef6",
@@ -2422,22 +2422,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:2NJMV4s2118",
-   "kind": "video",
-   "title": "待望企画★メンプログッズを考案しよう！ [#15]",
-   "url": "https://www.youtube.com/watch?v=2NJMV4s2118",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-11T18:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-11T12:01+09:00",
+   "id": "starglow_youtube:2NJMV4s2118",
+   "kind": "video",
+   "published": "2026-12-11T18:30+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "待望企画★メンプログッズを考案しよう！ [#15]",
+   "url": "https://www.youtube.com/watch?v=2NJMV4s2118"
   },
   {
    "id": "bmsg_calendar:55a516af-c3e9-4143-9a73-a8476310337d",
@@ -2494,22 +2494,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:Lug_8E7nzqo",
-   "kind": "video",
-   "title": "Aurora with Choreographer #三浦大知 #GOICHI #TAIKI #STARGLOW #SG_Aurora",
-   "url": "https://www.youtube.com/watch?v=Lug_8E7nzqo",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-11T14:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-11T14:54+09:00",
+   "id": "starglow_youtube:Lug_8E7nzqo",
+   "kind": "video",
+   "published": "2026-12-11T14:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Aurora with Choreographer #三浦大知 #GOICHI #TAIKI #STARGLOW #SG_Aurora",
+   "url": "https://www.youtube.com/watch?v=Lug_8E7nzqo"
   },
   {
    "id": "bmsg_calendar:f6b6336e-774a-4d5c-96f8-ec137a8fcfb6",
@@ -2530,22 +2530,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:jf7f1uijw-8",
-   "kind": "video",
-   "title": "#supportedbydior #diorholiday #スウィートアトリエオブドリームズ #GOICHI #TAIKI #KANON #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=jf7f1uijw-8",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-11T10:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-11T12:01+09:00",
+   "id": "starglow_youtube:jf7f1uijw-8",
+   "kind": "video",
+   "published": "2026-12-11T10:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#supportedbydior #diorholiday #スウィートアトリエオブドリームズ #GOICHI #TAIKI #KANON #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=jf7f1uijw-8"
   },
   {
    "id": "bmsg_calendar:304165b7-9a56-4da3-8eb1-b1981020b02a",
@@ -2656,22 +2656,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:G7yt0eCg26s",
-   "kind": "video",
-   "title": "Aurora with Choreographer #三浦大知 #RUI #ADAM  #KANON #STARGLOW #SG_Aurora",
-   "url": "https://www.youtube.com/watch?v=G7yt0eCg26s",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-10T19:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-10T21:01+09:00",
+   "id": "starglow_youtube:G7yt0eCg26s",
+   "kind": "video",
+   "published": "2026-12-10T19:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Aurora with Choreographer #三浦大知 #RUI #ADAM  #KANON #STARGLOW #SG_Aurora",
+   "url": "https://www.youtube.com/watch?v=G7yt0eCg26s"
   },
   {
    "id": "hana_news:https://hana.b-rave.tokyo/?p=4393",
@@ -2692,22 +2692,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:khRWEN1FnAc",
-   "kind": "video",
-   "title": "S Cawaii! ME 2027 WINTER Behind #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=khRWEN1FnAc",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-10T17:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-10T17:38+09:00",
+   "id": "starglow_youtube:khRWEN1FnAc",
+   "kind": "video",
+   "published": "2026-12-10T17:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "S Cawaii! ME 2027 WINTER Behind #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=khRWEN1FnAc"
   },
   {
    "id": "starglow_news:1658",
@@ -2818,22 +2818,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:ev-g2L8oTI0",
-   "kind": "video",
-   "title": "Aurora with Choreographer #三浦大知 #STARGLOW #SG_Aurora",
-   "url": "https://www.youtube.com/watch?v=ev-g2L8oTI0",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-09T19:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-10T06:03+09:00",
+   "id": "starglow_youtube:ev-g2L8oTI0",
+   "kind": "video",
+   "published": "2026-12-09T19:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Aurora with Choreographer #三浦大知 #STARGLOW #SG_Aurora",
+   "url": "https://www.youtube.com/watch?v=ev-g2L8oTI0"
   },
   {
    "id": "hana_youtube:NEO1UC6B1Dk",
@@ -6277,24 +6277,6 @@
    "first_seen": "2026-10-14T19:59+09:00",
    "ticket_open": null,
    "ticket_close": null
-  },
-  {
-   "all_day": false,
-   "artists": [
-    "BE:FIRST"
-   ],
-   "category": "ticket",
-   "end": null,
-   "first_seen": "2026-06-24T14:59+09:00",
-   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/31/",
-   "kind": "news",
-   "published": "2026-06-24T14:59+09:00",
-   "source": "befirst_tour",
-   "start": null,
-   "ticket_close": "2026-07-05T23:59+09:00",
-   "ticket_open": "2026-06-24T15:00+09:00",
-   "title": "ローソンチケット(Lencore・プレリクエスト)先行のご案内",
-   "url": "https://befirst.tokyo/tour/dometour2027/news/31/"
   }
  ]
 }
