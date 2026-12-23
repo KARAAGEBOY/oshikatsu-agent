@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:01+09:00",
+ "generated_at": "2026-12-23T19:04+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -949,6 +949,42 @@
    "ticket_close": null
   },
   {
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5832",
+   "kind": "news",
+   "title": "MAZZEL初となるドームツアー「FINAL MISSION: MAZZEL DOME TOUR 2027」 開催決定！",
+   "url": "https://mazzel.tokyo/news/5832/",
+   "source": "mazzel_news",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-23T18:58+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "live",
+   "first_seen": "2026-12-23T19:03+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:bgBp9_f85zs",
+   "kind": "video",
+   "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- 12/23(水)熊本城ホール公演 -YouTube Live-",
+   "url": "https://www.youtube.com/watch?v=bgBp9_f85zs",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-23T18:40+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-23T18:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:d9b39929-df46-4395-9fca-0aa32973bb55",
    "kind": "event",
    "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- 熊本城ホール公演 一部YouTube生配信",
@@ -1197,24 +1233,6 @@
    "all_day": false,
    "category": "video",
    "first_seen": "2026-12-22T19:17+09:00",
-   "ticket_open": null,
-   "ticket_close": null
-  },
-  {
-   "id": "mazzel_youtube:bgBp9_f85zs",
-   "kind": "video",
-   "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- 12/23(水)熊本城ホール公演 -YouTube Live-",
-   "url": "https://www.youtube.com/watch?v=bgBp9_f85zs",
-   "source": "mazzel_youtube",
-   "artists": [
-    "MAZZEL"
-   ],
-   "published": "2026-12-22T16:53+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "category": "video",
-   "first_seen": "2026-12-23T18:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3397,22 +3415,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_news:https://mazzel.tokyo/?p=5807",
-   "kind": "news",
-   "title": "「anan」2524号 スペシャルエディション",
-   "url": "https://mazzel.tokyo/media/5807/",
-   "source": "mazzel_news",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-08T13:19+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "magazine",
+   "end": null,
    "first_seen": "2026-12-08T13:25+09:00",
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5807",
+   "kind": "news",
+   "published": "2026-12-08T13:19+09:00",
+   "source": "mazzel_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "「anan」2524号 スペシャルエディション",
+   "url": "https://mazzel.tokyo/media/5807/"
   },
   {
    "id": "bmsg_calendar:c9b7032d-8e0b-44dd-aec0-37b4a5e70cbd",
