@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:01+09:00",
+ "generated_at": "2026-12-24T04:00+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -967,6 +967,24 @@
    "ticket_close": null
   },
   {
+   "id": "bmsg_calendar:cfd0eacb-e286-4305-8b3c-7303b9b582c9",
+   "kind": "event",
+   "title": "「hurry back again」Digital Release",
+   "url": "https://hana.b-rave.tokyo/music/hurrybackagain-digitalrelease/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "HANA"
+   ],
+   "published": null,
+   "start": "2026-12-24T00:00+09:00",
+   "end": null,
+   "all_day": true,
+   "category": "other",
+   "first_seen": "2026-12-24T00:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:f56d83c8-2595-457d-9bdf-dbd5ab5349fc",
    "kind": "event",
    "title": "「smart」2月号",
@@ -1017,24 +1035,6 @@
    "all_day": false,
    "category": "release",
    "first_seen": "2026-12-24T03:00+09:00",
-   "ticket_open": null,
-   "ticket_close": null
-  },
-  {
-   "id": "bmsg_calendar:cfd0eacb-e286-4305-8b3c-7303b9b582c9",
-   "kind": "event",
-   "title": "「hurry back again」Digital Release",
-   "url": "https://hana.b-rave.tokyo/music/hurrybackagain-digitalrelease/",
-   "source": "bmsg_calendar",
-   "artists": [
-    "HANA"
-   ],
-   "published": null,
-   "start": "2026-12-24T00:00+09:00",
-   "end": null,
-   "all_day": true,
-   "category": "other",
-   "first_seen": "2026-12-24T00:00+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
