@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:01+09:00",
+ "generated_at": "2026-12-24T03:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -999,6 +999,42 @@
    "all_day": false,
    "category": "release",
    "first_seen": "2026-12-24T00:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "hana_news:https://hana.b-rave.tokyo/?p=4518",
+   "kind": "news",
+   "title": "12月24日(木)ちゃんみな & HANA & ふみの & TAKARA「hurry back again」デジタルリリース",
+   "url": "https://hana.b-rave.tokyo/music/hurrybackagain-digitalrelease/",
+   "source": "hana_news",
+   "artists": [
+    "HANA"
+   ],
+   "published": "2026-12-24T00:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "release",
+   "first_seen": "2026-12-24T03:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "bmsg_calendar:cfd0eacb-e286-4305-8b3c-7303b9b582c9",
+   "kind": "event",
+   "title": "「hurry back again」Digital Release",
+   "url": "https://hana.b-rave.tokyo/music/hurrybackagain-digitalrelease/",
+   "source": "bmsg_calendar",
+   "artists": [
+    "HANA"
+   ],
+   "published": null,
+   "start": "2026-12-24T00:00+09:00",
+   "end": null,
+   "all_day": true,
+   "category": "other",
+   "first_seen": "2026-12-24T00:00+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -4588,22 +4624,22 @@
    "url": "https://www.youtube.com/watch?v=a9VrIrduJX0"
   },
   {
-   "id": "hana_news:https://hana.b-rave.tokyo/?p=4338",
-   "kind": "news",
-   "title": "12月14日(月) TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」HANAフェス 7曲披露",
-   "url": "https://hana.b-rave.tokyo/media/tv/261201/",
-   "source": "hana_news",
+   "all_day": false,
    "artists": [
     "HANA"
    ],
-   "published": "2026-12-01T10:55+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "tv",
+   "end": null,
    "first_seen": "2026-12-01T10:55+09:00",
+   "id": "hana_news:https://hana.b-rave.tokyo/?p=4338",
+   "kind": "news",
+   "published": "2026-12-01T10:55+09:00",
+   "source": "hana_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "12月14日(月) TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」HANAフェス 7曲披露",
+   "url": "https://hana.b-rave.tokyo/media/tv/261201/"
   },
   {
    "id": "befirst_youtube:3VUEX7dyro0",
