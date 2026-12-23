@@ -252,6 +252,24 @@
    "title": "BE:FIRST 出演 UVERworld VS シリーズ「UVERworld vs BE:FIRST」公式チケットリセールのご案内",
    "url": "https://befirst.tokyo/news/261226-uver-resale/"
   },
+  "befirst_news:https://befirst.tokyo/?p=7255": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "tv",
+   "end": null,
+   "first_seen": "2026-12-23T18:00+09:00",
+   "id": "befirst_news:https://befirst.tokyo/?p=7255",
+   "kind": "news",
+   "published": "2026-12-23T16:29+09:00",
+   "source": "befirst_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "2026/12/31(木) TBS系「CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027」BE:FIRST 出演",
+   "url": "https://befirst.tokyo/media/tv/261231-cdtv/"
+  },
   "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/100/": {
    "all_day": false,
    "artists": [
@@ -1080,6 +1098,24 @@
    "ticket_open": null,
    "title": "'YOLO -You Only Live Once-'  Digital Release",
    "url": "https://bmsg.tokyo/release/teamc-yolo/"
+  },
+  "bmsg_calendar:0f26f61a-c2b9-4c03-b5d7-9bb8876efaf9": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "radio",
+   "end": "2027-01-01T17:55+09:00",
+   "first_seen": "2026-12-23T18:01+09:00",
+   "id": "bmsg_calendar:0f26f61a-c2b9-4c03-b5d7-9bb8876efaf9",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-01-01T09:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "SLAM JAM（J-WAVE NEW YEAR SPECIAL）",
+   "url": "https://j-wave.co.jp/holiday/20270101/"
   },
   "bmsg_calendar:11e2d7a5-158c-41de-83ba-e9ef53786138": {
    "all_day": false,
@@ -3473,6 +3509,24 @@
    "title": "12月31日(木) TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.」出演",
    "url": "https://hana.b-rave.tokyo/media/tv/261222/"
   },
+  "hana_news:https://hana.b-rave.tokyo/?p=4523": {
+   "all_day": false,
+   "artists": [
+    "HANA"
+   ],
+   "category": "goods",
+   "end": null,
+   "first_seen": "2026-12-23T18:00+09:00",
+   "id": "hana_news:https://hana.b-rave.tokyo/?p=4523",
+   "kind": "news",
+   "published": "2026-12-23T16:00+09:00",
+   "source": "hana_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "2027年1月8日(金)配信「I’m not the Villain」iTunesプリオーダー / キャンペーン決定",
+   "url": "https://hana.b-rave.tokyo/music/imnotthevillain-preorder/"
+  },
   "hana_youtube:0Za4hRflnbY": {
    "all_day": false,
    "artists": [
@@ -5004,6 +5058,24 @@
    "title": "Ep.76 | 【誰？】鋭い質問で正体を暴け！私は誰ですかゲーム！[MAZZEL ROOM #まぜべや 🛋️]",
    "url": "https://www.youtube.com/watch?v=a9VrIrduJX0"
   },
+  "mazzel_youtube:bgBp9_f85zs": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-23T18:01+09:00",
+   "id": "mazzel_youtube:bgBp9_f85zs",
+   "kind": "video",
+   "published": "2026-12-22T16:53+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- 12/23(水)熊本城ホール公演 -YouTube Live-",
+   "url": "https://www.youtube.com/watch?v=bgBp9_f85zs"
+  },
   "mazzel_youtube:gqaa7AdF764": {
    "all_day": false,
    "artists": [
@@ -6298,6 +6370,24 @@
    "title": "no fashion no life #QJ_Monologue #RUI #STARGLOW",
    "url": "https://www.youtube.com/watch?v=VzSQDlnG1T8"
   },
+  "starglow_youtube:Xw0ftLiTIJU": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-23T18:01+09:00",
+   "id": "starglow_youtube:Xw0ftLiTIJU",
+   "kind": "video",
+   "published": "2026-12-23T12:06+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "넌 그럴수록 행복해야 돼 #haruharu #RUI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=Xw0ftLiTIJU"
+  },
   "starglow_youtube:YdQsmrMEcVU": {
    "all_day": false,
    "artists": [
@@ -6605,7 +6695,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-23T15:00+09:00",
+ "last_run": "2026-12-23T18:00+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/100/:2026-12-23T23:59+09:00": "2026-12-23T00:01+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/103/:2026-12-23T23:59+09:00": "2026-12-23T00:01+09:00",
@@ -6645,113 +6735,118 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-23T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-23T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-23T15:00+09:00",
-   "fetched": 167,
-   "kept": 104,
+   "at": "2026-12-23T18:00+09:00",
+   "fetched": 168,
+   "kept": 105,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 10,
    "kept": 4,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-23T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-23T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "hana_news": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-23T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-23T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "manual": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-23T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-23T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-23T15:00+09:00",
+   "at": "2026-12-23T18:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-23T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-23T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   }
  }
 }
