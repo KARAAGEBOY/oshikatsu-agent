@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:01+09:00",
+ "generated_at": "2026-12-24T15:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -582,11 +582,11 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_thebase:2026-12-31",
+   "id": "bmsg_calendar:c70f1406-079c-40be-8afe-607ad9d03f00",
    "kind": "event",
-   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
+   "title": "STARGLOW THE BASE（TBSラジオ）",
    "url": "https://www.tbsradio.jp/sg/",
-   "source": "starglow_thebase",
+   "source": "bmsg_calendar",
    "artists": [
     "STARGLOW"
    ],
@@ -595,7 +595,7 @@
    "end": "2026-12-31T22:55+09:00",
    "all_day": false,
    "category": "radio",
-   "first_seen": "2026-12-17T00:01+09:00",
+   "first_seen": "2026-12-24T15:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -949,6 +949,24 @@
    "ticket_close": null
   },
   {
+   "id": "mazzel_news:https://mazzel.tokyo/?p=5835",
+   "kind": "news",
+   "title": "「MAZZEL Moment Box 2027」 販売のお知らせ",
+   "url": "https://mazzel.tokyo/news/5835/",
+   "source": "mazzel_news",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-24T12:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "goods",
+   "first_seen": "2026-12-24T12:00+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "starglow_news:1692",
    "kind": "news",
    "title": "「STARGLOW Moment Box 2027」 販売のお知らせ",
@@ -967,20 +985,20 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_news:https://mazzel.tokyo/?p=5835",
+   "id": "hana_news:https://hana.b-rave.tokyo/?p=4534",
    "kind": "news",
-   "title": "「MAZZEL Moment Box 2027」 販売のお知らせ",
-   "url": "https://mazzel.tokyo/news/5835/",
-   "source": "mazzel_news",
+   "title": "「HANA Moment Box 2027」受注販売について",
+   "url": "https://hana.b-rave.tokyo/goods/momentbox2027-goods/",
+   "source": "hana_news",
    "artists": [
-    "MAZZEL"
+    "HANA"
    ],
    "published": "2026-12-24T12:00+09:00",
    "start": null,
    "end": null,
    "all_day": false,
    "category": "goods",
-   "first_seen": "2026-12-24T12:00+09:00",
+   "first_seen": "2026-12-24T15:00+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -4336,22 +4354,22 @@
    "ticket_close": null
   },
   {
-   "id": "hana_news:https://hana.b-rave.tokyo/?p=4347",
-   "kind": "news",
-   "title": "12月23日(水) 1st Album「HANA」アナログレコード盤リリース (完全生産限定)",
-   "url": "https://hana.b-rave.tokyo/music/1st-album-hana-lprelease/",
-   "source": "hana_news",
+   "all_day": false,
    "artists": [
     "HANA"
    ],
-   "published": "2026-12-03T12:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "release",
+   "end": null,
    "first_seen": "2026-12-03T12:00+09:00",
+   "id": "hana_news:https://hana.b-rave.tokyo/?p=4347",
+   "kind": "news",
+   "published": "2026-12-03T12:00+09:00",
+   "source": "hana_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "12月23日(水) 1st Album「HANA」アナログレコード盤リリース (完全生産限定)",
+   "url": "https://hana.b-rave.tokyo/music/1st-album-hana-lprelease/"
   },
   {
    "id": "bmsg_calendar:b0f629e0-352c-4c0d-a351-0557f5153921",

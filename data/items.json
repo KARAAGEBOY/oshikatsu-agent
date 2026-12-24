@@ -2546,6 +2546,24 @@
    "title": "「東京カレンダー」3月号 特別増刊",
    "url": "https://tokyo-calendar.jp/article/29961?ref=top_latest_article"
   },
+  "bmsg_calendar:c70f1406-079c-40be-8afe-607ad9d03f00": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "radio",
+   "end": "2026-12-31T22:55+09:00",
+   "first_seen": "2026-12-24T15:01+09:00",
+   "id": "bmsg_calendar:c70f1406-079c-40be-8afe-607ad9d03f00",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-31T22:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOW THE BASE（TBSラジオ）",
+   "url": "https://www.tbsradio.jp/sg/"
+  },
   "bmsg_calendar:c9b7032d-8e0b-44dd-aec0-37b4a5e70cbd": {
    "all_day": false,
    "artists": [
@@ -3616,6 +3634,24 @@
    "ticket_open": null,
    "title": "2027年1月8日(金)配信「I’m not the Villain」iTunesプリオーダー / キャンペーン決定",
    "url": "https://hana.b-rave.tokyo/music/imnotthevillain-preorder/"
+  },
+  "hana_news:https://hana.b-rave.tokyo/?p=4534": {
+   "all_day": false,
+   "artists": [
+    "HANA"
+   ],
+   "category": "goods",
+   "end": null,
+   "first_seen": "2026-12-24T15:00+09:00",
+   "id": "hana_news:https://hana.b-rave.tokyo/?p=4534",
+   "kind": "news",
+   "published": "2026-12-24T12:00+09:00",
+   "source": "hana_news",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "「HANA Moment Box 2027」受注販売について",
+   "url": "https://hana.b-rave.tokyo/goods/momentbox2027-goods/"
   },
   "hana_youtube:0Za4hRflnbY": {
    "all_day": false,
@@ -6262,24 +6298,6 @@
    "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
    "url": "https://www.tbsradio.jp/sg/"
   },
-  "starglow_thebase:2026-12-31": {
-   "all_day": false,
-   "artists": [
-    "STARGLOW"
-   ],
-   "category": "radio",
-   "end": "2026-12-31T22:55+09:00",
-   "first_seen": "2026-12-17T00:01+09:00",
-   "id": "starglow_thebase:2026-12-31",
-   "kind": "event",
-   "published": null,
-   "source": "starglow_thebase",
-   "start": "2026-12-31T22:00+09:00",
-   "ticket_close": null,
-   "ticket_open": null,
-   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
-   "url": "https://www.tbsradio.jp/sg/"
-  },
   "starglow_thebase:2027-01-07": {
    "all_day": false,
    "artists": [
@@ -6911,7 +6929,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-24T12:00+09:00",
+ "last_run": "2026-12-24T15:00+09:00",
  "notified": {
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/100/:2026-12-23T23:59+09:00": "2026-12-23T00:01+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/103/:2026-12-23T23:59+09:00": "2026-12-23T00:01+09:00",
@@ -6953,111 +6971,111 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "error": "HTTP Error 503: Service Unavailable",
    "ok": false
   },
   "bmsg_calendar": {
-   "at": "2026-12-24T12:00+09:00",
-   "fetched": 169,
-   "kept": 106,
+   "at": "2026-12-24T15:00+09:00",
+   "fetched": 175,
+   "kept": 107,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 10,
    "kept": 5,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "error": "HTTP Error 503: Service Unavailable",
    "ok": false
   },
   "hana_news": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "error": "HTTP Error 503: Service Unavailable",
    "ok": false
   },
   "manual": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "error": "HTTP Error 503: Service Unavailable",
    "ok": false
   },
   "millionbillion": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 5,
    "kept": 5,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "fetched": 5,
    "kept": 5,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-24T12:00+09:00",
+   "at": "2026-12-24T15:00+09:00",
    "error": "HTTP Error 503: Service Unavailable",
    "ok": false
   }
