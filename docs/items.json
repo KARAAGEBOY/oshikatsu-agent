@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:01+09:00",
+ "generated_at": "2026-12-24T09:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -949,6 +949,24 @@
    "ticket_close": null
   },
   {
+   "id": "mazzel_youtube:NjeqPfTyOy8",
+   "kind": "video",
+   "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- 12/23(水)熊本城ホール公演 -YouTube Live-",
+   "url": "https://www.youtube.com/watch?v=NjeqPfTyOy8",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-24T08:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-24T09:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:096c5be9-7813-4497-95b5-f86bac804e00",
    "kind": "event",
    "title": "STARGLOWのスタメン！（文化放送）",
@@ -1075,22 +1093,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:bgBp9_f85zs",
-   "kind": "video",
-   "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- 12/23(水)熊本城ホール公演 -YouTube Live-",
-   "url": "https://www.youtube.com/watch?v=bgBp9_f85zs",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-23T18:40+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-23T18:01+09:00",
+   "id": "mazzel_youtube:bgBp9_f85zs",
+   "kind": "video",
+   "published": "2026-12-23T18:40+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- 12/23(水)熊本城ホール公演 -YouTube Live-",
+   "url": "https://www.youtube.com/watch?v=bgBp9_f85zs"
   },
   {
    "id": "bmsg_calendar:d9b39929-df46-4395-9fca-0aa32973bb55",
