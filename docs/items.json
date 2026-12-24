@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:01+09:00",
+ "generated_at": "2026-12-24T19:26+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -945,6 +945,24 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-18T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_youtube:JlMFjthK_zw",
+   "kind": "video",
+   "title": "粉雪 covered by RUI・GOICHI #STARGLOWクリスマスライブ #RUI #GOICHI #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=JlMFjthK_zw",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2026-12-24T18:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-24T19:26+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3109,22 +3127,22 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:2NJMV4s2118",
-   "kind": "video",
-   "title": "待望企画★メンプログッズを考案しよう！ [#15]",
-   "url": "https://www.youtube.com/watch?v=2NJMV4s2118",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-11T18:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-11T12:01+09:00",
+   "id": "starglow_youtube:2NJMV4s2118",
+   "kind": "video",
+   "published": "2026-12-11T18:30+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "待望企画★メンプログッズを考案しよう！ [#15]",
+   "url": "https://www.youtube.com/watch?v=2NJMV4s2118"
   },
   {
    "id": "bmsg_calendar:55a516af-c3e9-4143-9a73-a8476310337d",
