@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:01+09:00",
+ "generated_at": "2026-12-25T00:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -395,6 +395,24 @@
    "all_day": true,
    "category": "tv",
    "first_seen": "2026-12-19T14:03+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_annx:2027-01-08",
+   "kind": "event",
+   "title": "STARGLOWのオールナイトニッポンX（ニッポン放送・毎月第2金曜 24:00〜）",
+   "url": "https://www.allnightnippon.com/starglow/",
+   "source": "starglow_annx",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": null,
+   "start": "2027-01-09T00:00+09:00",
+   "end": "2027-01-09T01:00+09:00",
+   "all_day": false,
+   "category": "radio",
+   "first_seen": "2026-12-25T00:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -945,6 +963,24 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-18T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:WyVms0-OiDM",
+   "kind": "video",
+   "title": "MAZZEL / Round 12 -Dance Performance Video-#MAZZEL_Round12 #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=WyVms0-OiDM",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-24T21:38+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-25T00:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3631,22 +3667,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:7ETzUN2mxS0",
-   "kind": "video",
-   "title": "MAZZEL / Only You -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"-",
-   "url": "https://www.youtube.com/watch?v=7ETzUN2mxS0",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-08T21:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-09T03:30+09:00",
+   "id": "mazzel_youtube:7ETzUN2mxS0",
+   "kind": "video",
+   "published": "2026-12-08T21:00+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MAZZEL / Only You -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"-",
+   "url": "https://www.youtube.com/watch?v=7ETzUN2mxS0"
   },
   {
    "id": "starglow_news:1656",
