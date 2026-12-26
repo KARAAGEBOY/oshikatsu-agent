@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:02+09:00",
+ "generated_at": "2026-12-26T21:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -767,6 +767,42 @@
    "ticket_close": null
   },
   {
+   "id": "mazzel_youtube:lfjYtnn-Xpo",
+   "kind": "video",
+   "title": "カイセイさんぽ #04 〜広島(朝)⛅️編〜",
+   "url": "https://www.youtube.com/watch?v=lfjYtnn-Xpo",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-26T21:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-26T18:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "mazzel_youtube:ubvo7vW6MBw",
+   "kind": "video",
+   "title": "「COUNTDOWN JAPAN 26/27 supported by au」ありがとうございました🔥#CDJ2627 #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=ubvo7vW6MBw",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-26T20:23+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-26T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "starglow_youtube:taz_aJJEkDo",
    "kind": "video",
    "title": "STARGLOW / Moonchaser [BMSG FES'26] DAY1",
@@ -835,24 +871,6 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-11T21:01+09:00",
-   "ticket_open": null,
-   "ticket_close": null
-  },
-  {
-   "id": "mazzel_youtube:lfjYtnn-Xpo",
-   "kind": "video",
-   "title": "カイセイさんぽ #04 〜広島(朝)⛅️編〜",
-   "url": "https://www.youtube.com/watch?v=lfjYtnn-Xpo",
-   "source": "mazzel_youtube",
-   "artists": [
-    "MAZZEL"
-   ],
-   "published": "2026-12-26T01:02+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
-   "category": "video",
-   "first_seen": "2026-12-26T18:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -2803,22 +2821,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:KeO4PNMBXHY",
-   "kind": "video",
-   "title": "この動きどうやんの #KAIRYU #RYUKI #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=KeO4PNMBXHY",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-15T20:46+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-16T00:01+09:00",
+   "id": "mazzel_youtube:KeO4PNMBXHY",
+   "kind": "video",
+   "published": "2026-12-15T20:46+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "この動きどうやんの #KAIRYU #RYUKI #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=KeO4PNMBXHY"
   },
   {
    "all_day": false,
