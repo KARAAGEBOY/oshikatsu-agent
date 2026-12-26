@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:01+09:00",
+ "generated_at": "2026-12-27T00:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -3307,22 +3307,22 @@
    "url": "https://www.youtube.com/watch?v=_ukwunJbhEs"
   },
   {
-   "id": "millionbillion:2026-12-12",
-   "kind": "event",
-   "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
-   "url": "https://www.j-wave.co.jp/original/millionbillion/",
-   "source": "millionbillion",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": null,
-   "start": "2026-12-13T00:00+09:00",
-   "end": "2026-12-13T01:00+09:00",
-   "all_day": false,
    "category": "radio",
+   "end": "2026-12-13T01:00+09:00",
    "first_seen": "2026-12-05T23:36+09:00",
+   "id": "millionbillion:2026-12-12",
+   "kind": "event",
+   "published": null,
+   "source": "millionbillion",
+   "start": "2026-12-13T00:00+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MILLION BILLION（J-WAVE・毎週土曜 24:00〜）",
+   "url": "https://www.j-wave.co.jp/original/millionbillion/"
   },
   {
    "id": "bmsg_calendar:15f6cada-c808-469d-8143-8508ac03df68",
