@@ -414,6 +414,24 @@
    "title": "公式リセールサービス「AnyPASS STORE」のご案内",
    "url": "https://befirst.tokyo/tour/dometour2027/news/124/"
   },
+  "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/128/": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2026-12-27T18:01+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/128/",
+   "kind": "news",
+   "published": "2026-12-27T17:59+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "BE:FIRST Official Fan Club / B-Town ブースのご案内",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/128/"
+  },
   "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/41/": {
    "all_day": false,
    "artists": [
@@ -4932,6 +4950,24 @@
    "title": "MAZZEL / Touch -from BMSG FES'26-#MAZZEL_Touch #MAZZEL",
    "url": "https://www.youtube.com/watch?v=-ZO0khO-wRw"
   },
+  "mazzel_youtube:-chtX_kYxC4": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-27T18:01+09:00",
+   "id": "mazzel_youtube:-chtX_kYxC4",
+   "kind": "video",
+   "published": "2026-12-26T01:05+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "MAZZEL VLOG #まぜろぐ [MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- / -Tour Vlog Part.1-]",
+   "url": "https://www.youtube.com/watch?v=-chtX_kYxC4"
+  },
   "mazzel_youtube:-gc11IRQsWM": {
    "all_day": false,
    "artists": [
@@ -5559,6 +5595,24 @@
    "ticket_open": null,
    "title": "僕をあげるよ #Touch #MAZZEL_Touch #EIKI #MAZZEL",
    "url": "https://www.youtube.com/watch?v=oSQZnj-IiQs"
+  },
+  "mazzel_youtube:rUq5FWoHpkU": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-27T18:01+09:00",
+   "id": "mazzel_youtube:rUq5FWoHpkU",
+   "kind": "video",
+   "published": "2026-12-27T12:06+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "#MAZZEL_Touch w/ #佐野玲於 さん #GENERATIONS ありがとうございました🔥#RYUKI #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=rUq5FWoHpkU"
   },
   "mazzel_youtube:ubvo7vW6MBw": {
    "all_day": false,
@@ -7343,7 +7397,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-27T15:00+09:00",
+ "last_run": "2026-12-27T18:00+09:00",
  "notified": {
   "close:befirst_news:https://befirst.tokyo/?p=7248:2026-12-25T23:59+09:00": "2026-12-25T00:01+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/100/:2026-12-23T23:59+09:00": "2026-12-23T00:01+09:00",
@@ -7379,6 +7433,7 @@
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/113/": "2026-12-23T21:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/121/": "2026-12-24T18:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/124/": "2026-12-25T15:01+09:00",
+  "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/128/": "2026-12-27T18:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/": "2026-12-12T21:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/93/": "2026-12-14T18:01+09:00",
   "new:bmsg_calendar:c4ef36d2-75e6-4c5f-83c8-5e890350363d": "2026-12-17T21:01+09:00",
@@ -7393,113 +7448,118 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-27T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-27T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 175,
    "kept": 107,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 10,
    "kept": 5,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-27T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-27T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "hana_news": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-27T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-27T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "manual": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-27T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-27T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-27T15:00+09:00",
+   "at": "2026-12-27T18:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-27T15:00+09:00",
-   "error": "HTTP Error 503: Service Unavailable",
-   "ok": false
+   "at": "2026-12-27T18:00+09:00",
+   "fetched": 15,
+   "kept": 15,
+   "ok": true
   }
  }
 }
