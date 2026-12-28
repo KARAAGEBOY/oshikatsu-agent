@@ -936,6 +936,24 @@
    "title": "BE:FIRST / Dance on Christmas -Lyric Video-",
    "url": "https://www.youtube.com/watch?v=_Rz0ShPAyhE"
   },
+  "befirst_youtube:b1kOgcPHsfk": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-29T00:01+09:00",
+   "id": "befirst_youtube:b1kOgcPHsfk",
+   "kind": "video",
+   "published": "2026-12-28T23:14+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "#Heartbreaker #michael #今年イチバン聴いた歌 #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=b1kOgcPHsfk"
+  },
   "befirst_youtube:eixYdzoQ9Do": {
    "all_day": false,
    "artists": [
@@ -1515,6 +1533,24 @@
    "title": "BRIGHT MORNING（FM802）",
    "url": "https://funky802.com/site/blog/1506"
   },
+  "bmsg_calendar:34cf0c70-e120-4c49-ad58-09dbbc730ef3": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "radio",
+   "end": "2027-01-30T23:30+09:00",
+   "first_seen": "2026-12-29T00:01+09:00",
+   "id": "bmsg_calendar:34cf0c70-e120-4c49-ad58-09dbbc730ef3",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-01-30T22:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "TALK ABOUT（TBSラジオ）",
+   "url": "https://www.tbsradio.jp/talk/"
+  },
   "bmsg_calendar:352f89bb-6bfb-4e4e-8ec4-cfb87fed7d65": {
    "all_day": false,
    "artists": [
@@ -1875,6 +1911,24 @@
    "title": "FM FUKUOKA スペシャルウィーク特別番組 STARGLOWプレミアムトーク（FM FUKUOKA）",
    "url": "https://fmfukuoka.co.jp/lp/specialweek202612/"
   },
+  "bmsg_calendar:5e29db33-9aa1-4673-b342-8aef60e83857": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "radio",
+   "end": "2027-01-23T23:30+09:00",
+   "first_seen": "2026-12-29T00:01+09:00",
+   "id": "bmsg_calendar:5e29db33-9aa1-4673-b342-8aef60e83857",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-01-23T22:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "TALK ABOUT（TBSラジオ）",
+   "url": "https://www.tbsradio.jp/talk/"
+  },
   "bmsg_calendar:5e403f8b-e7d9-43e0-93a4-d979c5b7ebff": {
    "all_day": true,
    "artists": [
@@ -1965,6 +2019,24 @@
    "title": "「音楽と人」1月号",
    "url": "https://ongakutohito.com/2026/12/01/ongakutohito_news-27/"
   },
+  "bmsg_calendar:6105445f-94a2-415e-9de9-c4f7fdf43360": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "radio",
+   "end": "2027-01-02T23:30+09:00",
+   "first_seen": "2026-12-29T00:01+09:00",
+   "id": "bmsg_calendar:6105445f-94a2-415e-9de9-c4f7fdf43360",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-01-02T22:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "TALK ABOUT（TBSラジオ）",
+   "url": "https://www.tbsradio.jp/talk/"
+  },
   "bmsg_calendar:6301452c-a6ff-4dae-9455-0362ae7b99d0": {
    "all_day": false,
    "artists": [
@@ -2000,6 +2072,25 @@
    "ticket_open": null,
    "title": "STARGLOWのスタメン！（文化放送）",
    "url": "https://www.joqr.co.jp/qr/program/stamen/"
+  },
+  "bmsg_calendar:68af8310-74e6-41bf-a8d6-ea178e4a7abb": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL",
+    "STARGLOW"
+   ],
+   "category": "radio",
+   "end": "2027-01-09T23:30+09:00",
+   "first_seen": "2026-12-29T00:01+09:00",
+   "id": "bmsg_calendar:68af8310-74e6-41bf-a8d6-ea178e4a7abb",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-01-09T22:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "TALK ABOUT（TBSラジオ）",
+   "url": "https://www.tbsradio.jp/talk/"
   },
   "bmsg_calendar:69094e3f-d6d0-4381-90e9-76986933a506": {
    "all_day": false,
@@ -2346,6 +2437,24 @@
    "ticket_open": null,
    "title": "STARGLOW THE BASE（TBSラジオ）",
    "url": "https://www.tbsradio.jp/sg/"
+  },
+  "bmsg_calendar:9a7967f3-b169-4624-bb1b-45dba2e711c5": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "radio",
+   "end": "2026-12-31T01:30+09:00",
+   "first_seen": "2026-12-29T00:01+09:00",
+   "id": "bmsg_calendar:9a7967f3-b169-4624-bb1b-45dba2e711c5",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-31T01:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOWのスタメン！（文化放送）",
+   "url": "https://www.joqr.co.jp/qr/program/stamen/"
   },
   "bmsg_calendar:9e14dd09-b29c-403a-9987-a9302248167d": {
    "all_day": false,
@@ -2852,6 +2961,24 @@
    "title": "JOYFUL²（ZIP-FM）",
    "url": "https://zip-fm.co.jp/programs/0456596f-19f0-4bd1-93dc-dcdd432ead46"
   },
+  "bmsg_calendar:e7f11548-64d9-41d1-8eef-1a649eec9397": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "radio",
+   "end": "2027-01-16T23:30+09:00",
+   "first_seen": "2026-12-29T00:01+09:00",
+   "id": "bmsg_calendar:e7f11548-64d9-41d1-8eef-1a649eec9397",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-01-16T22:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "TALK ABOUT（TBSラジオ）",
+   "url": "https://www.tbsradio.jp/talk/"
+  },
   "bmsg_calendar:ee088eb6-a1cc-460e-9182-c17b716dbcca": {
    "all_day": false,
    "artists": [
@@ -3107,6 +3234,24 @@
    "ticket_open": null,
    "title": "トンボ鉛筆 presents レコメン！受験生応援スペシャル（文化放送）",
    "url": "https://joqr.co.jp/juken/"
+  },
+  "bmsg_calendar:fd814279-d2e1-4acf-928b-6ea673bdde27": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "tv",
+   "end": "2026-12-30T01:25+09:00",
+   "first_seen": "2026-12-29T00:01+09:00",
+   "id": "bmsg_calendar:fd814279-d2e1-4acf-928b-6ea673bdde27",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2026-12-30T00:55+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "Venue101 Presents BE:FIRST まだ見ぬ世界へ（NHK総合） ※再放送",
+   "url": "https://www.web.nhk/tv/an/venue101/pl/series-tep-WX1N9WR8GY"
   },
   "bmsg_calendar:fdb96ebe-edae-4516-9ff5-c1121d11affb": {
    "all_day": false,
@@ -5616,6 +5761,24 @@
    "title": "MAZZEL COLOR #まぜいろRAN & YOUTEE | Dance Collaboration #RAN #MAZZEL",
    "url": "https://www.youtube.com/watch?v=h53mbRBbFjI"
   },
+  "mazzel_youtube:hFRxHeISX5Q": {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-29T00:01+09:00",
+   "id": "mazzel_youtube:hFRxHeISX5Q",
+   "kind": "video",
+   "published": "2026-12-28T22:19+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "Smooth Criminal #RAN #SEITO #RYUKI #TAKUTO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=hFRxHeISX5Q"
+  },
   "mazzel_youtube:j12U22FAHcE": {
    "all_day": false,
    "artists": [
@@ -6712,24 +6875,6 @@
    "title": "1/9(土) TBSラジオ「TALK ABOUT」KANON・GOICHI 生出演",
    "url": "https://starglow.tokyo/news/media/1701/"
   },
-  "starglow_news:1701#air": {
-   "all_day": false,
-   "artists": [
-    "STARGLOW"
-   ],
-   "category": "radio",
-   "end": null,
-   "first_seen": "2026-12-26T12:01+09:00",
-   "id": "starglow_news:1701#air",
-   "kind": "event",
-   "published": null,
-   "source": "starglow_news",
-   "start": "2027-01-09T22:00+09:00",
-   "ticket_close": null,
-   "ticket_open": null,
-   "title": "TBSラジオ「TALK ABOUT」KANON・GOICHI 生出演",
-   "url": "https://starglow.tokyo/news/media/1701/"
-  },
   "starglow_news:1702": {
    "all_day": false,
    "artists": [
@@ -6761,24 +6906,6 @@
    "published": null,
    "source": "starglow_stamen",
    "start": "2026-11-27T01:00+09:00",
-   "ticket_close": null,
-   "ticket_open": null,
-   "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
-   "url": "https://www.joqr.co.jp/qr/program/stamen/"
-  },
-  "starglow_stamen:2026-12-31": {
-   "all_day": false,
-   "artists": [
-    "STARGLOW"
-   ],
-   "category": "radio",
-   "end": "2027-01-01T01:30+09:00",
-   "first_seen": "2026-12-17T00:01+09:00",
-   "id": "starglow_stamen:2026-12-31",
-   "kind": "event",
-   "published": null,
-   "source": "starglow_stamen",
-   "start": "2027-01-01T01:00+09:00",
    "ticket_close": null,
    "ticket_open": null,
    "title": "STARGLOWのスタメン！（文化放送・毎週木曜 25:00〜）",
@@ -6981,6 +7108,24 @@
    "ticket_open": null,
    "title": "Santa Tell Me covered by TAIKI・KANON・ADAM #STARGLOWクリスマスライブ #TAIKI  #KANON #ADAM #STARGLOW",
    "url": "https://www.youtube.com/watch?v=FD5N9g_6m_Y"
+  },
+  "starglow_youtube:FJXocM04Icc": {
+   "all_day": false,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2026-12-29T00:01+09:00",
+   "id": "starglow_youtube:FJXocM04Icc",
+   "kind": "video",
+   "published": "2026-12-28T21:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOW -THE FIRST YEAR-",
+   "url": "https://www.youtube.com/watch?v=FJXocM04Icc"
   },
   "starglow_youtube:G7yt0eCg26s": {
    "all_day": false,
@@ -7595,7 +7740,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-28T21:00+09:00",
+ "last_run": "2026-12-29T00:00+09:00",
  "notified": {
   "close:befirst_news:https://befirst.tokyo/?p=7248:2026-12-25T23:59+09:00": "2026-12-25T00:01+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/100/:2026-12-23T23:59+09:00": "2026-12-23T00:01+09:00",
@@ -7650,115 +7795,115 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-28T21:00+09:00",
-   "fetched": 176,
-   "kept": 107,
+   "at": "2026-12-29T00:00+09:00",
+   "fetched": 192,
+   "kept": 114,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 10,
    "kept": 5,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "manual": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-28T21:00+09:00",
+   "at": "2026-12-29T00:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
