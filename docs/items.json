@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:01+09:00",
+ "generated_at": "2026-12-28T15:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -745,6 +745,24 @@
    "all_day": false,
    "category": "tv",
    "first_seen": "2026-12-11T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/134/",
+   "kind": "news",
+   "title": "愛知公演事前販売のお知らせ",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/134/",
+   "source": "befirst_tour",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-12-28T13:59+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "live",
+   "first_seen": "2026-12-28T15:00+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -3541,22 +3559,22 @@
    "url": "https://www.youtube.com/watch?v=GfY0ai-wlhE"
   },
   {
-   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/",
-   "kind": "news",
-   "title": "ローソンチケット(Lencore・プレリクエスト)先行のご案内 (※大阪・福岡公演対象)",
-   "url": "https://befirst.tokyo/tour/dometour2027/news/86/",
-   "source": "befirst_tour",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-12-12T18:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "ticket",
+   "end": null,
    "first_seen": "2026-12-12T21:01+09:00",
+   "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/",
+   "kind": "news",
+   "published": "2026-12-12T18:00+09:00",
+   "source": "befirst_tour",
+   "start": null,
+   "ticket_close": "2026-12-15T23:59+09:00",
    "ticket_open": "2026-12-12T12:00+09:00",
-   "ticket_close": "2026-12-15T23:59+09:00"
+   "title": "ローソンチケット(Lencore・プレリクエスト)先行のご案内 (※大阪・福岡公演対象)",
+   "url": "https://befirst.tokyo/tour/dometour2027/news/86/"
   },
   {
    "all_day": false,
