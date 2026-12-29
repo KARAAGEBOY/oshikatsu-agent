@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:30+09:00",
+ "generated_at": "2026-12-29T09:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -780,6 +780,24 @@
    "all_day": false,
    "category": "tv",
    "first_seen": "2026-12-29T00:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "befirst_youtube:vnKs8nE72TI",
+   "kind": "video",
+   "title": "音に揺られて皆Exercise 🕺#BF_Exercise #BEFIRST #SOTA",
+   "url": "https://www.youtube.com/watch?v=vnKs8nE72TI",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-12-29T09:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-29T09:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -5561,22 +5579,22 @@
    "ticket_close": null
   },
   {
-   "id": "befirst_youtube:76DPG3fOg90",
-   "kind": "video",
-   "title": "BE:FIRST / Dance on Christmas -Teaser-",
-   "url": "https://www.youtube.com/watch?v=76DPG3fOg90",
-   "source": "befirst_youtube",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-11-30T21:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-30T21:00+09:00",
+   "id": "befirst_youtube:76DPG3fOg90",
+   "kind": "video",
+   "published": "2026-11-30T21:00+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "BE:FIRST / Dance on Christmas -Teaser-",
+   "url": "https://www.youtube.com/watch?v=76DPG3fOg90"
   },
   {
    "id": "hana_youtube:1zK8m3hPjjQ",
