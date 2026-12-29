@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:01+09:00",
+ "generated_at": "2026-12-29T12:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -780,6 +780,42 @@
    "all_day": false,
    "category": "tv",
    "first_seen": "2026-12-29T00:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "befirst_youtube:gsfI2CwS8IE",
+   "kind": "video",
+   "title": "UVERworld '在るべき形'｜Respect Cover #UVERworld @uverworldSMEJ #BEFIRST #SHUNTO",
+   "url": "https://www.youtube.com/watch?v=gsfI2CwS8IE",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-12-29T09:03+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-29T12:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "befirst_youtube:jCfgO2Tbe40",
+   "kind": "video",
+   "title": "Exercise w/ #髙橋海人 #KingandPrince #BF_Exercise #BEFIRST #SOTA",
+   "url": "https://www.youtube.com/watch?v=jCfgO2Tbe40",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2026-12-29T09:01+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-29T12:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -5471,22 +5507,22 @@
    "url": "https://www.youtube.com/watch?v=ktJvI5Qukjk"
   },
   {
-   "id": "befirst_youtube:mJ6j7sxsuyE",
-   "kind": "video",
-   "title": "Let’s dance with #ILLIT 🎄 #YUNAH #MINJU #BF_DanceonChristmas #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=mJ6j7sxsuyE",
-   "source": "befirst_youtube",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-12-01T19:29+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-01T19:29+09:00",
+   "id": "befirst_youtube:mJ6j7sxsuyE",
+   "kind": "video",
+   "published": "2026-12-01T19:29+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Let’s dance with #ILLIT 🎄 #YUNAH #MINJU #BF_DanceonChristmas #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=mJ6j7sxsuyE"
   },
   {
    "all_day": false,
@@ -5561,22 +5597,22 @@
    "url": "https://hana.b-rave.tokyo/media/tv/261201/"
   },
   {
-   "id": "befirst_youtube:3VUEX7dyro0",
-   "kind": "video",
-   "title": "Dance on Christmas🎄 #BF_DanceonChristmas #BEFIRST",
-   "url": "https://www.youtube.com/watch?v=3VUEX7dyro0",
-   "source": "befirst_youtube",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-11-30T21:19+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-30T21:19+09:00",
+   "id": "befirst_youtube:3VUEX7dyro0",
+   "kind": "video",
+   "published": "2026-11-30T21:19+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Dance on Christmas🎄 #BF_DanceonChristmas #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=3VUEX7dyro0"
   },
   {
    "all_day": false,
