@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:14+09:00",
+ "generated_at": "2027-01-01T03:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -864,6 +864,42 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-23T18:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "befirst_youtube:24olXvE318k",
+   "kind": "video",
+   "title": "Happy New Year!!! Welcome 2027 🎉#BEFIRST #NewYear2027",
+   "url": "https://www.youtube.com/watch?v=24olXvE318k",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2027-01-01T02:12+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2027-01-01T03:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "befirst_youtube:9B6T2lpHBAA",
+   "kind": "video",
+   "title": "BE:FIRST 'I Want You Back' #紅白歌合戦 Special Dance Break #BF_IWantYouBack #BEFIRST",
+   "url": "https://www.youtube.com/watch?v=9B6T2lpHBAA",
+   "source": "befirst_youtube",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": "2027-01-01T02:10+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2027-01-01T03:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -4658,22 +4694,22 @@
    "url": "https://abema.tv/video/title/90-2072?utm_campaign=series_share_cy&utm_medium=referral&utm_source=referral"
   },
   {
-   "id": "befirst_youtube:AqZHoimtSNs",
-   "kind": "video",
-   "title": "BE:FIRST / Dance on Christmas -Behind The Scenes-",
-   "url": "https://www.youtube.com/watch?v=AqZHoimtSNs",
-   "source": "befirst_youtube",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-12-09T20:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-10T06:03+09:00",
+   "id": "befirst_youtube:AqZHoimtSNs",
+   "kind": "video",
+   "published": "2026-12-09T20:00+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "BE:FIRST / Dance on Christmas -Behind The Scenes-",
+   "url": "https://www.youtube.com/watch?v=AqZHoimtSNs"
   },
   {
    "all_day": false,
@@ -5075,22 +5111,22 @@
    "url": "https://dunk.dance/"
   },
   {
-   "id": "befirst_youtube:Qkfdl-udUxA",
-   "kind": "video",
-   "title": "BE:FIRST / Dance on Christmas -Music Video-",
-   "url": "https://www.youtube.com/watch?v=Qkfdl-udUxA",
-   "source": "befirst_youtube",
+   "all_day": false,
    "artists": [
     "BE:FIRST"
    ],
-   "published": "2026-12-06T12:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-06T12:00+09:00",
+   "id": "befirst_youtube:Qkfdl-udUxA",
+   "kind": "video",
+   "published": "2026-12-06T12:00+09:00",
+   "source": "befirst_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "BE:FIRST / Dance on Christmas -Music Video-",
+   "url": "https://www.youtube.com/watch?v=Qkfdl-udUxA"
   },
   {
    "all_day": true,
