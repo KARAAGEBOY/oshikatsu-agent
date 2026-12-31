@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:01+09:00",
+ "generated_at": "2026-12-31T21:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -745,6 +745,24 @@
    "ticket_close": null
   },
   {
+   "id": "mazzel_youtube:IeUpgNsc4Bs",
+   "kind": "video",
+   "title": "MAZZEL / BANQUET BANG-from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"- #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=IeUpgNsc4Bs",
+   "source": "mazzel_youtube",
+   "artists": [
+    "MAZZEL"
+   ],
+   "published": "2026-12-31T20:25+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-31T21:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
    "id": "bmsg_calendar:ee088eb6-a1cc-460e-9182-c17b716dbcca",
    "kind": "event",
    "title": "第77回NHK紅白歌合戦（NHK）",
@@ -764,20 +782,20 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_youtube:IzxdX8PaG9Y",
+   "id": "starglow_youtube:LewC9vXi7KQ",
    "kind": "video",
-   "title": "Moonchaser with #KOHARU 🌕 #HANA #ADAM #STARGLOW #SG_Moonchaser",
-   "url": "https://www.youtube.com/watch?v=IzxdX8PaG9Y",
+   "title": "Moonchaser with #AyumuImazu 🌕 #KANON #GOICHI #STARGLOW #SG_Moonchaser",
+   "url": "https://www.youtube.com/watch?v=LewC9vXi7KQ",
    "source": "starglow_youtube",
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-31T14:00+09:00",
+   "published": "2026-12-31T18:00+09:00",
    "start": null,
    "end": null,
    "all_day": false,
    "category": "video",
-   "first_seen": "2026-12-31T18:01+09:00",
+   "first_seen": "2026-12-31T21:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -789,6 +807,24 @@
    "source": "mazzel_youtube",
    "artists": [
     "MAZZEL"
+   ],
+   "published": "2026-12-31T14:00+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2026-12-31T18:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_youtube:IzxdX8PaG9Y",
+   "kind": "video",
+   "title": "Moonchaser with #KOHARU 🌕 #HANA #ADAM #STARGLOW #SG_Moonchaser",
+   "url": "https://www.youtube.com/watch?v=IzxdX8PaG9Y",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
    ],
    "published": "2026-12-31T14:00+09:00",
    "start": null,
@@ -1742,22 +1778,22 @@
    "ticket_close": "2027-03-07T08:59+09:00"
   },
   {
-   "id": "mazzel_youtube:-ZO0khO-wRw",
-   "kind": "video",
-   "title": "MAZZEL / Touch -from BMSG FES'26-#MAZZEL_Touch #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=-ZO0khO-wRw",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-25T13:05+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-25T18:01+09:00",
+   "id": "mazzel_youtube:-ZO0khO-wRw",
+   "kind": "video",
+   "published": "2026-12-25T13:05+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MAZZEL / Touch -from BMSG FES'26-#MAZZEL_Touch #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=-ZO0khO-wRw"
   },
   {
    "id": "starglow_youtube:L4LBK0d_GlY",
@@ -2714,22 +2750,22 @@
    "url": "https://www.youtube.com/watch?v=IdUu7yvhb84"
   },
   {
-   "id": "starglow_youtube:I4KL6w0LQn0",
-   "kind": "video",
-   "title": "🌲𝐷𝑒𝑐𝑜𝑟𝑎𝑡𝑒 𝑡ℎ𝑒 𝐶ℎ𝑟𝑖𝑠𝑡𝑚𝑎𝑠 𝑇𝑟𝑒𝑒 #STARGLOWクリスマスライブ #STARGLOW",
-   "url": "https://www.youtube.com/watch?v=I4KL6w0LQn0",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-20T18:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-20T21:01+09:00",
+   "id": "starglow_youtube:I4KL6w0LQn0",
+   "kind": "video",
+   "published": "2026-12-20T18:00+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "🌲𝐷𝑒𝑐𝑜𝑟𝑎𝑡𝑒 𝑡ℎ𝑒 𝐶ℎ𝑟𝑖𝑠𝑡𝑚𝑎𝑠 𝑇𝑟𝑒𝑒 #STARGLOWクリスマスライブ #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=I4KL6w0LQn0"
   },
   {
    "all_day": false,
