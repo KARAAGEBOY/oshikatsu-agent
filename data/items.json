@@ -2019,6 +2019,24 @@
    "title": "FM FUKUOKA スペシャルウィーク特別番組 STARGLOWプレミアムトーク（FM FUKUOKA）",
    "url": "https://fmfukuoka.co.jp/lp/specialweek202612/"
   },
+  "bmsg_calendar:5c077e45-d5fa-42ca-aaf7-c0feb91a2b9a": {
+   "all_day": true,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2027-01-01T00:01+09:00",
+   "id": "bmsg_calendar:5c077e45-d5fa-42ca-aaf7-c0feb91a2b9a",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-02-27T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOW 1st Arena Tour 2027 Aurora - The Dawn -（北海道）【DAY1】 OPEN 16:00 / START 17:00",
+   "url": "https://starglow.tokyo/special/tour2027aurora/"
+  },
   "bmsg_calendar:5e29db33-9aa1-4673-b342-8aef60e83857": {
    "all_day": false,
    "artists": [
@@ -2308,6 +2326,24 @@
    "title": "「Rolling Stone Japan」Vol.37",
    "url": "https://rollingstonejapan.com/articles/detail/45961"
   },
+  "bmsg_calendar:711a48c9-56d0-4f3a-8db7-7626743bbdb6": {
+   "all_day": true,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2027-01-01T00:01+09:00",
+   "id": "bmsg_calendar:711a48c9-56d0-4f3a-8db7-7626743bbdb6",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-02-28T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOW 1st Arena Tour 2027 Aurora - The Dawn -（北海道）【DAY2】 OPEN 15:00 / START 16:00",
+   "url": "https://starglow.tokyo/special/tour2027aurora/"
+  },
   "bmsg_calendar:7361621f-2ee3-4ca6-b9d1-da937d51ed87": {
    "all_day": false,
    "artists": [
@@ -2417,6 +2453,42 @@
    "ticket_open": null,
    "title": "Venue101 Presents BE:FIRST まだ見ぬ世界へ（NHK総合）",
    "url": "https://www.nhk.jp/g/ts/WX1N9WR8GY/blog/bl/p7x4Gzaqg7/bp/pP5x3MM8VW/"
+  },
+  "bmsg_calendar:83a98c68-113e-47ab-9449-c73a8db9ac79": {
+   "all_day": true,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2027-01-01T00:01+09:00",
+   "id": "bmsg_calendar:83a98c68-113e-47ab-9449-c73a8db9ac79",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-02-07T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOW 1st Arena Tour 2027 Aurora - The Dawn -（福岡）【DAY2】 OPEN 15:00 / START 16:00",
+   "url": "https://starglow.tokyo/special/tour2027aurora/"
+  },
+  "bmsg_calendar:85605387-59df-453d-8c96-1296c224860a": {
+   "all_day": true,
+   "artists": [
+    "HANA"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2027-01-01T00:01+09:00",
+   "id": "bmsg_calendar:85605387-59df-453d-8c96-1296c224860a",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-02-13T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "ASIA POP GIRL FEST 2027（バンコク・BITEC LIVE）",
+   "url": "https://hana.b-rave.tokyo/live/260828-2/"
   },
   "bmsg_calendar:8a425eba-ccc5-4e8b-b055-bbed1348ae1c": {
    "all_day": true,
@@ -2563,6 +2635,24 @@
    "ticket_open": null,
    "title": "STARGLOWのスタメン！（文化放送）",
    "url": "https://www.joqr.co.jp/qr/program/stamen/"
+  },
+  "bmsg_calendar:9b2864fc-bdb0-46ed-a0ef-7d83c4191867": {
+   "all_day": true,
+   "artists": [
+    "STARGLOW"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2027-01-01T00:01+09:00",
+   "id": "bmsg_calendar:9b2864fc-bdb0-46ed-a0ef-7d83c4191867",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-02-06T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "STARGLOW 1st Arena Tour 2027 Aurora - The Dawn -（福岡）【DAY1】 OPEN 16:00 / START 17:00",
+   "url": "https://starglow.tokyo/special/tour2027aurora/"
   },
   "bmsg_calendar:9e14dd09-b29c-403a-9987-a9302248167d": {
    "all_day": false,
@@ -2815,6 +2905,24 @@
    "ticket_open": null,
    "title": "STARGLOW 1st Arena Tour 2027 Aurora - The Dawn -（愛知）【DAY1】 OPEN 16:00 / START 17:00",
    "url": "https://starglow.tokyo/special/tour2027aurora/"
+  },
+  "bmsg_calendar:bf8f6130-c444-4403-b868-68ed9e92464d": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2027-01-01T00:01+09:00",
+   "id": "bmsg_calendar:bf8f6130-c444-4403-b868-68ed9e92464d",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-02-14T17:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "BE:FIRST 5th Anniversary DOME TOUR 2027 -（福岡）みずほPayPayドーム福岡 OPEN 15:00 / START 17:00",
+   "url": "https://befirst.tokyo/tour/dometour2027/"
   },
   "bmsg_calendar:bfb84f83-027b-4cfb-9a5c-0b749ceb17b3": {
    "all_day": false,
@@ -3160,6 +3268,24 @@
    "title": "BUTCH COUNTDOWN RADIO（FM福岡）",
    "url": "https://fmfukuoka.co.jp/program/butch/"
   },
+  "bmsg_calendar:f127cd25-1c92-4002-934a-b656ce39ffef": {
+   "all_day": true,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2027-01-01T00:01+09:00",
+   "id": "bmsg_calendar:f127cd25-1c92-4002-934a-b656ce39ffef",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-02-20T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "ユニ春！ライブ 2027",
+   "url": "https://www.usj.co.jp/web/ja/jp/events/students/spring-2027/live"
+  },
   "bmsg_calendar:f2b3ca56-86a1-46c8-8200-1811a4215150": {
    "all_day": true,
    "artists": [
@@ -3177,6 +3303,24 @@
    "ticket_open": null,
    "title": "STARGLOW 1st Arena Tour 2027 Aurora - The Dawn -（新潟）【DAY2】 OPEN 15:00 / START 16:00",
    "url": "https://starglow.tokyo/special/tour2027aurora/"
+  },
+  "bmsg_calendar:f3427d82-f710-40c1-a606-01f4250530e4": {
+   "all_day": false,
+   "artists": [
+    "BE:FIRST"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2027-01-01T00:01+09:00",
+   "id": "bmsg_calendar:f3427d82-f710-40c1-a606-01f4250530e4",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-02-13T17:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "BE:FIRST 5th Anniversary DOME TOUR 2027 -（福岡）みずほPayPayドーム福岡 OPEN 15:00 / START 17:00",
+   "url": "https://befirst.tokyo/tour/dometour2027/"
   },
   "bmsg_calendar:f43325e8-4485-479e-92db-07b946d67022": {
    "all_day": true,
@@ -3252,6 +3396,24 @@
    "ticket_open": null,
    "title": "音道楽√（ytv）",
    "url": "https://www.ytv.co.jp/otodoraku_root/"
+  },
+  "bmsg_calendar:f5939959-e82c-49dd-a86f-9a4957cc2c48": {
+   "all_day": true,
+   "artists": [
+    "HANA"
+   ],
+   "category": "live",
+   "end": null,
+   "first_seen": "2027-01-01T00:01+09:00",
+   "id": "bmsg_calendar:f5939959-e82c-49dd-a86f-9a4957cc2c48",
+   "kind": "event",
+   "published": null,
+   "source": "bmsg_calendar",
+   "start": "2027-02-19T00:00+09:00",
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "ASIA POP GIRL FEST 2027（マニラ・SM Mall of Asia Arena）",
+   "url": "https://hana.b-rave.tokyo/live/260828-2/"
   },
   "bmsg_calendar:f6b6336e-774a-4d5c-96f8-ec137a8fcfb6": {
    "all_day": false,
@@ -7992,7 +8154,7 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   }
  },
- "last_run": "2026-12-31T21:00+09:00",
+ "last_run": "2027-01-01T00:00+09:00",
  "notified": {
   "close:befirst_news:https://befirst.tokyo/?p=7248:2026-12-25T23:59+09:00": "2026-12-25T00:01+09:00",
   "close:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/100/:2026-12-23T23:59+09:00": "2026-12-23T00:01+09:00",
@@ -8038,7 +8200,13 @@
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/138/": "2026-12-30T15:32+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/86/": "2026-12-12T21:01+09:00",
   "new:befirst_tour:https://befirst.tokyo/tour/dometour2027/news/93/": "2026-12-14T18:01+09:00",
+  "new:bmsg_calendar:5c077e45-d5fa-42ca-aaf7-c0feb91a2b9a": "2027-01-01T00:01+09:00",
+  "new:bmsg_calendar:711a48c9-56d0-4f3a-8db7-7626743bbdb6": "2027-01-01T00:01+09:00",
+  "new:bmsg_calendar:83a98c68-113e-47ab-9449-c73a8db9ac79": "2027-01-01T00:01+09:00",
+  "new:bmsg_calendar:9b2864fc-bdb0-46ed-a0ef-7d83c4191867": "2027-01-01T00:01+09:00",
+  "new:bmsg_calendar:bf8f6130-c444-4403-b868-68ed9e92464d": "2027-01-01T00:01+09:00",
   "new:bmsg_calendar:c4ef36d2-75e6-4c5f-83c8-5e890350363d": "2026-12-17T21:01+09:00",
+  "new:bmsg_calendar:f3427d82-f710-40c1-a606-01f4250530e4": "2027-01-01T00:01+09:00",
   "new:bmsg_news:https://bmsg.tokyo/?p=6423": "2026-12-15T18:01+09:00",
   "new:starglow_news:1657": "2026-12-13T21:01+09:00",
   "new:starglow_news:1658": "2026-12-10T17:39+09:00",
@@ -8051,115 +8219,115 @@
  },
  "source_status": {
   "befirst_news": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "befirst_tour": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 40,
    "kept": 40,
    "ok": true
   },
   "befirst_youtube": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "bmsg_calendar": {
-   "at": "2026-12-31T21:00+09:00",
-   "fetched": 192,
-   "kept": 114,
+   "at": "2027-01-01T00:00+09:00",
+   "fetched": 56,
+   "kept": 36,
    "ok": true
   },
   "bmsg_news": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 10,
    "kept": 5,
    "ok": true
   },
   "dunk_site": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "dunk_youtube": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "hana_news": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "hana_youtube": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "manual": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 3,
    "kept": 3,
    "ok": true
   },
   "mazzel_news": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_tour": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 10,
    "kept": 10,
    "ok": true
   },
   "mazzel_youtube": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
   },
   "millionbillion": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 4,
    "kept": 4,
    "ok": true
   },
   "starglow_annx": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 1,
    "kept": 1,
    "ok": true
   },
   "starglow_news": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 20,
    "kept": 20,
    "ok": true
   },
   "starglow_stamen": {
-   "at": "2026-12-31T21:00+09:00",
-   "fetched": 5,
-   "kept": 5,
+   "at": "2027-01-01T00:00+09:00",
+   "fetched": 4,
+   "kept": 4,
    "ok": true
   },
   "starglow_thebase": {
-   "at": "2026-12-31T21:00+09:00",
-   "fetched": 5,
-   "kept": 5,
+   "at": "2027-01-01T00:00+09:00",
+   "fetched": 4,
+   "kept": 4,
    "ok": true
   },
   "starglow_youtube": {
-   "at": "2026-12-31T21:00+09:00",
+   "at": "2027-01-01T00:00+09:00",
    "fetched": 15,
    "kept": 15,
    "ok": true
