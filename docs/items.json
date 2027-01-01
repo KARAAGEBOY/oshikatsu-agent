@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:01+09:00",
+ "generated_at": "2027-01-01T15:57+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -742,11 +742,11 @@
    "ticket_close": null
   },
   {
-   "id": "starglow_thebase:2027-01-07",
+   "id": "bmsg_calendar:93adf4f5-8f54-4628-a45a-99660efb3304",
    "kind": "event",
-   "title": "STARGLOW THE BASE（TBSラジオ・毎週木曜 22:00〜）",
+   "title": "STARGLOW THE BASE（TBSラジオ）",
    "url": "https://www.tbsradio.jp/sg/",
-   "source": "starglow_thebase",
+   "source": "bmsg_calendar",
    "artists": [
     "STARGLOW"
    ],
@@ -755,7 +755,25 @@
    "end": "2027-01-07T22:55+09:00",
    "all_day": false,
    "category": "radio",
-   "first_seen": "2026-12-24T00:01+09:00",
+   "first_seen": "2027-01-01T15:57+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "bmsg_calendar:265a7ee2-dc3b-4af0-b3c4-9a3c17d4f64b",
+   "kind": "event",
+   "title": "'Playlist' Digital Release",
+   "url": "https://avex.ffm.to/bf_playlist",
+   "source": "bmsg_calendar",
+   "artists": [
+    "BE:FIRST"
+   ],
+   "published": null,
+   "start": "2027-01-04T00:00+09:00",
+   "end": null,
+   "all_day": true,
+   "category": "other",
+   "first_seen": "2027-01-01T15:57+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
