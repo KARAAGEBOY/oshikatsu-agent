@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:01+09:00",
+ "generated_at": "2027-01-01T12:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -846,6 +846,42 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-05T19:51+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "hana_youtube:lIFsqt2WoZY",
+   "kind": "video",
+   "title": "2027年 元旦 明けましておめでとうございます🎍 #HANA",
+   "url": "https://www.youtube.com/watch?v=lIFsqt2WoZY",
+   "source": "hana_youtube",
+   "artists": [
+    "HANA"
+   ],
+   "published": "2027-01-01T10:36+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2027-01-01T12:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "starglow_youtube:u8ftZgU2CsI",
+   "kind": "video",
+   "title": "あけましておめでとうございます🐑🎍✨ #STARGLOW",
+   "url": "https://www.youtube.com/watch?v=u8ftZgU2CsI",
+   "source": "starglow_youtube",
+   "artists": [
+    "STARGLOW"
+   ],
+   "published": "2027-01-01T09:10+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "video",
+   "first_seen": "2027-01-01T12:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -2876,22 +2912,22 @@
    "url": "https://calendar-bmsg.tokyo/"
   },
   {
-   "id": "starglow_youtube:rU-d01Mv2sU",
-   "kind": "video",
-   "title": "「STARGLOW OFFICIAL LIGHT STICK」アプリの使用方法",
-   "url": "https://www.youtube.com/watch?v=rU-d01Mv2sU",
-   "source": "starglow_youtube",
+   "all_day": false,
    "artists": [
     "STARGLOW"
    ],
-   "published": "2026-12-21T12:22+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-21T18:01+09:00",
+   "id": "starglow_youtube:rU-d01Mv2sU",
+   "kind": "video",
+   "published": "2026-12-21T12:22+09:00",
+   "source": "starglow_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "「STARGLOW OFFICIAL LIGHT STICK」アプリの使用方法",
+   "url": "https://www.youtube.com/watch?v=rU-d01Mv2sU"
   },
   {
    "id": "starglow_news:1685",
@@ -7288,22 +7324,22 @@
    "ticket_close": null
   },
   {
-   "id": "hana_youtube:k13gpk0UCg0",
-   "kind": "video",
-   "title": "LEE JISOO -Debut Vlog- on YouTube #LEEJISOO",
-   "url": "https://www.youtube.com/watch?v=k13gpk0UCg0",
-   "source": "hana_youtube",
+   "all_day": false,
    "artists": [
     "HANA"
    ],
-   "published": "2026-11-17T21:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-17T21:30+09:00",
+   "id": "hana_youtube:k13gpk0UCg0",
+   "kind": "video",
+   "published": "2026-11-17T21:30+09:00",
+   "source": "hana_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "LEE JISOO -Debut Vlog- on YouTube #LEEJISOO",
+   "url": "https://www.youtube.com/watch?v=k13gpk0UCg0"
   },
   {
    "all_day": false,
