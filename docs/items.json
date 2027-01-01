@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:39+09:00",
+ "generated_at": "2027-01-01T09:01+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -864,6 +864,24 @@
    "all_day": false,
    "category": "radio",
    "first_seen": "2026-12-23T18:01+09:00",
+   "ticket_open": null,
+   "ticket_close": null
+  },
+  {
+   "id": "bmsg_news:https://bmsg.tokyo/?p=6456",
+   "kind": "news",
+   "title": "2027年 年頭のご挨拶",
+   "url": "https://bmsg.tokyo/topic/270101/",
+   "source": "bmsg_news",
+   "artists": [
+    "BMSG"
+   ],
+   "published": "2027-01-01T08:59+09:00",
+   "start": null,
+   "end": null,
+   "all_day": false,
+   "category": "other",
+   "first_seen": "2027-01-01T09:01+09:00",
    "ticket_open": null,
    "ticket_close": null
   },
@@ -6191,22 +6209,22 @@
    "url": "https://www.youtube.com/watch?v=ynf3IoxTYHE"
   },
   {
-   "id": "bmsg_news:https://bmsg.tokyo/?p=6400",
-   "kind": "news",
-   "title": "ShowMinorSavage OFFICIAL MERCHANDISE 数量限定販売のお知らせ",
-   "url": "https://bmsg.tokyo/goods/2611-sms-merchandise/",
-   "source": "bmsg_news",
+   "all_day": false,
    "artists": [
     "BMSG"
    ],
-   "published": "2026-11-29T19:29+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "goods",
+   "end": null,
    "first_seen": "2026-12-07T12:36+09:00",
+   "id": "bmsg_news:https://bmsg.tokyo/?p=6400",
+   "kind": "news",
+   "published": "2026-11-29T19:29+09:00",
+   "source": "bmsg_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "ShowMinorSavage OFFICIAL MERCHANDISE 数量限定販売のお知らせ",
+   "url": "https://bmsg.tokyo/goods/2611-sms-merchandise/"
   },
   {
    "all_day": false,
@@ -7792,25 +7810,25 @@
    "url": "https://befirst.tokyo/media/radio/261110-rk802/"
   },
   {
-   "id": "bmsg_news:https://bmsg.tokyo/?p=6366",
-   "kind": "news",
-   "title": "11月11日(水) BMSG NINE「My Story」配信リリース",
-   "url": "https://bmsg.tokyo/release/bmsgnine_mystory/",
-   "source": "bmsg_news",
+   "all_day": false,
    "artists": [
     "BE:FIRST",
     "STARGLOW",
     "MAZZEL",
     "BMSG"
    ],
-   "published": "2026-11-10T20:59+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "release",
+   "end": null,
    "first_seen": "2026-12-06T20:45+09:00",
+   "id": "bmsg_news:https://bmsg.tokyo/?p=6366",
+   "kind": "news",
+   "published": "2026-11-10T20:59+09:00",
+   "source": "bmsg_news",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "11月11日(水) BMSG NINE「My Story」配信リリース",
+   "url": "https://bmsg.tokyo/release/bmsgnine_mystory/"
   },
   {
    "all_day": false,
