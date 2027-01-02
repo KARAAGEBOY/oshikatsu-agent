@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:01+09:00",
+ "generated_at": "2027-01-02T15:21+09:00",
  "items": [
   {
    "id": "mazzel_news:https://mazzel.tokyo/?p=5818#air",
@@ -886,22 +886,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:TLapljXxuQ4",
-   "kind": "video",
-   "title": "MAZZEL / T.O.P -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"-",
-   "url": "https://www.youtube.com/watch?v=TLapljXxuQ4",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2027-01-01T21:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2027-01-02T00:01+09:00",
+   "id": "mazzel_youtube:TLapljXxuQ4",
+   "kind": "video",
+   "published": "2027-01-01T21:00+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MAZZEL / T.O.P -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"-",
+   "url": "https://www.youtube.com/watch?v=TLapljXxuQ4"
   },
   {
    "all_day": false,
@@ -958,58 +958,58 @@
    "url": "https://www.youtube.com/watch?v=odrJehQERmc"
   },
   {
+   "all_day": false,
+   "artists": [
+    "MAZZEL"
+   ],
+   "category": "video",
+   "end": null,
+   "first_seen": "2027-01-01T18:01+09:00",
    "id": "mazzel_youtube:2dTeEe5kvqE",
    "kind": "video",
-   "title": "2027年もMAZZELをよろしくお願いいたします🔥#MAZZEL_Round12 #MAZZEL #BMSG",
-   "url": "https://www.youtube.com/watch?v=2dTeEe5kvqE",
+   "published": "2027-01-01T16:07+09:00",
    "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
+   "ticket_open": null,
+   "title": "2027年もMAZZELをよろしくお願いいたします🔥#MAZZEL_Round12 #MAZZEL #BMSG",
+   "url": "https://www.youtube.com/watch?v=2dTeEe5kvqE"
+  },
+  {
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2027-01-01T16:07+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
-   "first_seen": "2027-01-01T18:01+09:00",
-   "ticket_open": null,
-   "ticket_close": null
-  },
-  {
+   "end": null,
+   "first_seen": "2027-01-02T15:01+09:00",
    "id": "mazzel_youtube:ZJUpG9xJmUU",
    "kind": "video",
-   "title": "Ep.80 | 【新年2027】ドームツアーを成功させるぞ！今年の目標を書き初め！[MAZZEL ROOM #まぜべや 🛋️]",
-   "url": "https://www.youtube.com/watch?v=ZJUpG9xJmUU",
-   "source": "mazzel_youtube",
-   "artists": [
-    "MAZZEL"
-   ],
    "published": "2027-01-01T15:54+09:00",
+   "source": "mazzel_youtube",
    "start": null,
-   "end": null,
-   "all_day": false,
-   "category": "video",
-   "first_seen": "2027-01-02T15:01+09:00",
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Ep.80 | 【新年2027】ドームツアーを成功させるぞ！今年の目標を書き初め！[MAZZEL ROOM #まぜべや 🛋️]",
+   "url": "https://www.youtube.com/watch?v=ZJUpG9xJmUU"
   },
   {
-   "id": "mazzel_youtube:k-JQQG0sRfo",
-   "kind": "video",
-   "title": "[ Official Fan Club \"MUZEUM\"🏛️ ] #MUZEUM オリジナル動画コンテンツ [ MZ BASE - 024 ] 公開中☑️",
-   "url": "https://www.youtube.com/watch?v=k-JQQG0sRfo",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2027-01-01T14:09+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2027-01-01T18:01+09:00",
+   "id": "mazzel_youtube:k-JQQG0sRfo",
+   "kind": "video",
+   "published": "2027-01-01T14:09+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "[ Official Fan Club \"MUZEUM\"🏛️ ] #MUZEUM オリジナル動画コンテンツ [ MZ BASE - 024 ] 公開中☑️",
+   "url": "https://www.youtube.com/watch?v=k-JQQG0sRfo"
   },
   {
    "all_day": false,
@@ -1195,22 +1195,22 @@
    "url": "https://www.tbsradio.jp/sg/"
   },
   {
-   "id": "mazzel_youtube:IeUpgNsc4Bs",
-   "kind": "video",
-   "title": "MAZZEL / BANQUET BANG-from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"- #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=IeUpgNsc4Bs",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-31T20:25+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-31T21:01+09:00",
+   "id": "mazzel_youtube:IeUpgNsc4Bs",
+   "kind": "video",
+   "published": "2026-12-31T20:25+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MAZZEL / BANQUET BANG-from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"- #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=IeUpgNsc4Bs"
   },
   {
    "all_day": false,
@@ -1250,22 +1250,22 @@
    "url": "https://www.youtube.com/watch?v=LewC9vXi7KQ"
   },
   {
-   "id": "mazzel_youtube:3LhUjReIeb0",
-   "kind": "video",
-   "title": "Round 12🔥#MAZZEL_Round12 #NAOYA #RYUKI #TAKUTO #EIKI #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=3LhUjReIeb0",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-31T14:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-31T18:01+09:00",
+   "id": "mazzel_youtube:3LhUjReIeb0",
+   "kind": "video",
+   "published": "2026-12-31T14:00+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Round 12🔥#MAZZEL_Round12 #NAOYA #RYUKI #TAKUTO #EIKI #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=3LhUjReIeb0"
   },
   {
    "all_day": false,
@@ -1304,22 +1304,22 @@
    "url": "https://www.joqr.co.jp/qr/program/stamen/"
   },
   {
-   "id": "mazzel_youtube:R6uWHGQD4n4",
-   "kind": "video",
-   "title": "Round 12🥊#MAZZEL_Round12 #KAIRYU #RAN #SEITO #HAYATO #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=R6uWHGQD4n4",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-30T18:43+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-30T21:01+09:00",
+   "id": "mazzel_youtube:R6uWHGQD4n4",
+   "kind": "video",
+   "published": "2026-12-30T18:43+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Round 12🥊#MAZZEL_Round12 #KAIRYU #RAN #SEITO #HAYATO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=R6uWHGQD4n4"
   },
   {
    "all_day": false,
@@ -1414,22 +1414,22 @@
    "url": "https://www.youtube.com/watch?v=oGfwo8vdAsY"
   },
   {
-   "id": "mazzel_youtube:yK2Jjw8Pb8c",
-   "kind": "video",
-   "title": "#MAZZEL_SoStrawberry w/ #HUHYUNJIN さん #LE_SSERAFIM ありがとうございました✨#RAN #TAKUTO #MAZZEL #CDJ2627",
-   "url": "https://www.youtube.com/watch?v=yK2Jjw8Pb8c",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-29T18:37+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-29T21:01+09:00",
+   "id": "mazzel_youtube:yK2Jjw8Pb8c",
+   "kind": "video",
+   "published": "2026-12-29T18:37+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#MAZZEL_SoStrawberry w/ #HUHYUNJIN さん #LE_SSERAFIM ありがとうございました✨#RAN #TAKUTO #MAZZEL #CDJ2627",
+   "url": "https://www.youtube.com/watch?v=yK2Jjw8Pb8c"
   },
   {
    "all_day": false,
@@ -1504,22 +1504,22 @@
    "url": "https://www.youtube.com/watch?v=b1kOgcPHsfk"
   },
   {
-   "id": "mazzel_youtube:hFRxHeISX5Q",
-   "kind": "video",
-   "title": "Smooth Criminal #RAN #SEITO #RYUKI #TAKUTO #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=hFRxHeISX5Q",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-28T22:19+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-29T00:01+09:00",
+   "id": "mazzel_youtube:hFRxHeISX5Q",
+   "kind": "video",
+   "published": "2026-12-28T22:19+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "Smooth Criminal #RAN #SEITO #RYUKI #TAKUTO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=hFRxHeISX5Q"
   },
   {
    "all_day": false,
@@ -1558,22 +1558,22 @@
    "url": "https://www.youtube.com/watch?v=svL_SDAf8l0"
   },
   {
-   "id": "mazzel_youtube:8HFk1ciyOIk",
-   "kind": "video",
-   "title": "MAZZEL / BANQUET BANG -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"- #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=8HFk1ciyOIk",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-28T17:40+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-28T18:01+09:00",
+   "id": "mazzel_youtube:8HFk1ciyOIk",
+   "kind": "video",
+   "published": "2026-12-28T17:40+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MAZZEL / BANQUET BANG -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"- #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=8HFk1ciyOIk"
   },
   {
    "all_day": false,
@@ -1650,22 +1650,22 @@
    "url": "https://www.youtube.com/watch?v=VtpwS63SCx0"
   },
   {
-   "id": "mazzel_youtube:KlvNhm6oF3Q",
-   "kind": "video",
-   "title": "MAZZEL / BANQUET BANG -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"-",
-   "url": "https://www.youtube.com/watch?v=KlvNhm6oF3Q",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-28T17:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-28T18:01+09:00",
+   "id": "mazzel_youtube:KlvNhm6oF3Q",
+   "kind": "video",
+   "published": "2026-12-28T17:00+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MAZZEL / BANQUET BANG -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"-",
+   "url": "https://www.youtube.com/watch?v=KlvNhm6oF3Q"
   },
   {
    "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/134/",
@@ -1686,22 +1686,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:2e9es4DBYvg",
-   "kind": "video",
-   "title": "🔥#MAZZEL_Round12 #SEITO #TAKUTO #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=2e9es4DBYvg",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-28T12:11+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-28T18:01+09:00",
+   "id": "mazzel_youtube:2e9es4DBYvg",
+   "kind": "video",
+   "published": "2026-12-28T12:11+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "🔥#MAZZEL_Round12 #SEITO #TAKUTO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=2e9es4DBYvg"
   },
   {
    "id": "starglow_news:1702",
@@ -1722,22 +1722,22 @@
    "ticket_close": "2027-04-11T23:59+09:00"
   },
   {
-   "id": "mazzel_youtube:-chtX_kYxC4",
-   "kind": "video",
-   "title": "MAZZEL VLOG #まぜろぐ [MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- / -Tour Vlog Part.1-]",
-   "url": "https://www.youtube.com/watch?v=-chtX_kYxC4",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-27T21:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-27T18:01+09:00",
+   "id": "mazzel_youtube:-chtX_kYxC4",
+   "kind": "video",
+   "published": "2026-12-27T21:00+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "MAZZEL VLOG #まぜろぐ [MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2- / -Tour Vlog Part.1-]",
+   "url": "https://www.youtube.com/watch?v=-chtX_kYxC4"
   },
   {
    "id": "befirst_news:https://befirst.tokyo/?p=7286",
@@ -1794,22 +1794,22 @@
    "url": "https://www.youtube.com/watch?v=tX14IYyGrWA"
   },
   {
-   "id": "mazzel_youtube:LdWdBXhmvAc",
-   "kind": "video",
-   "title": "#MAZZEL_Touch w/ #RINON さん #ME_I ありがとうございました🌟#HAYATO #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=LdWdBXhmvAc",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-27T18:18+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-27T21:01+09:00",
+   "id": "mazzel_youtube:LdWdBXhmvAc",
+   "kind": "video",
+   "published": "2026-12-27T18:18+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#MAZZEL_Touch w/ #RINON さん #ME_I ありがとうございました🌟#HAYATO #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=LdWdBXhmvAc"
   },
   {
    "id": "befirst_tour:https://befirst.tokyo/tour/dometour2027/news/128/",
@@ -1830,22 +1830,22 @@
    "ticket_close": null
   },
   {
-   "id": "mazzel_youtube:rUq5FWoHpkU",
-   "kind": "video",
-   "title": "#MAZZEL_Touch w/ #佐野玲於 さん #GENERATIONS ありがとうございました🔥#RYUKI #MAZZEL",
-   "url": "https://www.youtube.com/watch?v=rUq5FWoHpkU",
-   "source": "mazzel_youtube",
+   "all_day": false,
    "artists": [
     "MAZZEL"
    ],
-   "published": "2026-12-27T12:06+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-12-27T18:01+09:00",
+   "id": "mazzel_youtube:rUq5FWoHpkU",
+   "kind": "video",
+   "published": "2026-12-27T12:06+09:00",
+   "source": "mazzel_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "#MAZZEL_Touch w/ #佐野玲於 さん #GENERATIONS ありがとうございました🔥#RYUKI #MAZZEL",
+   "url": "https://www.youtube.com/watch?v=rUq5FWoHpkU"
   },
   {
    "id": "starglow_news:1701",
@@ -7000,22 +7000,22 @@
    "url": "https://starglow.tokyo/news/live/1617/"
   },
   {
-   "id": "dunk_youtube:qtBsLCSRPrg",
-   "kind": "video",
-   "title": "「D.U.N.K. in the City」の幕開け #SKYHI #D_U_N_K_",
-   "url": "https://www.youtube.com/watch?v=qtBsLCSRPrg",
-   "source": "dunk_youtube",
+   "all_day": false,
    "artists": [
     "BMSG"
    ],
-   "published": "2026-11-23T20:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-23T20:00+09:00",
+   "id": "dunk_youtube:qtBsLCSRPrg",
+   "kind": "video",
+   "published": "2026-11-23T20:00+09:00",
+   "source": "dunk_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "「D.U.N.K. in the City」の幕開け #SKYHI #D_U_N_K_",
+   "url": "https://www.youtube.com/watch?v=qtBsLCSRPrg"
   },
   {
    "all_day": false,
@@ -7396,22 +7396,22 @@
    "url": "https://hana.b-rave.tokyo/media/magazine/261120/"
   },
   {
-   "id": "dunk_youtube:NwQE7RpF-tE",
-   "kind": "video",
-   "title": "1カットで描く音楽番組「D.U.N.K. in the City」#AyumuImazu #ONEOREIGHT  #MAZZEL｜11/21(土)14:30～放送📡",
-   "url": "https://www.youtube.com/watch?v=NwQE7RpF-tE",
-   "source": "dunk_youtube",
+   "all_day": false,
    "artists": [
     "BMSG"
    ],
-   "published": "2026-11-19T21:00+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-19T21:00+09:00",
+   "id": "dunk_youtube:NwQE7RpF-tE",
+   "kind": "video",
+   "published": "2026-11-19T21:00+09:00",
+   "source": "dunk_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "1カットで描く音楽番組「D.U.N.K. in the City」#AyumuImazu #ONEOREIGHT  #MAZZEL｜11/21(土)14:30～放送📡",
+   "url": "https://www.youtube.com/watch?v=NwQE7RpF-tE"
   },
   {
    "all_day": false,
@@ -7432,22 +7432,22 @@
    "url": "https://starglow.tokyo/news/media/1595/"
   },
   {
-   "id": "dunk_youtube:Jc_RJFhyOtc",
-   "kind": "video",
-   "title": "1カットで描く音楽番組「𝗗.𝗨.𝗡.𝗞. 𝗶𝗻 𝘁𝗵𝗲 𝗖𝗶𝘁𝘆」11/21(土)14:30～ 放送📺",
-   "url": "https://www.youtube.com/watch?v=Jc_RJFhyOtc",
-   "source": "dunk_youtube",
+   "all_day": false,
    "artists": [
     "BMSG"
    ],
-   "published": "2026-11-18T21:30+09:00",
-   "start": null,
-   "end": null,
-   "all_day": false,
    "category": "video",
+   "end": null,
    "first_seen": "2026-11-18T21:30+09:00",
+   "id": "dunk_youtube:Jc_RJFhyOtc",
+   "kind": "video",
+   "published": "2026-11-18T21:30+09:00",
+   "source": "dunk_youtube",
+   "start": null,
+   "ticket_close": null,
    "ticket_open": null,
-   "ticket_close": null
+   "title": "1カットで描く音楽番組「𝗗.𝗨.𝗡.𝗞. 𝗶𝗻 𝘁𝗵𝗲 𝗖𝗶𝘁𝘆」11/21(土)14:30～ 放送📺",
+   "url": "https://www.youtube.com/watch?v=Jc_RJFhyOtc"
   },
   {
    "all_day": false,
